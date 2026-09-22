@@ -217,6 +217,36 @@ Nor does the compact Ward construction used for a closed virial apply before a c
 
 Changing the compact time profile of its charge leaves a bulk insertion of this divergence. The vanishing translation, Lorentz, and dilation Ward actions of the variation do not eliminate that bulk term. Shell locality therefore does not establish the cutoff independence needed for a new physical point field. This is the same structural remainder as in the [coordinate-current diagnostic](virial-vector-split.md#coordinate-current-ward-diagnostic), now applied to a stress variation with zero Ward charge.
 
+## Action of the projected current
+
+There is a further normalization for the particular derivation \(q_*=\rho(J_*)\), where \(\rho:C_3\to\operatorname{Der}(\mathcal A_{\mathrm{loc}})\) sends a current to its local Ward action. This map need not be injective: a nonzero physical current can act trivially on a neutral observable algebra. Define
+
+\[
+N=\ker\rho,\qquad K=N^{\perp_{g_{\mathrm T}}}\subset C_3,
+\qquad J_*=n+k,\quad n\in N,\ k\in K.
+\tag{18}
+\]
+
+Current covariance and the local Ward Jacobi identity give
+
+\[
+\rho(q_XY)=[\rho(X),\rho(Y)],\qquad X,Y\in C_3,
+\tag{19}
+\]
+
+where \(q_X=\rho(X)\). Thus \(N\) is invariant under every such action, and Gram skewness makes \(K\) invariant as well. Since \(q_*=\rho(k)\), one has \(q_*k\in K\) and \(\rho(q_*k)=[\rho(k),\rho(k)]=0\). Hence
+
+\[
+q_*k=0,\qquad q_*J_*=q_*n\in N.
+\tag{20}
+\]
+
+Replace the virial representative by \(V'=V-n\). The conserved current \(n\) has zero Ward action, so this preserves \(T\), the original dilation action, \(U\), and both obstruction coefficients. Its projected current is \(P_CV'=k\). Consequently one can arrange \(q_*J_*=0\) without changing the problem or assuming current-to-charge injectivity. The projected current then stays fixed along the \(q_*\)-orbit of \(V'\).
+
+This normalization still does not prove \(q_*U=0\). The remaining residual may transform in an invariant orthogonal representation, and the optimized neutrality condition is still (15) with \(q=q_*\). In particular, the original real-spectrum hypothesis cannot be applied to the different dilation Ward action \(D+q_*\) as an additional premise.
+
+There is now a separate reduction that changes the stress representative: the [physical stress-transfer theorem](stress-representative-transfer.md) justifies finite averaging of \(T,V\) over all canonical current actions. The averaged pair is neutral under those actions and preserves the zero-obstruction condition in both directions. This bypasses the need to prove neutrality for the fixed initial representative; it does not assert that each stress variation in (15) already has a physical scalar trace primitive.
+
 ## Review
 
-Independent full-artifact review checked both projection constructions and their commutation, the injective scalar maps, the exact spectral coefficients in (11), the complete-current free-scalar example, and the scope of (15). A further mathematical review checked the sufficient tensor construction and bulk cutoff remainder in (16)–(17); a separate primary-source review checked the BBH hypothesis boundary. The distinction between the specified spectral forms and arbitrary positive vacuum-smearing Grams is explicit. No fixed input was changed.
+Independent full-artifact review checked both projection constructions and their commutation, the injective scalar maps, the exact spectral coefficients in (11), the complete-current free-scalar example, and the scope of (15). A further mathematical review checked the sufficient tensor construction and bulk cutoff remainder in (16)–(17); a separate primary-source review checked the BBH hypothesis boundary. The projected-current normalization (18)–(20) received an independent sign, local-domain, and Gram review. The distinction between the specified spectral forms and arbitrary positive vacuum-smearing Grams is explicit. No fixed input was changed.
