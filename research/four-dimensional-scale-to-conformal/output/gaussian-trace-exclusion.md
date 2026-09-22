@@ -10,7 +10,7 @@ Assume the original five hypothesis groups, with their physical Wightman domain 
 \boxed{\tau=0.}
 \]
 
-Exact Gaussianity means that all connected Wightman distributions of order greater than two vanish, with the resulting Gaussian null relations. A statement only about separated chronological correlators, a selected on-shell amplitude, or a limit of some correlators is insufficient.
+Exact Gaussianity means that all connected Wightman distributions of order greater than two vanish, with the resulting Gaussian null relations. The [four-point rigidity theorem](../work/four-point-gaussian-rigidity.md) proves that vanishing of the connected four-point Wightman distribution already suffices; no separate three-point premise is needed. A Wick identity for the actual four-point Schwinger function on a full open ordered Euclidean set also suffices by analytic uniqueness. Restricted chronological data, a selected on-shell amplitude, or a limit of some correlators do not by themselves establish the condition.
 
 No additional ambient net realization, stress affiliation, conformal extension, operator-product closure, or repeated compressed-stress domain is assumed. The auxiliary mass-filtered fields need not belong to the specified physical algebra. They are used to test an existing physical stress, not as candidate improvements.
 
@@ -54,8 +54,28 @@ using a spatial plateau wide enough for the spacelike-shell Ward construction. C
 
 The polynomial kernel gives the opposite limit. Set \(\mathbf q=\mathbf p-\mathbf u/R\) in the same matrix element. The spatial Jacobian cancels its factor \(R^3\); the time factor \(\widehat\alpha(R[E_s(\mathbf p)-E_t(\mathbf p-\mathbf u/R)])\) tends to zero for almost every \(s\ne t\). The locally \(L^2\) mass coefficients and Schwartz \(\widehat\chi(\mathbf u)\) give an integrable dominating function on the external compact supports. Hence \(\langle\psi,Q_R\psi\rangle\to0\), a contradiction. Therefore \(\tau=0\). \(\square\)
 
+## Four-point criterion
+
+For real compact scalar tests \(f,g\), set
+
+\[
+\mathcal C_\tau(f,g)=
+\left\|\left([\tau(f),\tau(g)]
+-\langle[\tau(f),\tau(g)]\rangle\mathbf1\right)\Omega\right\|^2.
+\]
+
+This is the nonnegative combination of connected four-point orderings \(fggf+gffg-fgfg-gfgf\). Its identical vanishing promotes the centered commutator to zero on the ambient domain by locality and Reeh–Schlieder. All higher truncated distributions then become fully symmetric. Their permuted positive-energy support forces every momentum to zero; exact positive scaling excludes the resulting coordinate polynomials. Hence the trace is exactly Gaussian, and the theorem above gives
+
+\[
+\boxed{\tau=0\quad\Longleftrightarrow\quad
+\mathcal C_\tau\equiv0\quad\Longleftrightarrow\quad
+W_{4,\tau}^{\mathrm T}=0.}
+\]
+
+For a nonzero trace, every nonempty double cone contains a real test pair with \(\mathcal C_\tau(f,g)>0\). This supplies no uniform numerical lower bound. The complete finite-order proof and local rescaling argument are in [four-point rigidity](../work/four-point-gaussian-rigidity.md).
+
 ## Consequence for the conjecture
 
 In this branch the original stress is already traceless, so \(L=0\) supplies the required improvement. The result also applies to any admissible physically improved canonical stress representative whose trace is exactly Gaussian.
 
-To settle the full conjecture, an argument must still constrain traces with non-Gaussian correlations. No exhaustive dichotomy between a physical scalar improvement and exact Gaussian behavior has been established from the original hypotheses. Excluding the Gaussian branch does not supply that missing implication.
+To settle the full conjecture, an argument must still constrain traces with non-Gaussian correlations. The finite-order criterion makes vanishing of the optimized trace's commutator defect a sufficient target. No argument deriving that vanishing, or an exhaustive dichotomy between a physical scalar improvement and exact Gaussian behavior, has been established from the original hypotheses.

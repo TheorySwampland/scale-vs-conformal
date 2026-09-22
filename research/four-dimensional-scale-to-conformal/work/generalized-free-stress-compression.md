@@ -9,7 +9,7 @@ The starting assumptions are the [fixed five hypotheses](../input/source/four-di
 \tag{1}
 \]
 
-The supplemental condition concerns all Wightman distributions, including their null relations. It is stronger than vanishing separated connected amplitudes in a chosen time-ordered prescription. No conformal symmetry of the ambient theory, operator-product expansion, or conformal-family projection is assumed.
+The supplemental condition concerns all Wightman distributions, including their null relations. The later [four-point rigidity theorem](four-point-gaussian-rigidity.md) derives it from the vanishing connected four-point Wightman distribution alone, or from a Wick identity for the actual four-point Schwinger function on a full open ordered Euclidean set. Restricted chronological amplitudes do not by themselves give either premise. No conformal symmetry of the ambient theory, operator-product expansion, or conformal-family projection is assumed.
 
 ## Gaussian subspace and ambient null relation
 
