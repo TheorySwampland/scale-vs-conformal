@@ -132,6 +132,20 @@ and, more strongly,
 
 For the nontrivial reverse direction, an improvement of \(\bar T\) supplies a physical canonical traceless tensor with the original Poincaré action. The transfer theorem then improves \(T\). The equivalence involving \(r_{\mathrm T}\) also uses the [conserved-current criterion](virial-reconstruction.md). Equality of the numerical obstruction coefficients is not asserted.
 
+## Neutral physical algebra
+
+The reduction can also remove the internal-charge ambiguity on the whole physical algebra being studied. Let \(\mathcal B\) consist of the existing original point fields annihilated by every canonical conserved-current Ward action, and their ordinary smeared field algebra. Restrict to its vacuum cyclic Hilbert space. First optimize \(\bar T,\bar V\) against all original dimension-two scalars and conserved dimension-three currents, obtaining \(T_0,W\). Equivariance puts both fields in \(\mathcal B\).
+
+The [physical subalgebra theorem](../work/neutral-algebra-reduction.md) proves that this cyclic theory inherits all five hypotheses with the original restricted dilation. Its scale current is \(xT_0-W\): the removed conserved current has zero Ward action on \(\mathcal B\). Restriction creates no new local null-field relations, since an original local field annihilating the vacuum is zero. Consequently every physical canonical conserved current of \(\mathcal B\) has trivial Ward action on all of \(\mathcal B\), and
+
+\[
+e_{\min}^{\mathcal B}(T_0)=\bar e_{\min},
+\qquad r_{\mathrm T}^{\mathcal B}(W)=\bar r_{\mathrm T},
+\qquad P_{C_3(\mathcal B)}W=0.
+\]
+
+Nonzero conserved current fields may remain. A scalar constructed in this literal subalgebra is already an original physical field, and its improvement equation lifts back to the original algebra. Together with stress transfer, a proof for this restricted class therefore suffices for the full conjecture; any counterexample also yields one in this class. No enlarged operator content is used.
+
 ## Remaining target
 
 In the conserved-current criterion, \(r_{\mathrm T}=c_{\mathrm T}-d^{\mathsf T}G^{-1}d\) is the transverse vacuum spectral weight left after projection of \(V\) onto every physical conserved original-dimension-three current. Its vanishing is equivalent to the required physical scalar improvement. The transfer theorem permits the search to be restricted to the neutral pair \(\bar T,\bar V\), with the same original dilation and physical algebra. The unresolved implication is still that the original hypotheses force \(\bar r_{\mathrm T}=0\).
