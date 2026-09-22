@@ -8,6 +8,8 @@ The [reviewed spectral obstruction](../output/improvement-obstruction.md) gives 
 
 The reduction uses the original assumptions with their usual Wightman-domain interpretation. It adds no conformal-primary bound, Lagrangian, curved-space source functional, or local-field completion assumption.
 
+There is now also a [restricted theorem for every finite positive free-scalar multiplet](../output/free-scalar-descent.md). Stress and virial products produce a matrix bounded below by one fifth of the identity. Local scalar products and Cayley–Hamilton then recover the improvement, even with arbitrary antisymmetric current mixing. Its ambient-free-theory and coefficient-closure premises are additional; it does not settle interacting scale theories.
+
 ## Route assessment
 
 | Route | Checked result | Missing step or limitation | Record |
@@ -18,6 +20,9 @@ The reduction uses the original assumptions with their usual Wightman-domain int
 | Counterexample | Free shift-virial exclusion, ordinary-product spectator exclusion, explicit recovery of omitted scalar from virial products | Selected generating fields are not a verified complete physical algebra; no admissible counterexample found | [Audit](counterexample-audit.md) |
 | Modular/null energy | Exact ball-current virial obstruction; complete null integrals annihilate improvements under stated boundary conditions | Geometric ball flow is not supplied by scale symmetry or wedge modular flow | [Assessment](modular-route.md) |
 | Conditional descent | Two scalar OPE coefficient vectors recover the improvement if the conserved-current remainder is physical | Assumes an appropriate conformal extension, conformal dimensions, and scalar projection closure; the general-current term remains | [Lemma and check](conformal-extension-descent.md) |
+| Current neutrality | Original canonical trace scaling forces \(\delta_JL=0\), hence \(B=0\) | The \(J\times J\) scalar coefficient \(E\) can remain nonzero, even when the implemented charge is zero | [Derivation and example](current-descent.md) |
+| Orthogonal descent | A missing scalar annihilates the physical dimension-two scalar product space and has a fixed self-product | A nonzero obstruction requires a negative current-current pairing with a neutral idempotent; no general sign theorem is proved | [Normal form](orthogonal-descent.md) |
+| Finite free scalar | Full matrix reconstruction for all finite \(N\), without prior physical membership of \(J\) | Free Wick structure and explicit local-coefficient closure; arbitrary matrix pairs need not satisfy original canonical scaling | [Proof](free-scalar-descent.md), [result](../output/free-scalar-descent.md) |
 
 ## Review
 
@@ -31,11 +36,15 @@ Source versions are recorded in each note. Three archived Weyl-route sources ret
 
 The conditional descent lemma was reviewed by the lead researcher and the counterexample agent. The review retained the general-current gap and corrected an overstatement about the effect of one conformal-family projector on derivative-only algebras. The reproducible Wolfram script passed every component identity and the special-conformal flux integrand on Wolfram 15.0.0. It does not test physical locality. Relative Markdown links, source archive integrity, and archived SHA-256 records were also checked.
 
+The finite-free-scalar theorem received independent algebra review and a full lead review, including the Wick components, uniform matrix bound, polynomial reconstruction, and canonical-scaling qualification. The current-neutrality note was checked independently by both a skeptical reviewer and the free-scalar agent. The orthogonal reduction was independently checked by the current agent, which strengthened scalar-space invariance to annihilation. These are exact derivations, not numerical extrapolations.
+
 ## Next investigation
 
 The proof priority is to use the full physical stress/virial Ward action to force the finite scalar Gram matrix to saturate. The optimized trace is an effective starting point: it has no two-point overlap with any physical dimension-two scalar, while a positive residual remains spectrally allowed.
 
-A bounded conditional route now gives a lemma: if an appropriate conformal local extension and scalar OPE projection closure are supplied, a physical conserved-current remainder lets two local product channels recover the scalar. The next calculation is whether the general-current coefficient vector \(B+E\), defined in the [descent note](conformal-extension-descent.md), is constrained by the original scale generator, current Ward action, and positivity. It must be derived to be physical or controlled sufficiently to isolate \(L\); its vanishing is not known. Independently, extension existence and the requisite OPE closure remain unproved. A nonzero three-point function alone is insufficient because descendants can mediate it without a primary scalar coefficient.
+The conditional route has advanced beyond an arbitrary \(B+E\) remainder. Original canonical scaling gives \(B=0\). After removing the physical scalar projection, any remaining improvement \(L\) obeys \(L\star S=0\), \(L\star L=-L/s_3\), and \((L,E)=2\|L\|^2/s_3\). The normalized idempotent \(e=-s_3L\) would have a negative pairing with the current-current coefficient. This is impossible in the free matrix Jordan algebra, yielding a second free-field proof. A universal interacting sign inequality is only a candidate and must be tested, including in supersymmetric CFTs with protected dimension-two scalars.
+
+The stress-self-product channel is another concrete next test. It supplied the missing positive matrix in the free theorem; its general scalar coefficient may impose a further necessary relation involving the ambient \(\Theta\Theta L\) data. Neither the free matrix structure nor a conformal-collider inequality may be imported into the original scale theory before an appropriate extension is justified. Extension existence and physical coefficient closure remain independently unresolved.
 
 The source route should target a dynamical saturation relation, not repeat Wess–Zumino consistency. Adding scalar sources of Weyl weight two already permits independent pure-curvature, mixed curvature/scalar-source, and quadratic scalar-source anomalies. A useful next identity must constrain actual mixed correlators and account for primitive connected four-current divergences.
 

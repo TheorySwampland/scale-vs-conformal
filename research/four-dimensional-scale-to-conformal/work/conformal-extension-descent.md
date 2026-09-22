@@ -2,6 +2,8 @@
 
 Status: bounded proof attempt, 22 September 2026. There is a complete descent lemma when the conserved-current remainder is already physical. There is an explicit cancellation defeating the single \(T\times V\) channel. With an unrestricted nonphysical conserved remainder, the two scalar-channel equations leave a precise unresolved term. None of these statements constructs the conformal extension required at the start.
 
+Follow-up: matching the original canonical trace Ward action removes \(B\) in [the current-neutrality analysis](current-descent.md). Orthogonal optimization then gives the stronger [idempotent obstruction](orthogonal-descent.md). A separate [finite free-scalar theorem](free-scalar-descent.md) proves full descent in that restricted class, including arbitrary current mixing.
+
 ## Conditional setup
 
 Let \(\mathcal B\) be a unitary four-dimensional local CFT extension of the original physical algebra \(\mathcal A\), represented on the same Hilbert space. Assume in \(\mathcal B\)
