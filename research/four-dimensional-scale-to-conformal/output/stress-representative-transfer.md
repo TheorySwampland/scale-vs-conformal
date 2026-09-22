@@ -73,6 +73,8 @@ The [algebra diagnostic](../work/quadratic-current-algebra.md) records why finit
 
 The separate [current-closure theorem](../work/quadratic-current-closure.md) now proves \(k_\rho\bar\Theta_{\mu\nu}=0\) and \([\mathscr K_\rho,\mathscr K_\sigma]=0\) on the original compact polynomial algebra, assuming admission of the indicated first, second and third quadratic-current coefficients of the projected stress. Finite Jacobi expresses the bracket through the physical Maxwell ancestor reconstructed from \(k\bar\Theta\). Its shift response on that same field is positive unless the field vanishes, whereas the actual \(k\) annihilates it. This closes the local Lie bracket without a quadratic-charge vacuum premise. The transfer proof below needs none of this further result, and neither theorem establishes a global representation or automatic preservation of an arbitrary pointfield completion.
 
+The independent [vacuum theorem](../work/quadratic-current-vacuum.md) also gives \(\omega(\mathscr K_\rho B)=0\) for every compact physical polynomial \(B\). It holds for any supplied canonical traceless stress, using the timelike soft-energy estimate from AHR reconstruction. It requires neither the finite coefficient admission of the bracket theorem nor the bracket conclusion. These later Ward results do not strengthen the premises of the scalar-transfer proof below and do not construct a traceless witness in a general theory.
+
 For \(A_\rho=\mathsf K_\rho\tau\), applying this algebra twice to stress conservation gives, after scalar extraction,
 
 \[

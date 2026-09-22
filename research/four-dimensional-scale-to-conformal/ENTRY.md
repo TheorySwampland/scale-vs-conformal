@@ -37,7 +37,7 @@ A5 的物理完备化意图不等于已经给出精确的拓扑、减除类和�
 
 当前优先推进标量障碍、横向 residual 或 admissible 应力最小值的归零，同时验证明确的系数场归属规则在所研究物理框架中的适用性。在该规则下，上述零条件由转移定理等价，且[该规则传到字面中性场限制](work/current-coefficient-restriction.md)；一般 A5 完备化的继承仍需另证。Gaussian 四点刚性及混合关联函数路线继续并行。研究目标保持物理标量改进及其物理机制，尚未由这些条件性约化完成；具体状态与优先级见[输入更新影响记录](work/input-update.md)及[研究状态](work/research-state.md)。
 
-截至 2026-09-23 的已复核进展进一步限定路线：[固定二次流的低阶补全](work/coordinate-current-minimum.md)已经等价于横向 residual 归零，不能把构造该补全当作独立解决归零的步骤；[补全唯一性](work/quadratic-current-uniqueness.md)指局域荷作用相同，不指电流场相同。对于已经给定并投影的 canonical 无迹应力，[实际二次流括号](work/quadratic-current-closure.md)在所需一至三阶系数场接纳条件下已闭合，无须继续将该括号列为开放障碍。真空 Ward 一致性、一般场空间保持及全局实现仍须分别处理；这些见证给定后的结果不构造一般理论中的无迹应力，也不改变标量存在性主目标。
+截至 2026-09-23 的已复核进展进一步限定路线：[固定二次流的低阶补全](work/coordinate-current-minimum.md)已经等价于横向 residual 归零，不能把构造该补全当作独立解决归零的步骤；[补全唯一性](work/quadratic-current-uniqueness.md)指局域荷作用相同，不指电流场相同。对于已经给定并投影的 canonical 无迹应力，[实际二次流括号](work/quadratic-current-closure.md)在所需一至三阶系数场接纳条件下已闭合。[后续真空定理](work/quadratic-current-vacuum.md)通过 AHR 质量保持重构证明任意给定 canonical 无迹应力的二次流真空 Ward 恒等式，不要求上述系数场接纳或先有括号闭合。一般场空间保持及全局实现仍须分别处理；这些见证给定后的结果不构造一般理论中的无迹应力，也不改变标量存在性主目标。
 
 附加假设下的定理、特殊理论类的结果、必要条件、关键引理以及可核验的障碍均可构成部分进展，须明确与完整目标之间的缺口。题面本身若存在实质歧义或错误，记录证据及修订建议，避免在研究过程中默默更换问题。
 

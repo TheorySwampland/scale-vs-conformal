@@ -45,7 +45,7 @@ k_\rho\Theta_{\mu\nu}=0,\qquad
 \tag{4}
 \]
 
-for every compact local polynomial \(B\), on the original invariant physical domain. In particular \([k_\rho,k_\sigma]=0\) wherever those centered iterates are defined. Together with the already established translation, Lorentz and dilation relations, this closes the local conformal Lie algebra of the constructed derivations. It does not establish global implementation, quadratic-charge vacuum invariance, or preservation of all of an unspecified pointfield completion.
+for every compact local polynomial \(B\), on the original invariant physical domain. In particular \([k_\rho,k_\sigma]=0\) wherever those centered iterates are defined. Together with the already established translation, Lorentz and dilation relations, this closes the local conformal Lie algebra of the constructed derivations. The separate [vacuum theorem](quadratic-current-vacuum.md) now proves quadratic-charge vacuum Ward invariance without using this closure result or its admission premise. Global implementation and preservation of all of an unspecified pointfield completion are not established here.
 
 ## The physical hook and its ancestor
 
@@ -341,7 +341,7 @@ as physical field identities. Substitution into the exact current variation (9) 
 
 The earlier Maxwell shift was a valid obstruction to a dimension-only argument: a conserved coordinate current of effective dimension one can have a nonzero dimension-lowering action and fail to preserve the vacuum. The additional information here is that its field is the physical ancestor of the variation of the very stress generating both quadratic currents. That gives both the exact factor-four current identity and annihilation of the same \(F\) by the actual \(k\). Their positive two-point pairing is incompatible with a nonzero ancestor.
 
-The result applies to the projected traceless stress and the admitted finite coefficient orbit specified above. It proves its vanishing centered stress coefficient and the local quadratic-current commutator, with the original physical field domain and local polynomial algebra. It does not postulate a global conformal representation, show that the quadratic derivations preserve the vacuum functional on all polynomials, or show that they preserve every field in an arbitrary A5 completion. The already established other local Lie brackets retain their stated domains and admission qualifications.
+The result applies to the projected traceless stress and the admitted finite coefficient orbit specified above. It proves its vanishing centered stress coefficient and the local quadratic-current commutator, with the original physical field domain and local polynomial algebra. Vacuum invariance on compact polynomials follows from the independent [AHR argument](quadratic-current-vacuum.md), not from this bracket computation. Neither result postulates a global conformal representation or shows preservation of every field in an arbitrary A5 completion. The already established other local Lie brackets retain their stated domains and admission qualifications.
 
 In particular the proof supplies no traceless stress for a general scale-invariant theory. It does not force \(r_{\mathrm T}=0\), \(e_{\min}=0\), or the minimum trace norm to vanish. It closes a further local algebra question once the required physical witness and finite coefficient admission are supplied.
 
