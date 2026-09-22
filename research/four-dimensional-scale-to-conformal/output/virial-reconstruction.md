@@ -131,6 +131,34 @@ q_f(\psi,\varphi)=\lim_{R\to\infty}
 
 It is a local, Poincaré-covariant scalar form distribution on compact test functions, with dimension two under the original dilation action and with derivatives \(\partial q=U\), \(\Box q=\tau\). Its vacuum column is \(\ell(f)\). The proof bounds matrix elements using \(\|B^*A\Omega\|\) for \(\psi=A\Omega\), \(\varphi=B\Omega\); it does not establish Hilbert-norm continuity in \(\psi\) for fixed \(\varphi\). Thus neither operator representability on all of \(\mathcal D_c\) nor full temperedness is inferred from this form limit.
 
-Two main tasks remain. First, the original stress/virial Ward assumptions have not forced \(r_{\mathrm T}=0\). Second, the resulting bounded-region affiliated representatives have not been assembled into a compatible dimension-two point field on a common invariant domain, or identified with the specified physical local operator content. Vacuum convergence of the compensator is not strong operator convergence on arbitrary states.
+Under the original hypotheses two main tasks remain. First, the stress/virial Ward assumptions have not forced \(r_{\mathrm T}=0\). Second, the resulting bounded-region affiliated representatives have not been assembled into a compatible dimension-two point field on a common invariant domain, or identified with the specified physical local operator content. Vacuum convergence of the compensator is not strong operator convergence on arbitrary states. The [coordinate-current Ward diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) explicitly checks one candidate argument: retaining the translation action on the virial leaves a curl identity, not a vanishing-curl conclusion.
+
+## Conditional field reconstruction
+
+The [energy-bound calculation](../work/primitive-energy-bound.md) gives a quantitative sufficient condition when \(r_{\mathrm T}=0\). Put \(H=P^0\) and retain the normalized spacelike bump above. Assume a uniform Schwartz-smearing bound
+
+\[
+\|U(g)\psi\|\le p_U(g)\|(1+H)^q\psi\|,
+\]
+
+on the compact physical polynomial domain, with finite \(q\ge0\) and a continuous Schwartz seminorm \(p_U\). Assume also that the single physical operator \(C=L_0(\chi-\chi_2)\) satisfies
+
+\[
+\|C\psi\|\le M\|(1+H)^m\psi\|,
+\qquad 0\le m<2.
+\]
+
+The second estimate follows from the first if \(q<2\); it is an additional requirement otherwise. Original dilation covariance then gives
+
+\[
+\|L_0(\chi_{2^n}-\chi_{2^{n+1}})\psi\|
+\le M2^{(m-2)n}\|(1+H)^m\psi\|.
+\]
+
+The convergent dyadic series extends \(L_0\) to arbitrary Schwartz tests with a uniform energy bound. Translation differentiation gives the common invariant domain \(\mathcal H^\infty=\bigcap_n\operatorname{Dom}H^n\). The form identities and a separate self-locality argument yield a Hermitian local tempered scalar \(L\), of original dimension two, with \(\partial L=U\) and \(\Box L=\tau\). Uniform energy bounds for every original field additionally give jointly tempered, relatively local mixed products on that domain.
+
+These conclusions construct a field on the original Hilbert space under explicit extra premises. They do not identify it with an element of the fixed physical algebra. Bounds of arbitrary polynomial order on each original field polynomial already suffice to represent the compact-test scalar form on \(\mathcal D_c\), but do not give the uniform reconstruction above. Neither those bounds nor the strict \(m<2\) estimate have been derived from the five original assumptions.
 
 The [virial-vector derivation](../work/virial-vector-split.md) contains the spectral split, zero-integral primitive, exterior proof, and the precise quadratic-form limit on the original field domain. The finite conserved-current projection above was independently checked against the original scaling conventions and spectral positivity. A separate review of this output checked the common closure, support affiliation, exterior algebra generation, and limits; it retained the remaining point-field and membership obligations.
+
+The conditional energy construction received independent checks of the dilation sign, graph core, summability threshold, Schwartz extension, invariant domain, and self-locality. Its extra estimates are physical premises to be established, not consequences of the vacuum spectral calculation.

@@ -330,6 +330,52 @@ The restricted argument also applies if a known physical conserved dimension-thr
 
 The [canonical result](../output/virial-reconstruction.md) makes this qualification constructive. Projection onto the finite space of all physical conserved currents of original dimension three gives a nonnegative minimum \(r_{\mathrm T}\), invariant under conserved-current shifts and physical scalar-gradient improvements. Its vanishing is exactly the condition that some physical conserved-current subtraction leaves a curl-free vector. The proof here then applies to that residual using its original dilation covariance. Scalar improvement implies \(r_{\mathrm T}=0\); the reverse fixed-algebra implication remains open.
 
+## Coordinate-current Ward diagnostic
+
+Let \(U=V-J_*\) be the residual after the physical conserved-current projection in [the canonical result](../output/virial-reconstruction.md). Conservation of the stress tensor and \(\tau=\partial\cdot U\) give the candidate special-conformal current
+
+\[
+K_\mu{}^\rho=(2x^\rho x^\nu-x^2\eta^{\rho\nu})T_{\mu\nu}
+-2x^\rho U_\mu,
+\qquad
+\partial^\mu K_\mu{}^\rho=-2U^\rho.
+\]
+
+It is tempting to use the translation Ward identity of this current to deduce that \(U\) is curl free. The explicit coordinate coefficients prevent that inference. With \(i[P_\sigma,\mathcal O(x)]=\partial_\sigma\mathcal O(x)\) for translation-covariant fields, the exact identity is
+
+\[
+\boxed{
+(\partial_\sigma-i\operatorname{ad}P_\sigma)K_\mu{}^\rho
+=2\delta_\sigma^\rho j^U_\mu+2m_\mu{}^\rho{}_{\sigma},
+}
+\]
+
+where
+
+\[
+j^U_\mu=x^\nu T_{\mu\nu}-U_\mu,
+\qquad
+m_\mu{}^\rho{}_{\sigma}=x^\rho T_{\mu\sigma}-x_\sigma T_\mu{}^\rho.
+\]
+
+Both currents on the right are conserved. Their divergence therefore gives
+
+\[
+0=(\partial_\sigma-i\operatorname{ad}P_\sigma)(-2U^\rho)
+=-2\partial_\sigma U^\rho+2\partial_\sigma U^\rho.
+\]
+
+Lowering \(\rho\) and antisymmetrizing in \(\sigma,\rho\) repeats the curl on both sides; it does not set the curl to zero. Dropping the commutator term would change the Ward identity. These identities hold as physical field equations; time-ordered versions retain the translation contact terms.
+
+The conserved currents \(j^U\) and \(m\) are coordinate-dependent currents, not translation-covariant dimension-three vector fields that can be added to the finite conserved-current Gram basis. In particular,
+
+\[
+\partial^\mu j^U_\mu=0,
+\qquad i[P^\mu,j^U_\mu]=-\tau.
+\]
+
+The coordinate-free term \(-U\) has divergence \(-\tau\). This diagnostic does not require an implemented charge for \(J_*\), nor a new canonical dilation generator. A superpotential added to \(K\) leaves its divergence unchanged. A translation-covariant physical rank-two dimension-two field \(Y_\mu{}^\rho\) satisfying \(\partial^\mu Y_\mu{}^\rho=2U^\rho\) would provide additional improvement data. Allowing arbitrary coordinate-dependent corrections instead permits the empty cancellation \(Y=-K\), which removes the prescribed orbital current as well. The coordinate-current algebra alone has not supplied the required improvement data or forced \(r_{\mathrm T}=0\).
+
 ## Charge diagnostic
 
 Canonical dimension and conservation of the wedge vector \(j\) do not by themselves produce a usable internal Ward charge. Two concrete diagnostics clarify this point.
@@ -363,3 +409,5 @@ For a genuine local current, the standard charge argument moves differences of t
 Independent review checked the vector split, charge norm and canonical-domain diagnostic, the integral-zero primitive, the signs in (10)–(12), the compensating-bump mechanism, and the quadratic-form estimate (25). The exterior product argument was reviewed separately at the weak field-domain level and at the conditional strong-affiliation level. The crucial distinction is between a separate support representation for each factor and one support representation avoiding their whole union.
 
 The new restricted result is (21), conditionally (23), and the local covariant form extension (26). The general conjecture still needs a physical way to remove the transverse virial part or another mechanism replacing primitive independence. Even after successful bounded-region reconstruction, unrestricted point-field realization and membership in the stipulated algebra must be demonstrated. No conservation equation, scaling dimension, or charge-norm estimate in this note supplies those conclusions automatically.
+
+The coordinate-current diagnostic received independent tensor and Ward review. It retains the translated-field term and distinguishes a genuine translation-covariant improvement from canceling the entire orbital current. The separate [energy-bound result](primitive-energy-bound.md) supplies quantitative sufficient conditions for the point-field step in the closed case; it does not derive those conditions or fixed-algebra membership from the original hypotheses.
