@@ -45,9 +45,9 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 
 在固定物理空间中，[有限四点改进最小化](work/four-point-improvement-minimum.md)给出另一项等价目标：有限局域测试的实际交换子方差之和，是标量改进系数的非负四次多项式，其最小值与 \(e_{\min}^2\) 上下可比，且为零当且仅当物理改进存在。有限性与正性不迫使这个最小值为零；下一步须约束这一实际四点量，而非仅使它的某个 Ward 端点下界趋零。
 
-研究检查点 `1f91979` 的[复制检验](work/tensor-product-improvement.md)证明，归一化复制标量虽将四点 defect 缩为原值的 \(1/N\)，存在同一个固定局域 Ward 测试，使任意在完整乘积上 canonical 的应力在该测试上的真空范数平方至少按 \(N\) 增长。物理部分期望规则下标量障碍可加；自旋二最小值的可加等号另需因子 canonical pair 能提升到所选乘积框架。仅在置换不变限制上 canonical 的应力，目前只保定性发散。[局域平均](work/local-averaging-test.md)区分有限点场空间与多项式的统计极限；[四点变分](work/four-point-variation.md)说明一般物理标量的四点下降并不等于二点障碍下降，严格类时 probe 的整个几何轨道还可能漏检非零实际迹。因此下一步优先检验实际 \(\tau=T^\mu{}_\mu=\partial\cdot V\) 能否约束充分测试族上的四点变分；同时核验限制理论的 Ward 作用范围，不能将一般标量诊断当作猜想的反例。
+研究检查点 `1f91979` 的[复制检验](work/tensor-product-improvement.md)证明，归一化复制标量虽将四点 defect 缩为原值的 \(1/N\)，存在同一个固定局域 Ward 测试，使任意在完整乘积上 canonical 的应力在该测试上的真空范数平方至少按 \(N\) 增长。物理部分期望规则下标量障碍可加；自旋二最小值的可加等号另需因子 canonical pair 能提升到所选乘积框架。仅在置换不变限制上 canonical 的应力，尚未验证下段额外提升前提时只保定性发散。[局域平均](work/local-averaging-test.md)区分有限点场空间与多项式的统计极限；[四点变分](work/four-point-variation.md)说明一般物理标量的四点下降并不等于二点障碍下降，严格类时 probe 的整个几何轨道还可能漏检非零实际迹。因此下一步优先检验实际 \(\tau=T^\mu{}_\mu=\partial\cdot V\) 能否约束充分测试族上的四点变分；同时核验限制理论的 Ward 作用范围，不能将一般标量诊断当作猜想的反例。
 
-本轮[实际迹变分](work/trace-variation-ward.md)将完整 Gram 优化后的问题进一步定位到 connected mixed 四点量；应力与 virial 对所有物理维数二标量的二点解耦仍不足以消去它。[有限群 Ward 提升](work/invariant-polynomial-ward.md)在不变多局域轨道多项式受控的明确条件下恢复完整场作用，补出置换限制的固定测试线性成本。[Huygens 检验](work/trace-huygens-rationality.md)则从所有类时 probe 归零推出迹的 self-Huygens 局域性及全标量层级有理性，统一 pair 极点阶独立于插入数。它仍不提供混合 virial/stress 的类时 Huygens 局域性、primary 共形法则或物理改进标量；下一步须使用这些尚未受控的实际混合数据，保留固定场空间的成员资格要求。
+研究检查点 `c4a6db9` 的[实际迹变分](work/trace-variation-ward.md)将完整 Gram 优化后的问题进一步定位到 connected mixed 四点量；应力与 virial 对所有物理维数二标量的二点解耦仍不足以消去它。[有限群 Ward 提升](work/invariant-polynomial-ward.md)在不变多局域轨道多项式受控的明确条件下恢复完整场作用，补出置换限制的固定测试线性成本。[Huygens 检验](work/trace-huygens-rationality.md)则从所有类时 probe 归零推出迹的 self-Huygens 局域性及其全部 n 点层级有理性，统一 pair 极点阶独立于插入数。它仍不提供混合 virial/stress 的类时 Huygens 局域性、primary 共形法则或物理改进标量；下一步须使用这些尚未受控的实际混合数据，保留固定场空间的成员资格要求。
 
 附加假设下的定理、特殊理论类的结果、必要条件、关键引理以及可核验的障碍均可构成部分进展，须明确与完整目标之间的缺口。题面本身若存在实质歧义或错误，记录证据及修订建议，避免在研究过程中默默更换问题。
 
@@ -60,7 +60,7 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 ### 资源和权限
 
 * 资源：工作目录为 `research/four-dimensional-scale-to-conformal/`；必要启动输入已保存在 `input/`，不依赖其他本地研究仓库或 Project Meta 文档。临时文件可使用运行环境的临时目录。`work/` 保存研究过程，`output/` 保存稳定结果，具体组织按研究需要调整。
-* 权限：允许 Web Search 搜索研究文献、获取原始来源、核对最新进展、查找工具文档及下载工具和依赖。重要外部材料记录精确来源、版本及影响结论的假设；自行补充的输入保存于本单元。`input/source/` 是当前固定版本副本，不在其中直接改写研究内容。Owner 授权更新 reference 时，将旧副本保存在 `input/version/<commit>/`，再同步当前副本、来源记录及受影响控制文档。2026-09-22 的更新及 2026-09-23 的再次核验均获 Owner 明确授权；最近于 03:08:36 +08:00 拉取并查询远端，确认仍为同一版本，详见 [input/README.md](input/README.md)。
+* 权限：允许 Web Search 搜索研究文献、获取原始来源、核对最新进展、查找工具文档及下载工具和依赖。重要外部材料记录精确来源、版本及影响结论的假设；自行补充的输入保存于本单元。`input/source/` 是当前固定版本副本，不在其中直接改写研究内容。Owner 授权更新 reference 时，将旧副本保存在 `input/version/<commit>/`，再同步当前副本、来源记录及受影响控制文档。2026-09-22 的更新及 2026-09-23 的再次核验均获 Owner 明确授权；最近于 03:35:22 +08:00 拉取并查询远端，确认仍为同一版本，详见 [input/README.md](input/README.md)。
 * 写入与提交：研究材料的修改和提交限于本单元，兼顾并发任务；允许使用临时目录及正常的工具依赖缓存。遵守仓库级约定。成果和启动所需说明应保持在本单元内，避免增加对其他单元的隐含依赖。
 * 计算：可优先使用 Wolfram Language 检查符号微分、张量分量恒等式、候选改进项及关联函数表达式；需要精确线性代数、多项式消元或独立代数核验时可使用 SageMath。按问题选择工具，不要求每条路线使用 CAS。Wolfram 使用 `WolframKernel -script <file.wl>`，SageMath 使用 `sage <file.sage>`，Python 使用 `uv run <command>`；记录依赖、假设与可复现脚本。CAS 的形式恒等式检查本身不建立算符的局域性或证明所需的分析性质。
 * 计算资源：CPU、内存及可用内核与同机任务共享，依据实际资源安排计算规模和并发。
