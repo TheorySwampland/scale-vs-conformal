@@ -2,6 +2,8 @@
 
 Status: independently reviewed bounded calculation. The quartic stationarity equation uses mixed fourth-order data and is distinct from two-point orthogonality. An explicit free-field Wick calculation makes that distinction nonzero for a physical scalar and the complete free-scalar improvement direction. The scalar in this diagnostic is not a stress trace. A separate actual raw-trace example shows that a timelike probe and its Poincaré and dilation orbit can be blind. These results supply no vanishing mechanism for the optimized physical trace.
 
+The [actual-trace follow-up](trace-variation-ward.md) supplies a two-free-scalar canonical pair with a nonzero quartic derivative along a two-point-orthogonal physical improvement direction. Its full physical improvement minimum is still zero. For a fully Gram-optimized trace, the exact gradient is a connected mixed fourth-order combination; rewriting it with the virial and scale current leaves a bulk stress insertion.
+
 ## Variation along physical improvements
 
 Use the real physical spaces and positive two-point form of [the finite improvement minimum](four-point-improvement-minimum.md):

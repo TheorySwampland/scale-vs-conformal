@@ -4,6 +4,8 @@ Status: independently reviewed bounded consequence. In any fixed physical theory
 
 The follow-up [variation and free-field test](four-point-variation.md) derives its stationarity and global-minimum conditions and explicitly separates them from two-point Gram orthogonality. Its positive-minimum example is a generic physical dimension-four scalar, not a stress trace. The [local averaging test](local-averaging-test.md) applies this finite detecting family to genuine fixed-theory pointfields while distinguishing statistical limits of local polynomial observables.
 
+The [trace-specific calculation](trace-variation-ward.md) further separates one-direction orthogonality from complete physical optimization. It identifies the connected mixed fourth-order term remaining at a full Gram minimum and proves that the optimized stress and virial have zero two-point function with every physical dimension-two scalar. Canonical stress–scalar–scalar Ward data can nevertheless remain nonzero. Neither result forces the attained quartic minimum to vanish.
+
 ## Finite scalar space
 
 Let \(S\subset\mathcal F_4^{\mathrm{sc}}\) be a finite-dimensional real space of Hermitian physical scalar fields, with actual null fields removed. The original local finiteness assumption supplies this finiteness. Normalize its positive two-point form by

@@ -96,6 +96,8 @@ The minimum is attained and is zero exactly when \(e_{\min}=0\). The constants a
 
 The [variation calculation](../work/four-point-variation.md) shows why minimizing this quartic is a distinct operation: its gradient uses mixed fourth-order data, and its radial direction need not be an allowed scalar improvement. An explicit physical free-field scalar separates quartic stationarity from the two-point projection; that scalar is not a canonical trace. A single strictly timelike probe and its geometric Ward orbit can also miss an actual nonzero free trace. These checks retain the detecting-family and trace-specific requirements.
 
+The [actual-trace variation](../work/trace-variation-ward.md) realizes nonzero quartic descent along a two-point-orthogonal direction for a genuine two-free-scalar canonical trace. Its complete physical improvement minimum remains zero. At a general complete Gram minimum, mixed two-point functions of the optimized trace, stress and virial with every physical dimension-two scalar vanish, but the quartic gradient still contains connected \(W_4^{\mathrm T}(A,A,A,\Box L)\), with \(A=\tau_*\). The exact conserved-current rewrite does not remove this term or its bulk source.
+
 The [product obstruction theorem](../work/tensor-product-improvement.md#scalar-obstruction-is-additive-under-product-membership) gives \(e_{\min,\mathrm{prod}}(\sum_i\tau_i)=\sum_i e_{\min,i}\) when vacuum partial expectations preserve the stipulated physical dimension-two field membership and embedded factor fields are included. Orthogonal factor vacuum sectors prevent mixed product improvements from lowering this sum. That membership condition is explicit; general A5 is not presumed to supply it.
 
 ## Remaining implication

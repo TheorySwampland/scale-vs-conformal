@@ -369,13 +369,15 @@ t_0(S_N^{\mathrm{inv}})+t_2(S_N^{\mathrm{inv}})
 \tag{32}
 \]
 
-A bounded subsequence would contradict that theorem, so the conclusion is divergence, not merely failure of a bound for the originally summed stress. If its actual trace is \(A_N\), its spin-zero coefficient is fixed and its spin-two coefficient must diverge. No linear rate or extension of the restricted Ward action to all tensor factors is asserted.
+A bounded subsequence would contradict that theorem, so the conclusion is divergence, not merely failure of a bound for the originally summed stress. If its actual trace is \(A_N\), its spin-zero coefficient is fixed and its spin-two coefficient must diverge. These restricted premises alone give no linear rate or extension to all tensor factors.
+
+The [finite-group Ward-lifting theorem](invariant-polynomial-ward.md) gives a sufficient additional premise: canonical Ward action must cover the invariant multilocal orbit polynomials, or their specified compact-charge commutator graph limits. Sequential spacelike clustering and a finite Vandermonde argument then extend the local action to the full product algebra. The fixed-test bound (18) follows for the restricted stress as well. The same invariant pointfield represented on the ambient domain is used; no new stress extension is constructed. General A5 does not supply this multilocal completeness premise.
 
 ## Consequence for the main route
 
 Replication supplies genuine Gaussianization of a normalized optimized-trace diagnostic, with exact \(1/N\) fourth-order defect. Its stress cost is at least linear on the full product algebra, already from one fixed local charge geometry. Under product membership the scalar obstruction itself is additive; the minimum spin-two cost is additive with canonical-pair lifting, and otherwise retains the lower bound (28). Scalar rescaling, coordinate rescaling, mixed scalar improvements, and permutation averaging of full-product canonical stresses do not evade these bounds.
 
-The surviving permutation-restricted possibility has no bounded-cost Gaussian limit either, by the endpoint theorem, although a quantitative rate there has not been proved. Therefore this central-limit construction cannot turn the Gaussian exclusion theorem into saturation of an arbitrary seed scalar obstruction. It gives a controlled family on the permitted divergent-stress side of that theorem.
+The surviving permutation-restricted possibility has no bounded-cost Gaussian limit either, by the endpoint theorem. Under the stated invariant-multilocal Ward completeness, the lifting theorem also supplies the linear rate; without it, the qualitative divergence conclusion remains. Therefore this central-limit construction cannot turn the Gaussian exclusion theorem into saturation of an arbitrary seed scalar obstruction. It gives a controlled family on the permitted divergent-stress side of that theorem.
 
 ## Review
 

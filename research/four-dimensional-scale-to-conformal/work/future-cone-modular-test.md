@@ -8,6 +8,8 @@ If the future-cone algebra has a separating vacuum, its modular group acts on tr
 
 A separate mixed-scalar calculation tests the stronger assertion that physical dilations themselves are the cone modular flow. Ordinary cone KMS then requires a nonzero mixed scalar two-point function to have an even-integer difference of scaling dimensions. A local positive generalized-free pair with dimensions two and three fails this test. With the specified Wick-polynomial field algebra it supplies a diagnostic under hypotheses 1–3; its missing physical stress tensor prevents it from addressing the full conjecture.
 
+The subsequent [Huygens and cone-intersection test](trace-huygens-rationality.md) supplies two refinements. In a given net with strong timelike commutativity, the past-cone algebra makes the future-cone vacuum separating; a trace-only statement gives this only in its cyclic subnet, provided that subnet has the compatible strong timelike-commuting net realization. Separately, the common-space generalized-free fields of dimensions four and two have equal future and past cone algebras but strictly different bounded double-cone algebras. Even Huygens locality and geometric cone modular flow therefore do not identify the original bounded algebra with the corresponding cone intersection. This diagnostic has no physical canonical stress tensor.
+
 ## Net premise
 
 Use signature \((+---)\), translation unitaries \(U(a)=e^{iP\cdot a}\), and physical dilation unitaries \(D(s)=e^{isD}\), with

@@ -47,6 +47,8 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 
 研究检查点 `1f91979` 的[复制检验](work/tensor-product-improvement.md)证明，归一化复制标量虽将四点 defect 缩为原值的 \(1/N\)，存在同一个固定局域 Ward 测试，使任意在完整乘积上 canonical 的应力在该测试上的真空范数平方至少按 \(N\) 增长。物理部分期望规则下标量障碍可加；自旋二最小值的可加等号另需因子 canonical pair 能提升到所选乘积框架。仅在置换不变限制上 canonical 的应力，目前只保定性发散。[局域平均](work/local-averaging-test.md)区分有限点场空间与多项式的统计极限；[四点变分](work/four-point-variation.md)说明一般物理标量的四点下降并不等于二点障碍下降，严格类时 probe 的整个几何轨道还可能漏检非零实际迹。因此下一步优先检验实际 \(\tau=T^\mu{}_\mu=\partial\cdot V\) 能否约束充分测试族上的四点变分；同时核验限制理论的 Ward 作用范围，不能将一般标量诊断当作猜想的反例。
 
+本轮[实际迹变分](work/trace-variation-ward.md)将完整 Gram 优化后的问题进一步定位到 connected mixed 四点量；应力与 virial 对所有物理维数二标量的二点解耦仍不足以消去它。[有限群 Ward 提升](work/invariant-polynomial-ward.md)在不变多局域轨道多项式受控的明确条件下恢复完整场作用，补出置换限制的固定测试线性成本。[Huygens 检验](work/trace-huygens-rationality.md)则从所有类时 probe 归零推出迹的 self-Huygens 局域性及全标量层级有理性，统一 pair 极点阶独立于插入数。它仍不提供混合 virial/stress 的类时 Huygens 局域性、primary 共形法则或物理改进标量；下一步须使用这些尚未受控的实际混合数据，保留固定场空间的成员资格要求。
+
 附加假设下的定理、特殊理论类的结果、必要条件、关键引理以及可核验的障碍均可构成部分进展，须明确与完整目标之间的缺口。题面本身若存在实质歧义或错误，记录证据及修订建议，避免在研究过程中默默更换问题。
 
 ### 补充背景
