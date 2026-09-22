@@ -12,3 +12,6 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+* [四维 scale-to-conformal 猜想](research/four-dimensional-scale-to-conformal/ENTRY.md)
+    * Status: 已初始化，待启动（2026-09-22）。
