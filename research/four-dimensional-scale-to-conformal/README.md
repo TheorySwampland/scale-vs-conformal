@@ -8,7 +8,9 @@ The full entry, precise formulation, and [input provenance](input/README.md) wer
 
 ## Status
 
-The conjecture is unresolved in this unit. Startup work is investigating four complementary mechanisms: spectral positivity and improvement projection; dilaton decoupling and locality; physical subalgebras and counterexample tests; modular and null-energy constraints. A proof under additional hypotheses is partial progress, not completion.
+The conjecture is unresolved in this unit. The first reviewed result is a [finite spectral obstruction](output/improvement-obstruction.md): a nonnegative, improvement-invariant coefficient vanishes exactly when the required physical scalar exists. A [vacuum inverse](work/vacuum-inverse.md) exists as a vector-valued distribution, but this does not establish a local field. The detailed [spectral derivation](work/spectral-route.md) identifies the missing implication.
+
+Other routes investigate dilaton decoupling and locality, physical subalgebras and counterexample tests, Weyl-source consistency, and modular/null-energy constraints. A proof under additional hypotheses is partial progress, not completion.
 
 The decisive target is existence of the local scalar. Checking the algebra of the subsequent stress-tensor improvement, writing an inverse d'Alembertian formally, or finding a conformal extension does not settle that target.
 
