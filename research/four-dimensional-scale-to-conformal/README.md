@@ -1,0 +1,28 @@
+# Four-dimensional scale-to-conformal exploration
+
+## Target
+
+Prove, under exactly the five hypothesis groups in the [fixed formulation](input/source/four-dimensional-conjecture.md), that the trace admits a Hermitian dimension-two scalar improvement in the specified physical local operator algebra, or construct a physical counterexample satisfying every hypothesis. The [entry](ENTRY.md) defines the research mandate and reporting standard.
+
+The full entry, precise formulation, and [input provenance](input/README.md) were read at startup on 2026-09-22. The frozen input is from source commit `2f94e42e3a0b1f5eef35d2efdaacef232f774691`. It is not modified by this investigation.
+
+## Status
+
+The conjecture is unresolved in this unit. Startup work is investigating four complementary mechanisms: spectral positivity and improvement projection; dilaton decoupling and locality; physical subalgebras and counterexample tests; modular and null-energy constraints. A proof under additional hypotheses is partial progress, not completion.
+
+The decisive target is existence of the local scalar. Checking the algebra of the subsequent stress-tensor improvement, writing an inverse d'Alembertian formally, or finding a conformal extension does not settle that target.
+
+## Record
+
+* `input/source/` is the fixed authoritative problem and background.
+* `input/literature/`, when present, contains separately acquired primary material with version and provenance.
+* `work/` contains derivations, unsuccessful routes, source audits, and independent review.
+* `output/` is reserved for reviewed results, with their exact scope stated.
+
+## Completion criterion
+
+A complete proof must derive the decisive implication from the original five hypotheses and establish the scalar's membership in the same physical algebra. A complete counterexample must check all five hypotheses and exclude every admissible scalar improvement. Important conclusions require independent review. Current partial results and remaining obligations must remain distinguishable throughout.
+
+## Commit discipline
+
+Research changes and commits are restricted to this unit. Before each commit, inspect the current worktree and index, stage explicit reviewed paths, and account for concurrent work. Subagents write disjoint paths and do not commit. Repository instructions and frozen source material remain outside research edits.
