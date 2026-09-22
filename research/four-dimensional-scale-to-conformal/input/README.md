@@ -10,7 +10,7 @@ Owner 最新指定 [chimingchang/scale-vs-conformal](https://github.com/chimingc
 
 * 来源提交：[ec7d0f600248703eba74f436b09c57ddc20aeaa8](https://github.com/chimingchang/scale-vs-conformal/tree/ec7d0f600248703eba74f436b09c57ddc20aeaa8)，提交时间 2026-09-22 21:25:53 +08:00。
 * 同步日期：2026-09-22。通过单独克隆 reference repository 获取完整历史及当前 HEAD；本地研究仓库的 `origin` 是另一仓库，本次未合并 reference 的 Git 分支。
-* 最近核验：2026-09-23 02:31:03 +08:00。按 Owner 的新指令，在干净独立 reference 完整历史副本执行 `git pull --ff-only`，结果为 `Already up to date.`；直接查询远端确认 `HEAD` 指向 `main`，唯一远端分支仍为上述提交，未返回 tag。完整受版本控制的研究材料清单、七个当前材料的来源及本地哈希、七处链接替换和五个历史文件哈希全部一致。本次更新核验记录，不产生新来源版本或重复归档；前次 provenance 对象及全部历史项完整保留。控制文档对齐到已提交的 `64da6ae`，纳入 `eaf89bc` 的端点排除、有限阶极限刚性和有限四点改进最小化。主目标保持物理标量改进；一般归零机制仍未证明。
+* 最近核验：2026-09-23 03:08:36 +08:00。按 Owner 的新指令，在干净独立 reference 完整历史副本执行 `git pull --ff-only`，结果为 `Already up to date.`；远端查询仍只返回 `main` 与上述提交，无 tag。全部七份研究材料、七组来源与本地哈希、七处链接替换及五个历史文件哈希均吻合。本次更新核验记录并原样保留前次 provenance 及全部历史项，来源和归档字节无需替换。控制文档对齐到已提交的 `1f91979`，纳入复制应力成本、局域平均及四点变分的路线约束。主目标仍是物理标量改进，一般归零机制未证明。
 * `source/` 保存该提交的全部七个研究材料文件，包括原始 TeX、BibTeX 和随附 PDF；源仓库的 Git 配置及 `.gitignore` 不作为研究输入。
 * [provenance.json](provenance.json) 记录精确提交、文件哈希、链接规范化和旧版本位置。[更新影响记录](../work/input-update.md) 说明题面差异及结果、目标和路线的调整。
 
