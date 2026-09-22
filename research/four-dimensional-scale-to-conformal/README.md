@@ -18,9 +18,13 @@ The stronger [finite free-scalar theorem](output/free-scalar-descent.md) handles
 
 A second [conditional descent theorem](output/stress-channel-descent.md) combines the stress-virial and stress-stress scalar coefficients. Under the stated extension and current-Ward premises, the improvement is physical exactly when the ambient conformal stress-pair scalar coefficient is physical. Its vanishing is sufficient. With additional scalar-product closure, an algebraic criterion proves descent for \(\mathcal N=2\) extensions with a unique stress supermultiplet and anomaly ratio \(1/2<a/c<5/4\). An interacting test defeats an auxiliary sign inequality but satisfies the stronger stress-channel criterion.
 
+An [\(\mathcal N=1\) flavor-anomaly calculation](work/flavor-anomaly-spectrum.md) supplies a finite determinant and cyclic-space version of that criterion. It passes for a controlled adjoint-SQCD example. These are tests of supplied conformal extensions under the same explicit physical coefficient-closure premises.
+
 The direct [wedge reconstruction result](output/wedge-reconstruction.md) gives the inverse-trace vacuum vector a symmetric affiliated realization in each wedge, under an explicit physical field-to-net qualification. Bounded-region localization additionally requires reality against every selfadjoint exterior product. An ordinary free-field inverse passes all containing-wedge conditions but fails double-cone localization for some compact smearings. That scalar is not a stress trace, so the actual stress/virial Ward action remains the next source of constraints.
 
 A [restricted virial reconstruction](output/virial-reconstruction.md) now establishes that exterior-product condition when a physical conserved-current subtraction leaves a curl-free virial. Projection onto the finite physical current space characterizes this by a nonnegative transverse residual. A physical primitive on zero-integral smearings and a compensating smearing sent to infinity give the inverse's bounded-region vector localization, with explicit net assumptions, and a local scalar quadratic form. Forcing the residual to vanish and obtaining a point field in the fixed algebra remain open.
+
+The [energy-bound refinement](work/primitive-energy-bound.md) constructs a local tempered scalar from that closed virial under quantitative extra estimates. The decisive sufficient estimate has energy order strictly below two for one compact primitive difference. Deriving the estimates and proving membership in the fixed physical algebra remain unresolved.
 
 The [research state](work/research-state.md) records reviewed findings, source and hypothesis boundaries, the completion audit, and the next calculation. Start there when continuing the investigation.
 
