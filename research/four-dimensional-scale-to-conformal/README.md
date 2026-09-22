@@ -18,6 +18,8 @@ The stronger [finite free-scalar theorem](output/free-scalar-descent.md) handles
 
 A second [conditional descent theorem](output/stress-channel-descent.md) combines the stress-virial and stress-stress scalar coefficients. Under the stated extension and current-Ward premises, the improvement is physical exactly when the ambient conformal stress-pair scalar coefficient is physical. Its vanishing is sufficient. With additional scalar-product closure, an algebraic criterion proves descent for \(\mathcal N=2\) extensions with a unique stress supermultiplet and anomaly ratio \(1/2<a/c<5/4\). An interacting test defeats an auxiliary sign inequality but satisfies the stronger stress-channel criterion.
 
+The direct [wedge reconstruction result](output/wedge-reconstruction.md) gives the inverse-trace vacuum vector a symmetric affiliated realization in each wedge, under an explicit physical field-to-net qualification. Bounded-region localization additionally requires reality against every selfadjoint exterior product. An ordinary free-field inverse passes all containing-wedge conditions but fails double-cone localization for some compact smearings. That scalar is not a stress trace, so the actual stress/virial Ward action remains the next source of constraints.
+
 The [research state](work/research-state.md) records reviewed findings, source and hypothesis boundaries, the completion audit, and the next calculation. Start there when continuing the investigation.
 
 The decisive target is existence of the local scalar. Checking the algebra of the subsequent stress-tensor improvement, writing an inverse d'Alembertian formally, or finding a conformal extension does not settle that target.
