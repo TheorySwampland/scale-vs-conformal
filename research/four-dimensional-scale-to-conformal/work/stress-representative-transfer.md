@@ -4,6 +4,8 @@ Status: conditional local Ward transfer, scope revised 22 September 2026. The pr
 
 Finite averaging remains valid when the internal-current derivations preserve the specified field spaces and Ward data. Its contractions survive, but its reverse zero implications and its use as a universal proof/counterexample reduction require the conditional transfer theorem.
 
+Subsequent strengthening: [finite current projection](stress-current-projection.md) replaces the full conformal Ward premise by explicit admission of conserved coordinate-current coefficients, their tensor orbit and quadratic iterates. Projecting the supplied traceless tensor to \(\ker q\) preserves its Poincaré and dilation-current actions, so the same \(q\) commutes with the projected quadratic current by local Jacobi. The scalar formula below then applies using that projected tensor, without a full conformal algebra. The proof below retains the earlier stronger framework; the [canonical output](../output/stress-representative-transfer.md) states the stronger result with its precise completion premise.
+
 ## Statement
 
 Retain the five hypotheses, original dilation \(D\), physical algebra, and ordinary common-domain current/Ward interpretation of the [fixed problem](../input/source/four-dimensional-conjecture.md). Let \(T,V\) be its specified canonical representatives and \(\tau=\operatorname{tr}T=\partial\cdot V\). Suppose there is a Hermitian physical tensor \(\Theta\) such that
@@ -92,7 +94,7 @@ qO(y)=i\int d^4z\,\alpha(z^0)\chi(\mathbf z)
 \tag{7}
 \]
 
-Centering changes (4) only by a zero-charge current. After smearing in \(y\), (7) has a joint Schwartz kernel and defines candidate numerical Ward distributions from existing products. This does not independently prove their common-domain realization or membership in the fixed \(\mathcal F\). The same qualification applies to the centered quadratic \(\Theta\) expression and its iterates in [the closed-virial construction](closed-virial-improvement.md#conformal-ward-operation-and-the-original-dilation). Admitting these expressions as cutoff-independent local pointfield operations, including (2), is part of the additional Ward/completion framework, not a consequence of A5's unspecified rule.
+Centering changes (4) only by a zero-charge current. The later [coordinate-current proof](stress-current-projection.md#the-coordinate-current-derivation), together with the [joint-domain construction](current-field-domain.md), establishes the actual common-domain field represented by (7), its cutoff independence, and exact compact membership in the original local polynomial algebra. The quadratic coefficients and their iterates have the same construction. Admission of their pointfield labels into the fixed \(\mathcal F\) remains a completion premise. The argument below still uses (6) from its stronger Ward framework; the new finite projection derives that relation for a suitable auxiliary representative instead.
 
 Vacuum invariance of \(q\) follows from the same weak-limit argument used for a canonical conserved current, now applied to (4). Choose \(\chi=1\) for \(|\mathbf x|<a\) and \(\operatorname{supp}\alpha\subset(-b,b)\), with \(b<a\). Set
 

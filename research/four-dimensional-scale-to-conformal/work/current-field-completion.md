@@ -280,7 +280,7 @@ The reverse direction needs no new condition. The forward direction now has a co
 
 The construction critically uses (11). For an unclosed virial, no physical symmetric traceless tensor (2) has been supplied. Weighting the original traceful stress by the same quadratic polynomial gives a bulk divergence proportional to its trace, so the cutoff argument fails. The result does not construct the conserved-current subtraction that would make \(U\) closed.
 
-It also does not upgrade arbitrary-traceless-stress transfer. That separate proof uses further relations involving the difference of dilation actions and the quadratic current; those relations have not been established by the single translation identity (13). A check of current-coefficient completion in an actual physical framework, and a mechanism forcing transverse or scalar saturation, remain the next obligations.
+The single translation identity (13) does not by itself upgrade arbitrary-traceless-stress transfer. The subsequent [finite current projection](stress-current-projection.md) supplies the remaining relation: it replaces a supplied traceless tensor by a representative fixed by its own internal dilation difference, preserving that same difference and its Ward normalization. Transfer then follows under explicit admission of the coordinate-current coefficients, tensor orbit and quadratic iterates. The [neutral restriction theorem](current-coefficient-restriction.md) proves inheritance of this particular coefficient-recognition schema. Its applicability to an arbitrary intended A5 framework, and a mechanism forcing transverse or scalar saturation, remain open.
 
 ## Review record
 

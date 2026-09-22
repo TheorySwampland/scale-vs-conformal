@@ -1,8 +1,8 @@
 # Minimum over physical stress representatives
 
-Status: finite physical minimization with conditional scalar-transfer criterion, scope revised 2026-09-22. The finite minima, orthogonality identities, closed-vector variations, and spin-zero charge lemma remain valid. A zero minimum gives an admissible physical traceless stress; its transfer to a scalar improvement of the specified stress now requires the additional conformal Ward and field-space closure premise. See the [input-update audit](input-update.md).
+Status: finite physical minimization with conditional scalar-transfer criterion, scope revised 2026-09-22. The finite minima, orthogonality identities, closed-vector variations, and spin-zero charge lemma remain valid. A zero minimum gives an admissible physical traceless stress. Its transfer to the specified scalar target follows either in the earlier full conformal Ward framework or by the new [finite current projection](stress-current-projection.md), under explicit coefficient admission for the traceless witness and required iterates. See the [input-update audit](input-update.md) for the unchanged general A5 boundary.
 
-Keep the original dilation and specified complete pointfield framework. The [stress-transfer theorem](../output/stress-representative-transfer.md) and [closed-virial criterion](../output/virial-reconstruction.md) are conditional under the revised input: their local special-conformal operations must exist, preserve \(\mathcal F\), and obey the required consistency and vacuum Ward framework. Where neutrality is asserted below, the canonical internal-current actions must also be admitted field-preserving derivations. These qualifications do not alter the finite optimization identities.
+Keep the original dilation and specified complete pointfield framework. The [stress-transfer theorem](../output/stress-representative-transfer.md) and [closed-virial criterion](../output/virial-reconstruction.md) remain conditional on physical coefficient admission under the revised input. Their needed current operations now have direct constructions; the new projection proof derives the restricted transfer relations without assuming a full conformal Ward algebra. Where neutrality is asserted below, the canonical internal-current coefficient fields must also be admitted. These qualifications do not alter the finite optimization identities.
 
 ## Vector decomposition
 
@@ -372,7 +372,7 @@ Under the revised assumptions there is the exact implication chain
 \tag{30}
 \]
 
-The minimum is attained, so its zero is equivalent to an admissible traceless stress. A physical scalar improvement gives an allowed paired variation and therefore implies this zero. The reverse implication to an improvement of the specified \(T\) is the conditional stress-transfer theorem, requiring the additional conformal Ward and field-space closure premise; finite Gram positivity does not prove it.
+The minimum is attained, so its zero is equivalent to an admissible traceless stress. A physical scalar improvement gives an allowed paired variation and therefore implies this zero. The reverse implication follows from the [current projection and transfer](stress-current-projection.md) under coefficient admission for that witness, or from the earlier stronger full-Ward premise. Finite Gram positivity alone does not prove it.
 
 If one weighted minimizer \(T_\lambda\) is traceless, it also minimizes \(h_2\) on the affine class and is the minimizer for every positive weight, so all weighted minimizers are traceless and \(\varepsilon_{\mathrm{all}}=0\). The converse from \(\varepsilon_{\mathrm{all}}=0\) to tracelessness of every weighted minimizer uses conditional transfer applied to \((T_\lambda,V_\lambda)\): only then is a nonzero trace known to be removable by a physical scalar variation without changing \(h_2\). Thus the former four-way equivalence is valid with that additional transfer premise, not under A1–A5 alone.
 

@@ -2,6 +2,8 @@
 
 Status: literal field-subspace restriction with conditional completion and transfer, scope revised 22 September 2026. Given the admitted field-preserving current actions and neutral representatives, restriction retains A1–A4, trivializes those current actions, and preserves the post-averaging obstruction coefficients for the literal field content. Inheritance of revised A5's admissible completion rule is an additional requirement. Universal-proof and counterexample reductions also require conditional stress transfer. See the [input-update audit](input-update.md).
 
+Subsequent progress: the [coefficient-restriction theorem](current-coefficient-restriction.md) proves inheritance of the explicit conserved-current recognition schema, using exact neutral polynomial smearings and the neutral joint-word domain. The [finite current projection](stress-current-projection.md) supplies scalar transfer under that schema without assuming a full conformal Ward algebra. These results close the two corresponding steps for frameworks with that specific property. They do not establish inheritance of every admissible A5 completion rule.
+
 ## Setup
 
 Start with the [revised five hypotheses](../input/source/four-dimensional-conjecture.md) in a fixed pointfield space \(\mathcal F\), with smeared algebra denoted \(\mathcal A\), and keep the original \(D\). Assume that for every \(X\in C_3(\mathcal A)\) the conserved-current derivation \(q_X\) exists on and preserves \(\mathcal F\) and the relevant Ward data. This all-current premise includes the optimizer \(J_*\) and every current later restricted to the neutral space. A4 does not assert it for arbitrary conserved currents, and A5's unspecified completion does not supply it. Let \(\bar T,\bar V\) be the corresponding canonical averaged representatives. They obey
@@ -41,7 +43,7 @@ W_{\tau_0\tau_0}=\bar e_{\min}s^2H(p).
 \tag{2}
 \]
 
-Moreover, \(W\) has zero transverse pairing with every original conserved dimension-three current, and \(\tau_0\) is orthogonal to \(\Box\mathcal S_2(\mathcal A)\). Averaging may decrease these numerical coefficients. Agreement of their zero conditions with the initial pair additionally uses the conformal Ward premise of the conditional stress-transfer and closed-virial results.
+Moreover, \(W\) has zero transverse pairing with every original conserved dimension-three current, and \(\tau_0\) is orthogonal to \(\Box\mathcal S_2(\mathcal A)\). Averaging may decrease these numerical coefficients. Agreement of their zero conditions with the initial pair follows under coefficient admission for the corresponding traceless witnesses and finite-projection transfer; the earlier stronger conformal Ward framework is another sufficient premise.
 
 ## Literal physical subalgebra
 
@@ -142,12 +144,12 @@ In particular its optimal conserved-current subtraction is zero. The current-sub
 
 ## Meaning of the reduction
 
-An initial failure of scalar improvement gives \(e_{\min}>0\). It need not give \(r_{\mathrm T}>0\), or positive post-averaging coefficients, under the revised assumptions alone. Those reverse implications use the additional conformal Ward premise of the [conditional transfer and closed-virial theorems](../output/stress-representative-transfer.md). Under that premise, and if the literal restriction satisfies a specified compatible A5 completion rule, equations (1)–(9) give the claimed counterexample reduction to trivial canonical-current Ward actions.
+An initial failure of scalar improvement gives \(e_{\min}>0\). It need not give \(r_{\mathrm T}>0\), or positive post-averaging coefficients, under the revised assumptions alone. Those reverse implications now follow under the explicit coefficient-admission premise of the [projection and transfer theorem](stress-current-projection.md), as well as in the earlier stronger Ward framework. The required coefficient-recognition schema inherits to the literal restriction. A universal theorem stated for a broader A5 completion class still needs that class's separate compatibility check.
 
 A scalar \(L_{\mathcal B}\) constructed in the literal neutral pointfield space is an original physical field. If \(\Box L_{\mathcal B}=\tau_0\) holds in the cyclic restriction, injectivity lifts it to \(\mathcal F\), and \(L_*+L_{\mathcal B}\) improves \(\bar T\). These lifting statements remain valid. Inferring an improvement of the initial \(T\) additionally uses conditional stress transfer, while invoking a universal theorem for the restricted framework additionally requires its A5 admissibility. Thus the full universal-proof/counterexample reduction carries both qualifications.
 
-No saturation follows from (7). Currents with trivial Ward action can retain nonzero transverse two-point functions. Even proving \(\bar r_{\mathrm T}=0\) leaves the conditional scalar reconstruction and transfer steps unless their additional Ward premise has been established in the chosen complete field framework.
+No saturation follows from (7). Currents with trivial Ward action can retain nonzero transverse two-point functions. Under the inherited coefficient-recognition schema, \(\bar r_{\mathrm T}=0\) now supplies the scalar through the reviewed current construction and transfer. Without that property or another justified reconstruction framework, the scalar-membership step remains conditional.
 
 ## Review
 
-The earlier review checked literal restriction, injectivity, inherited covariance and Ward normalization, and retention of the post-averaging coefficients. Its former A5 inheritance and unconditional reverse-reduction claims are superseded by the [input-update audit](input-update.md). The algebraic restriction identities are preserved; admissible completion and conformal Ward transfer remain explicit additional requirements.
+The earlier review checked literal restriction, injectivity, inherited covariance and Ward normalization, and retention of the post-averaging coefficients. Its former A5 inheritance and unconditional reverse-reduction claims are superseded by the [input-update audit](input-update.md). The algebraic restriction identities are preserved. The explicit coefficient-recognition schema now inherits to the literal restriction and supplies the conditional transfer described above; admissibility for a broader A5 completion remains separate.
