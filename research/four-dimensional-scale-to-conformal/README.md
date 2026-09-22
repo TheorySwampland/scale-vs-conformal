@@ -26,6 +26,8 @@ A [physical conserved-current criterion](output/virial-reconstruction.md) now pr
 
 The earlier [energy-bound construction](work/primitive-energy-bound.md) remains useful for generic closed fields without the physical stress/current mechanism. Its extra estimates are no longer needed to settle the closed stress/virial case. A separate [genuine trace-kernel calculation](work/trace-contact-kernel.md) shows exactly how Ward contacts correct ordinary time-ordered division, while leaving the general divided-kernel locality problem explicit.
 
+Three further calculations constrain the remaining transverse problem. [Internal current actions](work/current-action-residual.md) commute with both finite projections and preserve the optimized residual space; neutrality still requires a trace condition on stress variations with zero Ward charge. A [transverse probe test](work/transverse-probe-diagnostic.md) measures the residual by a positive compact-source norm, while gradient and null probes can miss it. The [energy-flux calculation](work/virial-energy-flux.md), under explicit additional detector premises, admits a nonzero residual and shows why two-point current orthogonality does not imply mixed stress-correlator decoupling.
+
 The [research state](work/research-state.md) records reviewed findings, source and hypothesis boundaries, the completion audit, and the next calculation. Start there when continuing the investigation.
 
 The decisive target is existence of the local scalar. Checking the algebra of the subsequent stress-tensor improvement, writing an inverse d'Alembertian formally, or finding a conformal extension does not settle that target.
