@@ -1,8 +1,10 @@
 # Closure obstruction for a Gaussian trace limit
 
-Status: independently reviewed sufficient limit theorem and a precise missing-bound diagnosis, 22 September 2026. The [exact Gaussian-trace exclusion](../output/gaussian-trace-exclusion.md) is stable under scalar correlation limits if the mixed stress distributions and the stress acting on each fixed scalar polynomial source have suitable uniform bounds. Uniform stress vacuum norms alone do not supply the latter condition.
+Status: independently reviewed sufficient limit theorem and domain-reconstruction diagnosis, 22 September 2026, with a weaker exclusion and gap consequence added 23 September. The [exact Gaussian-trace exclusion](../output/gaussian-trace-exclusion.md) is stable under scalar correlation limits if the mixed stress distributions and the stress acting on each fixed scalar polynomial source have suitable uniform bounds. Those stronger bounds support the full stress action reconstructed below.
 
 The proof reconstructs the Gaussian cyclic space and a symmetric stress action on its polynomial domain. It does not need a complete limiting stress-field hierarchy, an ambient bounded net, or preservation of the entire physical scaling spectrum. The uniform closure assumptions below are additional estimates on a sequence of theories; they have not been derived from a bounded stress two-point coefficient alone. Consequently this result is not a quantitative saturation theorem for the original conjecture.
+
+The subsequent [spectral-crossing theorem](gaussian-spectral-crossing.md) bypasses that stress reconstruction. For exclusion it needs only scalar two- and four-point Gaussian convergence, a common raw middle-ordering bound and fixed-test stress vacuum bounds. The endpoint bounds follow automatically. Its commutator-gap corollary retains all-scalar compactness but removes the full mixed and nonvacuum stress-action bounds; the original sufficient proofs below remain valid.
 
 ## Sufficient sequence hypothesis
 
@@ -167,6 +169,8 @@ Then \(T_n\Omega_n=0\), \(\|b_n\|\to0\), but \(\langle b_n,T_nb_n\rangle=1\). Th
 
 Accordingly, the present argument does not prove that bounded canonical stress vacuum norms and scalar convergence alone are inconsistent. It proves inconsistency after the explicit polynomial-source bounds and mixed distribution compactness are supplied. Whether the original Ward, positivity, and locality hypotheses force those uniform estimates is a separate quantitative question.
 
+This diagnosis concerns reconstructing a stress action on the whole polynomial domain. The later spectral-crossing exclusion avoids that requirement and needs neither a global middle null quotient nor nonvacuum stress vectors. Its remaining extra sequence assumption is common tempered control of the raw middle ordering; the finite-dimensional illustration above supplies no physical counterexample to that strengthened result.
+
 ## A finite fourth-order gap for a uniformly bounded class
 
 There is a useful compactness consequence after the [four-point rigidity theorem](four-point-gaussian-rigidity.md) is supplied. Let \(\mathfrak C\) be a class of theories with the same original stress and scale conventions. Suppose all scalar and all mixed Wightman distributions with at most two stress insertions obey common Schwartz bounds, one bound for each word. Suppose also that their trace spectral coefficients satisfy
@@ -203,6 +207,8 @@ To prove this, choose a countable real compact test family dense on every member
 Positivity, adjoints, locality, spectrum, and exact dimension-four covariance pass to the scalar limit. Its two-point coefficient has a finite subsequential limit \(c_*\geq c_0\); the uniform two-point bound gives the required upper bound. Continuity of the limiting second- and fourth-order distributions makes every enumerated defect zero, then every real compact-pair defect in \(O\) zero by density. The reconstructed scalar is cyclic by construction and has the ordinary Reeh–Schlieder property. The rigidity theorem, including its translation/dilation enlargement from \(O\), therefore makes its full hierarchy Gaussian. The sequence theorem above now yields a contradiction.
 
 The probes and \(\varepsilon\) depend on \(\mathfrak C\), its full collection of uniform bounds, \(c_0\), and \(O\). This argument gives neither explicit probes nor a universal numerical lower bound. It does not replace those class-wide assumptions by a bound on the stress vacuum norm alone. It also does not show that the optimized trace coefficient of an arbitrary physical theory vanishes.
+
+**Weaker current corollary.** Equation (17) also holds if one retains common bounds for every scalar order but replaces all mixed-word bounds by just the raw \(\tau T\tau\) joint Schwartz bound and \(\sup_{\mathcal Q\in\mathfrak C}\|T_{\mathcal Q}(h)\Omega_{\mathcal Q}\|<\infty\) for every fixed \(h\). Scalar reconstruction and the pure-scalar rigidity step still yield a Gaussian subsequence. The [spectral-crossing theorem](gaussian-spectral-crossing.md#finite-probe-consequence) then excludes it without reconstructing a limiting stress operator. No higher mixed distribution or two-stress/nonvacuum norm bound is used in that corollary. All-scalar compactness remains an explicit premise of this commutator-gap proof; the separate full-Wick-discrepancy gap needs only scalar orders two and four.
 
 ## Limit scope
 

@@ -1,6 +1,6 @@
 # Exclusion of an exact generalized-free stress trace
 
-Status: independently reviewed theorem, 22 September 2026. The result excludes one proposed branch of the [original problem](../input/source/four-dimensional-conjecture.md). The general scale-to-conformal conjecture remains unresolved.
+Status: independently reviewed theorem, 22 September 2026, with its conditional limit consequence strengthened 23 September. The result excludes one proposed branch of the [original problem](../input/source/four-dimensional-conjecture.md). The general scale-to-conformal conjecture remains unresolved.
 
 ## Statement
 
@@ -73,6 +73,12 @@ W_{4,\tau}^{\mathrm T}=0.}
 \]
 
 For a nonzero trace, every nonempty double cone contains a real test pair with \(\mathcal C_\tau(f,g)>0\). This supplies no uniform numerical lower bound. The complete finite-order proof and local rescaling argument are in [four-point rigidity](../work/four-point-gaussian-rigidity.md).
+
+## Conditional limit consequence
+
+The [spectral-crossing theorem](../work/gaussian-spectral-crossing.md) also excludes a sequence whose scalar two- and four-point Wightman distributions tend to a nonzero Gaussian pair, provided the raw middle \(OTO\) ordering has a common joint Schwartz bound and \(\|T(h)\Omega\|\) is uniformly bounded for every fixed stress test. The scalar has fixed original dimension \(\Delta>1\), and stress dimension four and canonical translation normalization are retained. Two locality identities and one-sided spectral uniqueness replace the earlier nonvacuum stress norm bound; endpoint bounds follow from the scalar fourth-order and stress vacuum bounds.
+
+For uniformly bounded classes with scalar coefficient bounded away from zero, this gives a finite local-probe gap for the full Wick discrepancy using scalar orders two and four. A finite commutator gap follows when all scalar orders additionally have common bounds. Neither conclusion needs a full mixed stress hierarchy or a reconstructed limiting stress operator. The remaining middle bound is explicit, and neither gap has a universal numerical value. These statements do not make an arbitrary optimized trace Gaussian.
 
 ## Consequence for the conjecture
 
