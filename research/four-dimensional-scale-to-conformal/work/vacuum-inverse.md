@@ -81,6 +81,10 @@ The subsequent [causal reconstruction analysis](causal-reconstruction.md) makes 
 
 Yonekura's [arXiv:1403.4939v1](https://arxiv.org/abs/1403.4939v1), especially “Well-definedness” and “Locality,” addresses a stronger multipoint reconstruction under explicit crossing and momentum-analyticity assumptions. The present calculation establishes only the vacuum-vector step and does not import those assumptions.
 
-## Next test
+## Wedge reconstruction and next test
 
-The regular scaling spectrum makes the existing dimension-two scalar space finite dimensional. Projecting \(\ell(f)\) onto that space should measure exactly the part of the trace that no physical scalar improvement removes. A proof must force this residual norm to zero using a constraint beyond the vacuum two-point spectral form. The mixed stress-tensor Ward identities and the physical virial current are the next available data; positivity of the displayed measure alone leaves \(c>0\) allowed.
+The projection onto the finite physical dimension-two scalar space has been carried out in the [spectral obstruction](../output/improvement-obstruction.md): its residual squared norm measures exactly the part of the trace that no physical scalar improvement removes. A proof must force this residual to vanish using information beyond the vacuum two-point form.
+
+The subsequent [wedge reconstruction](wedge-vacuum-inverse.md) proves that real bounded functions of total mass square preserve the wedge Tomita real space. With the stated physical field-affiliation input, the cutoff limit therefore puts \(\ell(f)\) in every wedge containing its support and supplies a symmetric affiliated operator on a domain for each fixed wedge. This advances the vacuum construction without supplying the three field-level requirements above.
+
+The next vector-level condition is [reality against all selfadjoint exterior products](wedge-reconstruction-gap.md), not just each exterior wedge separately. The [inverse of \(:\!\phi^4\!:\) in the ordinary free scalar theory](wedge-intersection-witness.md) fails double-cone localization for some compact smearings while passing every wedge condition. It is not a stress trace. The actual mixed stress/virial Ward action must therefore enter any proof that the trace inverse passes the stronger test.

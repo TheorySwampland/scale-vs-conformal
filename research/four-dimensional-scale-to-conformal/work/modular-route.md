@@ -117,6 +117,8 @@ The conclusion is limited but decisive for a common shortcut: complete ANEC posi
 
 ## Remaining task
 
+A separate [wedge inverse calculation](wedge-vacuum-inverse.md) now extracts a useful consequence that does not require geometric ball flow. The modular translation relations make every real bounded mass-square multiplier preserve the wedge real space. With the stated physical affiliation input, the inverse-trace vacuum vector is therefore wedge localized and has a symmetric wedge-affiliated representative. The [bounded-region audit](wedge-reconstruction-gap.md) identifies the missing exterior-product reality condition; an [ordinary free-field witness](wedge-intersection-witness.md) shows that all wedge conditions together do not suffice for a generic inverse vector. This result strengthens the wedge starting point without deriving the desired ball or point-field conclusion.
+
 The promising new input would be an identity controlling the **non-geometric part of ball modular flow** through the virial current, derived from the physical local-current assumptions, together with a positivity or equality condition forcing that part to be a physical local scalar improvement. Neither wedge modular covariance nor the cited null-plane result supplies such an identity.
 
 Hypothesis 3 has not entered either derived lemma. Its finite local operator content might help turn an independently obtained constraint into a finite-dimensional improvement problem, but it is not itself a theorem about the modular Hamiltonian of a ball. Hypothesis 5 remains essential: reconstructing a scalar in an enlarged net, or only as a nonlocal modular operator, would not meet the conjecture.
