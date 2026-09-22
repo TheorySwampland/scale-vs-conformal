@@ -15,6 +15,8 @@ Keep the original dilation \(D\), physical operator algebra, and specified field
 
 and generates the same translation and Lorentz Ward actions as \(T\). Assume the [coefficient-admission property](../work/stress-current-projection.md#statement) for its conserved coordinate-current difference, the finite \(q\)-stable dimension-four tensor space, and the required quadratic-current coefficients and scalar iterates. The joint-domain and conserved-flux constructions give the actual local fields and their mixed products. Every compact coefficient smear is already in the original polynomial algebra of the same region; recognition of the pointfield labels by the chosen completion is the remaining premise. No globally implemented special-conformal charge or local potential for \(\Theta-T\) is assumed. Then a Hermitian physical \(L\) of original dimension two satisfies \(\Box L=\tau\).
 
+The [point-splitting theorem](../work/current-point-splitting.md) supplies a generic sufficient local-product rule for that admission: every required coefficient and finite iterate is an unsubtracted shrinking product construction with separated insertion times, exactly constant as a represented operator and in all finite mixed products. An OPE must control those singularly rescaled Lorentzian tests to supply the same premise. A5 has not specified this rule universally, and a spacelike-only or merely pointwise OPE is insufficient.
+
 Let \(q=\mathsf D_\Theta-\mathsf D\) be the constructed local dilation difference. The finite projection below produces \(\bar\Theta\) with \(q\bar\Theta=0\) and \(\mathsf D_{\bar\Theta}=\mathsf D_\Theta\). Let \(\mathsf K_\mu\) denote the quadratic-current coefficient operation of this projected tensor, and set
 
 \[
@@ -66,6 +68,8 @@ Apply local Jacobi to the quadratic current of \(\bar\Theta\). Its \(q\)-variati
 \]
 
 The [projection proof](../work/stress-current-projection.md#quadratic-current-relation-after-the-projection) derives these limited relations before scalar extraction. It assumes no \([\mathsf K,\mathsf K]\) relation, special-conformal vacuum invariance, or global \(\mathsf K\) operator. Equality of the internal derivations after projection is essential; equality of their current densities is not asserted.
+
+The [remaining-algebra diagnostic](../work/quadratic-current-algebra.md) records why finite grading alone does not supply an omitted commutator relation: a physical Maxwell coordinate current generates a non-vacuum-invariant antisymmetric action of negative dimension. The actual quadratic action annihilates every existing dimension-two antisymmetric field, so that shift is not an example of noncommuting \(\mathsf K\)'s. No full-algebra conclusion is needed for this transfer formula.
 
 For \(A_\rho=\mathsf K_\rho\tau\), applying this algebra twice to stress conservation gives, after scalar extraction,
 

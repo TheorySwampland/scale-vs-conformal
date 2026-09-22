@@ -28,6 +28,8 @@ The additional **current-coefficient completion property** is that the chosen fr
 
 This is a sufficient property to check in a specified A5 framework, not a proposed replacement for A5 and not a consequence of its present prose. Admitting these pointfield labels does not add compact smeared operators to \(\mathcal P_{\mathrm{pol}}(O)\). Nevertheless a linear pointfield space is distinct from its smeared polynomial algebra: membership in the latter does not logically declare membership in an independently selected \(\mathcal F\). The property does not admit fields merely because they commute at spacelike separation with the original family.
 
+The subsequent [point-splitting theorem](current-point-splitting.md) realizes these coefficients as unsubtracted shrinking limits with strictly separated insertion times. Each represented operator and every finite mixed product is exactly constant in its splitting scale. This supplies a generic sufficient local-product admission rule, while leaving its applicability to A5 explicit. The [free-scalar calculation](free-current-coefficient.md) verifies the finite compact-polynomial formula directly, including its central Wick cancellation and causal Green flux.
+
 Under this property, (1) implies a Hermitian \(L\in\mathcal F_2^{\mathrm{sc}}\) with
 
 \[
@@ -279,6 +281,8 @@ r_{\mathrm T}=0\quad\Longleftrightarrow\quad e_{\min}=0.
 The reverse direction needs no new condition. The forward direction now has a concrete local-product and domain construction; assuming a full conformal Ward algebra is unnecessary for this closed-residual implication. The revised input remains unchanged, and (21) is not promoted to a theorem under its unspecified completion rule alone.
 
 The construction critically uses (11). For an unclosed virial, no physical symmetric traceless tensor (2) has been supplied. Weighting the original traceful stress by the same quadratic polynomial gives a bulk divergence proportional to its trace, so the cutoff argument fails. The result does not construct the conserved-current subtraction that would make \(U\) closed.
+
+The [polynomial completion theorem](coordinate-current-minimum.md#the-quadratic-completion-class) sharpens this limitation: adding any physical dimension-three rank-three linear coordinate coefficient and any dimension-two rank-two constant coefficient to that fixed quadratic stress current makes it conserved if and only if \(r_{\mathrm T}=0\) already. The theorem retains possible separately conserved boundary-spectrum terms; it does not discard them or exclude currents with other leading coefficients.
 
 The single translation identity (13) does not by itself upgrade arbitrary-traceless-stress transfer. The subsequent [finite current projection](stress-current-projection.md) supplies the remaining relation: it replaces a supplied traceless tensor by a representative fixed by its own internal dilation difference, preserving that same difference and its Ward normalization. Transfer then follows under explicit admission of the coordinate-current coefficients, tensor orbit and quadratic iterates. The [neutral restriction theorem](current-coefficient-restriction.md) proves inheritance of this particular coefficient-recognition schema. Its applicability to an arbitrary intended A5 framework, and a mechanism forcing transverse or scalar saturation, remain open.
 

@@ -1,6 +1,6 @@
 # Conserved-current criterion for physical improvement
 
-Status: exact transverse criterion and conditional scalar reconstruction, scope revised 2026-09-22. Under the updated five hypotheses, zero transverse obstruction gives a physical closed virial residual and a physical canonical traceless stress with unchanged Poincaré Ward action. The earlier scalar proof below uses a conformal Ward action preserving the specified pointfield space. A subsequent [current-coefficient construction](../work/current-field-completion.md) derives the required limited operations and supplies an alternative sufficient completion property, without assuming a full conformal Ward algebra. A5 leaves admission of these constructed fields unspecified. See the [input-update audit](../work/input-update.md).
+Status: exact transverse criterion and conditional scalar reconstruction, strengthened 2026-09-22. Zero transverse obstruction gives a physical closed virial residual and a physical canonical traceless stress with unchanged Poincaré Ward action. The [current-coefficient construction](../work/current-field-completion.md) derives the limited operations needed to extract its scalar, without assuming a full conformal Ward algebra. The coefficients are also [unsubtracted point-splitting limits](../work/current-point-splitting.md) with exactly constant represented values and separated insertion times. Admission under the chosen physical local-product completion remains explicit; A5 has not supplied that rule universally. See the [input-update audit](../work/input-update.md).
 
 ## Transverse obstruction
 
@@ -53,13 +53,46 @@ The [scalar obstruction](improvement-obstruction.md) always obeys
 \boxed{e_{\min}=0\quad\Longrightarrow\quad r_{\mathrm T}=0.}
 \]
 
-Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse, and hence the former zero equivalence, follows under either the additional Ward premise below or the explicit [current-coefficient completion property](../work/current-field-completion.md#result-and-scope).
+Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse follows under the explicit [current-coefficient completion property](../work/current-field-completion.md#result-and-scope), supplied for example by the local-product rule below. The earlier stronger full-Ward proof remains another sufficient framework.
 
 Subtracting \(J_*\) changes the scale current by a conserved current. The proof retains the **original** \(D\) and treats the current's internal Ward action explicitly; no shifted real-spectrum assumption or globally implemented internal charge is needed.
 
-## Conditional physical Ward reconstruction
+## Polynomial current criterion
 
-The additional premise is a regular local conformal Ward framework for the constructed \(\Theta\): the dilation and special-conformal operations exist on the common domain, their translated coefficient fields and the iterates used below belong to the fixed \(\mathcal F\), and they obey the required Ward algebra, covariance, consistency, and vacuum Ward identities. The induced internal action must preserve the relevant finite field spaces. These properties are not inferred from conserved coordinate currents or from an unspecified A5 completion. No globally implemented special-conformal charge is required. The algebra below does not separately use special-conformal vacuum annihilation; the physical Ward interpretation nevertheless needs its appropriate consistency framework.
+There is also an exact current-level version of transverse saturation. Keep the leading quadratic stress expression fixed and allow arbitrary existing physical coefficients of the indicated dimensions:
+
+\[
+\mathcal J_{\mu;\rho}(x)
+=(2x_\rho x^\nu-x^2\delta_\rho{}^\nu)T_{\mu\nu}(x)
++x^\nu C_{\mu;\rho\nu}(x)+E_{\mu\rho}(x),
+\qquad \Delta_C=3,\quad\Delta_E=2.
+\]
+
+No symmetry is required of the rank-three \(C\) or rank-two \(E\). The [coordinate-current theorem](../work/coordinate-current-minimum.md#the-quadratic-completion-class) proves
+
+\[
+\boxed{\exists\,C,E:\ \partial^\mu\mathcal J_{\mu;\rho}=0
+\quad\Longleftrightarrow\quad r_{\mathrm T}=0.}
+\]
+
+This statement uses physical field identities and spectral positivity before assuming any Ward action of \(\mathcal J\). Nonvector rank-three components have only boundary spectrum at dimension three. Their divergences cannot cancel the continuous-spectrum vector contribution, so their coordinate currents are separately conserved and do not change the condition. The vector part and the double divergence of \(E\) then exhibit \(V\) as a physical closed vector plus a physical conserved current.
+
+Conversely a closed residual \(U\), with \(\partial\cdot U=\tau\), gives the explicit conserved completion
+
+\[
+\mathcal J_{\mu;\rho}
+=(2x_\rho x^\nu-x^2\delta_\rho{}^\nu)T_{\mu\nu}
+-2x_\rho U_\mu
++\tfrac23(x_\mu U_\rho-\eta_{\mu\rho}x\cdot U).
+\]
+
+Thus searching for this completion already asks for transverse saturation. Coefficient admission cannot replace the missing conservation. Independent leading quadratic tensors, higher coordinate degree and nonpolynomial currents are outside the stated class; no claim excludes those routes.
+
+## Conditional coefficient reconstruction
+
+The additional premise admits the constructed quadratic-current coefficient on the closed residual and the required internal-current iterates on the relevant dimension-two and dimension-four scalar spaces into the fixed \(\mathcal F\). Their local field existence, compatible products, covariance and the limited current relation used below are proved in the [construction](../work/current-field-completion.md), with the [joint-domain realization](../work/current-field-domain.md). The realization containing all original domain vectors uses the stated standard all-domain weak-temperedness condition; compact coefficient smears already preserve the original domain by exact polynomial formulas. No \([K,K]\), special-conformal vacuum invariance or global conformal charge is assumed.
+
+A sufficient generic completion rule is closure under the [off-diagonal local-product limits](../work/current-point-splitting.md#a-sufficient-local-product-closure-rule) proved there. Choose a normalized time profile supported in \((a,b)\), \(a>0\), and a spatial plateau containing its causal shadow. With \(h_\varepsilon(z)=\varepsilon^{-1}\beta(z^0/\varepsilon)\zeta(\mathbf z/\varepsilon)\), the conserved commutator coefficient paired against \(h_\varepsilon\) is the same operator for every \(\varepsilon>0\). Its paired insertion points never collide. Compact center smearings are exact finite polynomials with separated insertion-time supports inside the same open region, and every finite mixed product is unchanged as the profiles shrink. The rule must admit limits of these product constructions, rather than merely close \(\mathcal F\) under limits of its own elements. A spacelike-only OPE or an uncontrolled pointwise limit does not provide it.
 
 Assume \(r_{\mathrm T}=0\), so the physical residual \(U=V-J_*\) is curl free. Define
 
@@ -79,9 +112,9 @@ The translation improvement is a superpotential. For Lorentz transformations the
 =-\int d^3x\,x_j\partial_iC_j=0.
 \]
 
-Thus the Poincaré Ward action is unchanged without assuming a scalar primitive. This part follows from the updated assumptions and gives conserved coordinate conformal currents. Using those currents as local conformal Ward actions is the additional premise just stated; the [revised improvement proposition](../input/source/four-dimensional-conjecture.md) explicitly separates those conclusions.
+Thus the Poincaré Ward action is unchanged without assuming a scalar primitive. This gives conserved quadratic coordinate currents. Their required coefficient operations are constructed by conserved causal flux; the stated additional premise concerns their pointfield admission. The [revised improvement proposition](../input/source/four-dimensional-conjecture.md) remains correct to distinguish current conservation from an entire conformal Ward realization.
 
-Let \(q\) be the internal Ward derivation of \(J_*\). The current identity gives
+Let \(q\) be the internal derivation constructed from the conserved current \(J_*\). The current identity gives
 
 \[
 j^\Theta_\mu-j^D_\mu
@@ -91,16 +124,16 @@ j^\Theta_\mu-j^D_\mu
 \mathsf D_\Theta=\mathsf D+q.
 \]
 
-For the field-preserving \(q\) supplied by the additional framework, canonical scaling and current covariance give preservation of original dimensions and commutation with translations. Write
+For this admitted \(q\), canonical scaling and the conserved-current construction give preservation of original dimensions and commutation with derivatives. Write
 
 \[
 A_{\rho\nu}=(\mathsf K_\rho U_\nu)(0),
 \qquad S=A^\rho{}_\rho.
 \]
 
-Here the origin notation means the translated local coefficient of the assumed special-conformal Ward action. Its closure on \(\mathcal F\), together with original scale covariance, makes \(A\) a physical dimension-two tensor and \(S\) a Hermitian physical scalar. Joint smearing of original products alone would not establish their membership under revised A5. No conformal-primary assignment to \(U\) is assumed.
+Here the origin notation means the translated coefficient of the quadratic-current construction. Original scale covariance makes \(A\) a dimension-two tensor; the admission premise makes it and its Hermitian scalar trace physical. Exact compact-polynomial membership alone does not identify their pointfield labels with members of an independently chosen \(\mathcal F\). No conformal-primary assignment to \(U\) is assumed.
 
-Applying the translation–special-conformal Ward algebra to the vanishing curl gives
+Differentiating the quadratic-current coordinate polynomial gives its translation relation. Applying that proved relation to the vanishing curl yields
 
 \[
 \partial_\mu A_{\rho\nu}-\partial_\nu A_{\rho\mu}
@@ -121,7 +154,7 @@ The antisymmetric part of \(A\) drops out of its double divergence. Scale-theory
 \boxed{\Box(S/16)=(1+q/2)\tau.}
 \]
 
-The [full conditional proof](../work/closed-virial-improvement.md) retains the compact-charge candidate for \(S(f)\), derives the Ward coefficients, and checks the dimension-two tensor statement against DKST Appendix A. Admitting that candidate as a pointfield is part of the additional framework.
+The [current construction](../work/current-field-completion.md) proves the coefficient and this restricted relation. The [earlier full-Ward derivation](../work/closed-virial-improvement.md) records the same contraction coefficients and checks the dimension-two tensor statement against DKST Appendix A. Admitting the constructed coefficient as a pointfield remains the explicit completion step.
 
 ## Finite internal-current inverse
 
@@ -164,10 +197,10 @@ in the stipulated physical field algebra. If \(J_*=0\), the construction reduces
 
 The earlier [compact-primitive and exterior-product proof](../work/virial-vector-split.md) and [energy-controlled field construction](../work/primitive-energy-bound.md) remain valid. They concern what can be recovered from a closed vector and its vacuum inverse with specified analytic or net assumptions. Their domain and affiliation qualifications cannot be dropped for generic fields.
 
-For the actual stress/virial system with \(r_{\mathrm T}=0\), the derivative construction gives the traceless stress directly. Under the additional conformal Ward and field-space closure premise, the argument then constructs a scalar through those admitted local operations. It uses no inverse-field energy bound or larger-net identification. The revised assumptions alone do not yet remove the pointfield membership and Ward-realization questions.
+For the actual stress/virial system with \(r_{\mathrm T}=0\), the derivative construction gives the traceless stress directly. The proved local coefficient operations then extract the scalar under the specified product-limit admission rule, without an inverse-field energy bound or larger-net identification. The revised assumptions alone do not specify that admission rule.
 
-The general conjecture is still unresolved. This route needs both a reason for \(r_{\mathrm T}=0\) and a scalar reconstruction valid in the chosen field framework; the displayed reconstruction is conditional on the additional Ward premise. The [coordinate-current diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) continues to exclude the earlier shortcut for a residual with nonzero curl.
+The general conjecture is still unresolved. This route needs both a reason for \(r_{\mathrm T}=0\) and justification of the stated local-product admission in the intended field framework. The [coordinate-current diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) continues to exclude the earlier shortcut for a residual with nonzero curl.
 
 ## Review
 
-The original reviews checked the vector improvement, boost Ward term, general-\(q\) curl identity, proposed Ward-field operation, weak-vacuum limit, and both finite inverses against the former formulation. The [input-update audit](../work/input-update.md) supersedes the earlier unconditional scalar-reconstruction scope: those algebraic checks do not supply the missing conformal Ward and field-space closure premise. The [reproducible Wolfram check](../work/verify-closed-virial.wl) verifies stress identities and Ward coefficients, not their symmetry realization.
+The original reviews checked the vector improvement, boost Ward term, general-\(q\) curl identity, weak-vacuum limit, and both finite inverses against the former formulation. Subsequent independent reviews established the joint-domain and conserved-coefficient construction, with explicit pointfield admission. The present point-splitting strengthening makes a sufficient local-product rule precise while retaining the [input-update scope](../work/input-update.md). The [reproducible Wolfram check](../work/verify-closed-virial.wl) verifies stress identities and contraction coefficients; it was not rerun as evidence for the new analytic limit.
