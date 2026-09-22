@@ -82,10 +82,10 @@
     ]
   },
   "revalidation": {
-    "checked_at": "2026-09-23T01:29:27+08:00",
+    "checked_at": "2026-09-23T02:02:37+08:00",
     "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
     "method": [
-      "Fresh full-history clone of reference_repository",
+      "Reuse the clean independent full-history reference checkout created at the previous check",
       "git pull --ff-only in the independent reference checkout",
       "git ls-remote --symref for HEAD, all refs/heads/* and refs/tags/*",
       "Compare the complete tracked research-material tree, fetched bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
@@ -103,8 +103,8 @@
     "archived_files_verified": 5,
     "source_changed": false,
     "new_archive_created": false,
-    "reviewed_research_checkpoint": "7b312c7",
-    "control_alignment": "Retain the physical scalar-improvement goal and explicit coefficient admission. Incorporate the supplied canonical traceless-stress vacuum theorem (46ad2f9), which requires neither coefficient admission nor prior bracket closure, and exact nonconserved-current defects, own-trace poles and finite Ward-moment bounds (7b312c7). Preserve conditional local bracket closure, arbitrary A5 field-preservation and global-implementation qualifications; universal saturation, unsubtracted-limit existence and moving-source uniformity remain unproved. Exclude the uncommitted Gaussian spectral-crossing draft pending lead integration."
+    "reviewed_research_checkpoint": "1cecd85",
+    "control_alignment": "Retain the physical scalar-improvement goal and explicit coefficient admission. Incorporate committed Gaussian spectral crossing (eaa68d3): second/fourth-order Gaussian limit exclusion and the full Wick gap need common middle-ordering distribution bounds and fixed-test stress vacuum bounds; the commutator gap additionally retains all scalar orders. Incorporate local endpoint continuation (1cecd85), which supplies only fixed-neighborhood analytic bounds and convergence near a Euclidean middle insertion. Global tempered middle continuation, Ward passage and universal saturation remain unproved. Exclude the uncommitted endpoint-polynomial draft and message-only infrared/Ward proposals pending research integration."
   },
   "revalidation_history": [
     {
@@ -154,6 +154,31 @@
       "new_archive_created": false,
       "reviewed_research_checkpoint": "07e667a",
       "control_alignment": "Retain the physical scalar-improvement goal and explicit field admission; incorporate reviewed point-splitting admission, fixed quadratic-current completion criterion and action uniqueness, and local bracket closure for a supplied projected traceless stress under first-through-third coefficient admission. Keep vacuum Ward consistency, arbitrary field-space preservation, global implementation and universal saturation separate; exclude pending research drafts."
+    },
+    {
+      "checked_at": "2026-09-23T01:29:27+08:00",
+      "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
+      "method": [
+        "Fresh full-history clone of reference_repository",
+        "git pull --ff-only in the independent reference checkout",
+        "git ls-remote --symref for HEAD, all refs/heads/* and refs/tags/*",
+        "Compare the complete tracked research-material tree, fetched bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
+        "Verify previous_version file hashes"
+      ],
+      "remote_head_ref": "refs/heads/main",
+      "remote_head_commit": "ec7d0f600248703eba74f436b09c57ddc20aeaa8",
+      "remote_branches": {
+        "main": "ec7d0f600248703eba74f436b09c57ddc20aeaa8"
+      },
+      "remote_tags": {},
+      "pull_result": "Already up to date.",
+      "source_files_verified": 7,
+      "relative_link_replacements_verified": 7,
+      "archived_files_verified": 5,
+      "source_changed": false,
+      "new_archive_created": false,
+      "reviewed_research_checkpoint": "7b312c7",
+      "control_alignment": "Retain the physical scalar-improvement goal and explicit coefficient admission. Incorporate the supplied canonical traceless-stress vacuum theorem (46ad2f9), which requires neither coefficient admission nor prior bracket closure, and exact nonconserved-current defects, own-trace poles and finite Ward-moment bounds (7b312c7). Preserve conditional local bracket closure, arbitrary A5 field-preservation and global-implementation qualifications; universal saturation, unsubtracted-limit existence and moving-source uniformity remain unproved. Exclude the uncommitted Gaussian spectral-crossing draft pending lead integration."
     }
   ]
 }
