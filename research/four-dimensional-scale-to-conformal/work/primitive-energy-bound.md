@@ -2,6 +2,8 @@
 
 Status: conditional reconstruction result, 22 September 2026. This note continues the exact adjoint-domain question in [the virial-vector analysis](virial-vector-split.md). An ordinary polynomial bound for each original field polynomial resolves the adjoint-domain condition on compactly generated states. A stronger quantitative condition, with energy order strictly below two for one compact primitive difference, gives a uniformly convergent reconstruction and a genuine local tempered scalar field. Neither condition has been derived from the original five hypotheses. Fixed-algebra membership remains separate from construction of a relatively local field on the same Hilbert space.
 
+For the actual stress/virial system, the later [closed-virial Ward theorem](closed-virial-improvement.md) constructs the physical scalar whenever the transverse residual vanishes, without these energy estimates. It first builds a physical traceless stress tensor from derivatives of the closed vector. The present note remains a distinct analytic result for closed fields without that stress/current mechanism; its membership limitation is not the current status of the closed stress/virial case.
+
 The vector denoted \(U_\mu\) below is a physical, original-dimension-three, Hermitian vector with
 
 \[

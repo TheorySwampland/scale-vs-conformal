@@ -1,6 +1,6 @@
-# Conserved-current projection and local inverse vectors
+# Conserved-current criterion for physical improvement
 
-Status: reviewed restricted result, 2026-09-22. This result uses the physical virial current to go beyond the generic scalar inverse. It gives a second finite spectral obstruction and proves bounded-region localization of the inverse vacuum vector when that obstruction vanishes, with explicit field-to-net assumptions. It does not yet prove that the obstruction vanishes or that a pointlike scalar belongs to the original physical algebra.
+Status: restricted physical theorem, 2026-09-22. Under the five hypotheses and local-current Ward convention of the fixed problem, the finite transverse obstruction vanishes exactly when the required physical scalar improvement exists. The converse uses a physical traceless stress tensor built directly from a closed virial residual, followed by a local conformal Ward operation. Proving that the obstruction vanishes in every admissible theory remains open.
 
 ## Transverse obstruction
 
@@ -50,115 +50,122 @@ For the forward implication, the optimal \(J_*\) works. Conversely any such subt
 The [scalar obstruction](improvement-obstruction.md) obeys
 
 \[
-e_{\min}=0\quad\Longrightarrow\quad r_{\mathrm T}=0.
+\boxed{e_{\min}=0\quad\Longleftrightarrow\quad r_{\mathrm T}=0.}
 \]
 
-Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse has not been proved for the fixed physical point-field algebra.
+Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse is proved below in the fixed physical field algebra.
 
-Subtracting \(J_*\) changes the scale current by a conserved current. The reconstruction below uses covariance under the **original** \(D\). It does not assume that the shifted charge \(D+Q_{J_*}\), when that charge is defined, retains the original real scaling spectrum or canonical action on \(U\).
+Subtracting \(J_*\) changes the scale current by a conserved current. The proof retains the **original** \(D\) and treats the current's internal Ward action explicitly; no shifted real-spectrum assumption or globally implemented internal charge is needed.
 
-## Physical primitive for zero-integral smearings
+## Physical Ward reconstruction
 
-Assume \(r_{\mathrm T}=0\), so \(U\) is closed. Let \(f\) be a real compact test function with \(\int f=0\). Choose a real compact vector test function \(g\) with \(\partial_\mu g^\mu=f\), and define on the original common field domain
+Assume \(r_{\mathrm T}=0\), so the physical residual \(U=V-J_*\) is curl free. Define
 
 \[
-\boxed{L_0(f)=-U_\mu(g^\mu).}
+\boxed{\Theta_{\mu\nu}
+=T_{\mu\nu}+\frac13
+(\partial_\mu U_\nu-\eta_{\mu\nu}\partial\cdot U).}
 \]
 
-Such a compact divergence primitive exists; it can be chosen in any connected open set containing the support of \(f\). Two choices differ by the divergence of a compact antisymmetric tensor on \(\mathbb R^4\). The vanishing curl makes their smeared fields equal, so \(L_0(f)\) is independent of the choice. This construction uses only smeared physical fields.
+This tensor is physical before any scalar primitive has been constructed. Curl-freeness makes it symmetric and conserved; \(\partial\cdot U=\tau\) makes it traceless. Every term has original dimension four.
 
-The longitudinal vacuum-vector decomposition gives
+The translation improvement is a superpotential. For Lorentz transformations there is an additional possible boost term proportional to the spatial integral of \(U_i\). Its commutator with a fixed local insertion, after compact time smearing, is a compactly supported spatial curl-free distribution \(C_i\). For \(j\ne i\),
 
 \[
-L_0(f)\Omega=\ell(f),
+\int d^3x\,C_i
+=-\int d^3x\,x_j\partial_jC_i
+=-\int d^3x\,x_j\partial_iC_j=0.
+\]
+
+Thus the Poincaré Ward action is unchanged without assuming a scalar primitive. The physical traceless tensor supplies local conformal-current Ward actions in the same framework as the [fixed problem's improvement proposition](../input/source/four-dimensional-conjecture.md). This is a statement about physical smeared currents, not a conclusion drawn from affiliated wedge operators.
+
+Let \(q\) be the internal Ward derivation of \(J_*\). The current identity gives
+
+\[
+j^\Theta_\mu-j^D_\mu
+=J_{*\mu}+\partial^\rho
+\left[\frac13(x_\rho U_\mu-x_\mu U_\rho)\right],
 \qquad
-L_0(\Box h)=\tau(h).
+\mathsf D_\Theta=\mathsf D+q.
 \]
 
-Here \(\ell\) is the established inverse-trace vacuum map. These are exact identities on zero-integral smearings; they do not yet define a point field for arbitrary \(f\).
-
-## Exterior-product localization
-
-To state the bounded-algebra conclusion, assume a compatible bosonic local net generated in each wedge by its double-cone algebras, wedge duality, vacuum cyclicity for nonempty double cones, and symmetric closures of physical real smearings affiliated with the algebras of their supports. In particular, equality of smeared fields on the original common domain gives the same closure; a field supported spacelike to \(Q\) strongly commutes with \(\mathcal A(Q)\). These are explicit field-to-net qualifications of this result.
-
-Fix real \(f\in C_c^\infty(O)\), now with arbitrary integral \(I_f\). Take \(\chi\in C_c^\infty\) real, of integral one, supported in a small region strictly spacelike to the origin. Set
+Canonical scaling of the physical currents makes \(q\) preserve original dimensions, commute with translations, and act on the physical field algebra. Write
 
 \[
-\chi_R(x)=R^{-4}\chi(x/R),
-\qquad f_R=f-I_f\chi_R.
+A_{\rho\nu}=(\mathsf K_\rho U_\nu)(0),
+\qquad S=A^\rho{}_\rho.
 \]
 
-For any finite family of bounded double cones \(Q_i\) spacelike to \(O\), the support of \(\chi_R\) is spacelike to every \(Q_i\) for sufficiently large \(R\). The spacelike complement of each \(Q_i\) is connected in four dimensions. Thus \(f_R\) has a compact divergence primitive in each \(Q_i'\), chosen separately for each \(i\).
+Here the origin notation means the translated local coefficient of the special-conformal Ward action. Original dimension four of \(\Theta\) makes \(A\) a physical dimension-two tensor and \(S\) a Hermitian physical scalar. No conformal-primary assignment to \(U\) is assumed.
 
-All those choices define the **same** \(L_0(f_R)\). Its closure therefore commutes with every \(\mathcal A(Q_i)\), and hence with products of their bounded operators. No single primitive supported outside the union of the \(Q_i\) is required.
-
-The inverse-vector spectral norm gives
+Applying the translation–special-conformal Ward algebra to the vanishing curl gives
 
 \[
-\|\ell(\chi_R)\|=R^{-2}\|\ell(\chi)\|\longrightarrow0,
+\partial_\mu A_{\rho\nu}-\partial_\nu A_{\rho\mu}
+=2\eta_{\rho\nu}(2+q)U_\mu
+-2\eta_{\rho\mu}(2+q)U_\nu,
+\]
+
+and therefore
+
+\[
+\Box S-\partial^\mu\partial^\nu A_{\nu\mu}
+=6(2+q)\tau.
+\]
+
+The antisymmetric part of \(A\) drops out of its double divergence. Scale-theory positivity makes the double divergence of its dimension-two symmetric traceless part vanish. This is the precise tensor result used in the fixed formulation; it does not require that the tensor itself vanish. Consequently
+
+\[
+\boxed{\Box(S/16)=(1+q/2)\tau.}
+\]
+
+The [full proof](../work/closed-virial-improvement.md) gives the physical compact-charge expression for \(S(f)\), derives the Ward coefficients, and checks the dimension-two tensor statement against DKST Appendix A.
+
+## Finite internal-current inverse
+
+The internal Ward action preserves the vacuum state without requiring strong convergence of partial charges. Choose a conserved-current partial charge whose spatial cutoff has radius \(R\), and whose normalized time profile has duration proportional to \(R\) but stays inside that cutoff's causal plateau. Conservation and shell locality stabilize its commutator on every fixed local field polynomial.
+
+Original dimension three gives
+
+\[
+Q_R\Omega=D_RQ_1\Omega,\qquad
+\|Q_R\Omega\|=\|Q_1\Omega\|,
 \qquad
-L_0(f_R)\Omega\longrightarrow\ell(f).
+\|1_{(\varepsilon,\infty)}(P^0)Q_R\Omega\|\longrightarrow0.
 \]
 
-For any selfadjoint bounded polynomial \(B\) in the exterior local algebras, symmetry and commutation make \(\langle L_0(f_R)\Omega,B\Omega\rangle\) real. Passing to the vector limit and then bounded strong approximations in the exterior join yields
+The charge vectors are orthogonal to the unique vacuum. Their energy is squeezed toward zero, so \(Q_R\Omega\rightharpoonup0\). Taking vacuum expectations of the stabilized commutators proves vacuum invariance of \(q\). The norm need not tend to zero.
+
+Here \(D_R O(x)D_R^{-1}=R^\Delta O(Rx)\), so \(HD_R=D_RH/R\). On each finite original-dimension scalar space \(\mathcal S_2,\mathcal S_4\), remove null fields and use its positive real vacuum Gram form. Invariance gives
 
 \[
-\boxed{\operatorname{Im}\langle\ell(f),B\Omega\rangle=0
-\quad\text{for every }B=B^*\in
-N_O=\bigvee_{W\supset O}\mathcal A(W').}
+q_\Delta^{\mathsf T}G_\Delta+G_\Delta q_\Delta=0.
 \]
 
-The [exact reconstruction criterion](wedge-reconstruction.md) now gives
+Thus \(q_\Delta\) is similar to a real antisymmetric matrix, and \(1+q_\Delta/2\) is invertible. Since \(\Box\) intertwines the two finite actions, the field
 
 \[
-\boxed{\ell(f)\in K(\mathcal A^{\rm w}(O)),
-\qquad
-\mathcal A^{\rm w}(O)=\bigcap_{W\supset O}\mathcal A(W).}
+\boxed{L=\frac1{16}(1+q_2/2)^{-1}S}
 \]
 
-There is consequently a closed symmetric operator affiliated with that intersection algebra that creates \(\ell(f)\). If the intersection equals the physical double-cone algebra, this is bounded-region localization in that algebra. Before making the bounded-net assumptions, the same compensator argument already proves reality against selfadjoint products of exterior physical smeared fields on their common invariant domain.
+is a real linear combination of existing physical dimension-two scalars and satisfies \(\Box L=\tau\). Both finite spaces matter: applying \(1+q_4/2\) to \(\Box L-\tau\) gives zero, and its invertibility proves the equation without presupposing that \(\tau\) lies in the image of \(\Box\).
 
-## Remaining physical step
-
-This establishes the exterior-product condition in the special case of vanishing transverse residual. It uses a physical closed virial current, a condition unavailable for the generic \(:\!\phi^4\!:\) inverse witness. The proof bypasses the possibility that a collection of exterior regions surrounds \(O\): different support-preserving primitives represent the same physical operator.
-
-On the dense domain \(\mathcal D_c\) generated by compactly smeared physical field polynomials, the same approximants also have a well-defined sesquilinear-form limit
+Finally, \(U-\partial L\) is closed, conserved, harmonic, and of original dimension three. The established vector spectral classification has no dimension-three light-cone contribution; positivity and locality therefore set this field to zero. Hence
 
 \[
-q_f(\psi,\varphi)=\lim_{R\to\infty}
-\langle\psi,L_0(f_R)\varphi\rangle.
+\boxed{U=\partial L,\qquad V=\partial L+J_*}
 \]
 
-It is a local, Poincaré-covariant scalar form distribution on compact test functions, with dimension two under the original dilation action and with derivatives \(\partial q=U\), \(\Box q=\tau\). Its vacuum column is \(\ell(f)\). The proof bounds matrix elements using \(\|B^*A\Omega\|\) for \(\psi=A\Omega\), \(\varphi=B\Omega\); it does not establish Hilbert-norm continuity in \(\psi\) for fixed \(\varphi\). Thus neither operator representability on all of \(\mathcal D_c\) nor full temperedness is inferred from this form limit.
+in the stipulated physical field algebra. If \(J_*=0\), the construction reduces to \(L=S/16\).
 
-Under the original hypotheses two main tasks remain. First, the stress/virial Ward assumptions have not forced \(r_{\mathrm T}=0\). Second, the resulting bounded-region affiliated representatives have not been assembled into a compatible dimension-two point field on a common invariant domain, or identified with the specified physical local operator content. Vacuum convergence of the compensator is not strong operator convergence on arbitrary states. The [coordinate-current Ward diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) explicitly checks one candidate argument: retaining the translation action on the virial leaves a curl identity, not a vanishing-curl conclusion.
+## Relation to inverse reconstruction
 
-## Conditional field reconstruction
+The earlier [compact-primitive and exterior-product proof](../work/virial-vector-split.md) and [energy-controlled field construction](../work/primitive-energy-bound.md) remain valid. They concern what can be recovered from a closed vector and its vacuum inverse with specified analytic or net assumptions. Their domain and affiliation qualifications cannot be dropped for generic fields.
 
-The [energy-bound calculation](../work/primitive-energy-bound.md) gives a quantitative sufficient condition when \(r_{\mathrm T}=0\). Put \(H=P^0\) and retain the normalized spacelike bump above. Assume a uniform Schwartz-smearing bound
+For the actual stress/virial system, the physical Ward argument above now bypasses those qualifications once \(r_{\mathrm T}=0\): it constructs the needed scalar through existing local current operations. It uses no extra energy bound, conformal extension, OPE projection closure, or identification with a larger local net. No claim about arbitrary closed-operator extensions follows.
 
-\[
-\|U(g)\psi\|\le p_U(g)\|(1+H)^q\psi\|,
-\]
+The general conjecture is still unresolved. Its remaining implication on this route is precisely that the physical stress/virial hypotheses force \(r_{\mathrm T}=0\). The [coordinate-current diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) continues to exclude the earlier shortcut for a residual with nonzero curl.
 
-on the compact physical polynomial domain, with finite \(q\ge0\) and a continuous Schwartz seminorm \(p_U\). Assume also that the single physical operator \(C=L_0(\chi-\chi_2)\) satisfies
+## Review
 
-\[
-\|C\psi\|\le M\|(1+H)^m\psi\|,
-\qquad 0\le m<2.
-\]
-
-The second estimate follows from the first if \(q<2\); it is an additional requirement otherwise. Original dilation covariance then gives
-
-\[
-\|L_0(\chi_{2^n}-\chi_{2^{n+1}})\psi\|
-\le M2^{(m-2)n}\|(1+H)^m\psi\|.
-\]
-
-The convergent dyadic series extends \(L_0\) to arbitrary Schwartz tests with a uniform energy bound. Translation differentiation gives the common invariant domain \(\mathcal H^\infty=\bigcap_n\operatorname{Dom}H^n\). The form identities and a separate self-locality argument yield a Hermitian local tempered scalar \(L\), of original dimension two, with \(\partial L=U\) and \(\Box L=\tau\). Uniform energy bounds for every original field additionally give jointly tempered, relatively local mixed products on that domain.
-
-These conclusions construct a field on the original Hilbert space under explicit extra premises. They do not identify it with an element of the fixed physical algebra. Bounds of arbitrary polynomial order on each original field polynomial already suffice to represent the compact-test scalar form on \(\mathcal D_c\), but do not give the uniform reconstruction above. Neither those bounds nor the strict \(m<2\) estimate have been derived from the five original assumptions.
-
-The [virial-vector derivation](../work/virial-vector-split.md) contains the spectral split, zero-integral primitive, exterior proof, and the precise quadratic-form limit on the original field domain. The finite conserved-current projection above was independently checked against the original scaling conventions and spectral positivity. A separate review of this output checked the common closure, support affiliation, exterior algebra generation, and limits; it retained the remaining point-field and membership obligations.
-
-The conditional energy construction received independent checks of the dilation sign, graph core, summability threshold, Schwartz extension, invariant domain, and self-locality. Its extra estimates are physical premises to be established, not consequences of the vacuum spectral calculation.
+Independent reviews checked the vector improvement and boost Ward term, the general-\(q\) curl identity, the local point-field interpretation of the charge operation, the weak-vacuum limit, and the finite inverse on both scalar spaces. The lead researcher read the full proof and the primary tensor-positivity statement. The [reproducible Wolfram check](../work/verify-closed-virial.wl) verifies the stress identities and Ward coefficients; it does not prove locality, Ward realization, or vacuum invariance.

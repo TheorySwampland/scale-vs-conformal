@@ -77,4 +77,6 @@ Thus \(e_{\min}\) measures the part of the inverse-trace vacuum vector missing f
 
 ## Remaining implication
 
+The later [conserved-current criterion](virial-reconstruction.md) gives an equivalent zero condition: \(e_{\min}=0\iff r_{\mathrm T}=0\), where \(r_{\mathrm T}\) is the transverse residual after projecting the virial onto all physical conserved currents of original dimension three. Its converse uses the physical stress/current Ward action to recover the scalar from a closed virial residual. The equivalence does not assert equality of the two nonnegative numerical coefficients.
+
 The unresolved task is to derive \(e_{\min}=0\) from the original hypotheses. Positive, scale-covariant two-point data and stress-tensor conservation allow a nonzero residual trace channel; those data alone do not implement the stress tensor's full Ward action. A successful proof must use additional consequences of the stated hypotheses, most plausibly higher-point Ward identities or a local reconstruction mechanism. No extra assumption supplying that mechanism is included in this result.
