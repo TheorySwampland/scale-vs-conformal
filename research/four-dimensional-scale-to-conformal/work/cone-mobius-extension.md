@@ -228,6 +228,12 @@ These currents are not conserved in general. Their large-scale vacuum endpoints 
 
 The remaining useful target is compatibility of the original-axis Möbius action, or another constructed action, with all spatial translations and boosts on the actual trace sector, together with its action on the original mixed \(T,V\) hierarchy. This note neither rules out such a theorem using the canonical stress nor assumes it. Its counterdiagnostic concerns a model without that stress and a specific completed action, not every possible conformal extension.
 
+## Subsequent physical test
+
+The [time-axis vacuum bound](time-axis-field-bound.md) makes the original-axis representation act on concrete thin-smear trace vectors. Compact interval moment conditions restrict their lowest weights to \(h\le4\) and make internal vacuum lowering terminate within four steps. These are finite vacuum data for a physical Ward comparison, not an identification of new fields on the original domain.
+
+The [off-axis localization criterion](off-axis-modular-test.md) reduces full local modular covariance to one-sided inclusions for a single spatial ray of sufficiently small double cones, retaining open-cover additivity and a uniform signed time window. The [finite Huygens Gaussian classification](huygens-gaussian-completion.md) separately proves that the original-axis action is compatible with the original four-dimensional Poincaré–dilation representation in that finite scalar class. The completed-action obstruction above is unaffected.
+
 ## Review
 
 Primary GLW statements were checked in hep-th/9703129v2: Theorem 1.4, Corollaries 1.7 and 1.9, and the distinction after Corollary 1.5. The research lead and two independent reviewers read the complete artifact and returned PASS. A further independent subreview checked the sign multiplier's preservation of the closed cone Tomita domain and the group-generation contradiction. Review verified inclusion standardness, the half-sided sign, the original translation-dilation normalization, the two different interval-net premises, and the precise limitation of the Gaussian example. It also made the final stress-current notation and the commuting unitary explicit. Only this new note is written; no prior research note, fixed input or control document is changed.

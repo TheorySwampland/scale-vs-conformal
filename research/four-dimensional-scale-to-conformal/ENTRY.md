@@ -57,6 +57,10 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 
 [时间轴 Möbius 构造](work/cone-mobius-extension.md)补出 self-Huygens 分支的另一项条件性进展：兼容的强 Huygens 有界迹网使锥包含的相对交换代数具有循环真空，并由其模关系得到时间轴 Möbius 作用。原始轴上双锥网与较大的锥交集完备化可选择不同作用；后者已有正 Gaussian 模型中的明确四维不相容诊断。主路线继续检验原始轴上作用与实际空间平移、boost 及混合应力/virial 数据的关系，不能从一维群构造直接断言四维共形增强或物理标量存在。
 
+[时间轴真空界](work/time-axis-field-bound.md)进一步从实际迹的薄空间涂抹极限和区间模实空间推出：其单次插入生成的 Möbius 模只含最低权 \(1\le h\le4\)，内部真空 lowering 至多四次后终止。该结论不需要 A3 或 primary 假设，但不识别原始共同域上的新点场；二次 lowering 的维数二真空候选只含 \(h=1,2\)，既未证明非零，也未证明是所需物理标量。[离轴模定位检验](work/off-axis-modular-test.md)则在显式开覆盖可加性下，把完整局域模协变约化为单条空间射线上任意小双锥的单向定位包含及统一双向时间窗；这个新定位前提仍须由实际理论验证。
+
+[有限 Huygens Gaussian 分类](work/huygens-gaussian-completion.md)为原轴作用提供正向相容性检验：有限个两两 Huygens 的共同 Gaussian 标量可经有限局域微分三角变换分解为独立共形标量，保持原最小有界网及原 Poincaré/尺度作用。它不适用于一般非 Gaussian 迹；含非零维数大于一 Gaussian 场的分支仍被既有 canonical 应力排除。[admissible 尺度流刚性](work/dilation-current-rigidity.md)另证明，同一场空间和应力上，两套 admissible 尺度选择若相差原维数三守恒流，则原场的 Ward 作用及酉尺度群相同；非零零 Ward 流仍可存在。这不构造改进，也不把任意守恒流移位都视为 admissible。
+
 附加假设下的定理、特殊理论类的结果、必要条件、关键引理以及可核验的障碍均可构成部分进展，须明确与完整目标之间的缺口。题面本身若存在实质歧义或错误，记录证据及修订建议，避免在研究过程中默默更换问题。
 
 ### 补充背景
