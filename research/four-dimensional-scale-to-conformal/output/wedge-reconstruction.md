@@ -114,4 +114,6 @@ The trace inverse now has a controlled wedge realization. A proof of its bounded
 
 The [direct Ward test](../work/wedge-reconstruction-gap.md) makes the remaining constraint sharper. For \(h_B(f)=2\operatorname{Im}\langle\ell(f),B\Omega\rangle\), physical locality gives \(h_B(\Box f)=0\) inside \(O\). Dilation covariance couples \(h_B\) to the variation of \(B\), so it does not make this homogeneous-wave remainder vanish. The virial identity moves the inverse mass filter onto \(B\Omega\); its localization for exterior products is precisely the information still missing from that shortcut.
 
+A subsequent [restricted virial theorem](virial-reconstruction.md) proves the exterior-product condition when a physical conserved-current subtraction makes the virial curl vanish. A physical primitive on zero-integral smearings has different support representations that agree as operators; a compensating smearing sent to spacelike infinity then supplies the missing product reality. This uses information absent from the generic inverse witness. The general transverse obstruction and the point-field realization remain unresolved.
+
 Independent review covered the wedge mass multiplier, affiliated reconstruction theorem, exterior-product criterion, and ordinary free-field witness. The result is analytical; no numerical check is offered as evidence of physical locality.
