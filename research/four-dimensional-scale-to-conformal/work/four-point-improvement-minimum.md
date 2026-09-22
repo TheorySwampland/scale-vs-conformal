@@ -2,6 +2,8 @@
 
 Status: independently reviewed bounded consequence. In any fixed physical theory satisfying the original hypotheses, a finite collection of compact commutator probes defines a positive quartic polynomial on a finite space of dimension-four scalars. Its minimum over the physical scalar-improvement orbit is attained and is comparable to the square of the two-point obstruction. This does not prove that either minimum vanishes.
 
+The follow-up [variation and free-field test](four-point-variation.md) derives its stationarity and global-minimum conditions and explicitly separates them from two-point Gram orthogonality. Its positive-minimum example is a generic physical dimension-four scalar, not a stress trace. The [local averaging test](local-averaging-test.md) applies this finite detecting family to genuine fixed-theory pointfields while distinguishing statistical limits of local polynomial observables.
+
 ## Finite scalar space
 
 Let \(S\subset\mathcal F_4^{\mathrm{sc}}\) be a finite-dimensional real space of Hermitian physical scalar fields, with actual null fields removed. The original local finiteness assumption supplies this finiteness. Normalize its positive two-point form by

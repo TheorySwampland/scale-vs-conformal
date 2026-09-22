@@ -94,6 +94,10 @@ m e_{\min}^2\leq\min_{L\in\mathcal F_2^{\mathrm{sc}}}Q(\tau-\Box L)\leq M e_{\mi
 
 The minimum is attained and is zero exactly when \(e_{\min}=0\). The constants and probes depend on the fixed theory and physical improvement space, and this quartic minimizer need not equal the two-point Gram minimizer. The criterion uses the actual defect, not a lower bound obtained by pairing a Ward identity with a stress vector.
 
+The [variation calculation](../work/four-point-variation.md) shows why minimizing this quartic is a distinct operation: its gradient uses mixed fourth-order data, and its radial direction need not be an allowed scalar improvement. An explicit physical free-field scalar separates quartic stationarity from the two-point projection; that scalar is not a canonical trace. A single strictly timelike probe and its geometric Ward orbit can also miss an actual nonzero free trace. These checks retain the detecting-family and trace-specific requirements.
+
+The [product obstruction theorem](../work/tensor-product-improvement.md#scalar-obstruction-is-additive-under-product-membership) gives \(e_{\min,\mathrm{prod}}(\sum_i\tau_i)=\sum_i e_{\min,i}\) when vacuum partial expectations preserve the stipulated physical dimension-two field membership and embedded factor fields are included. Orthogonal factor vacuum sectors prevent mixed product improvements from lowering this sum. That membership condition is explicit; general A5 is not presumed to supply it.
+
 ## Remaining implication
 
 The later [conserved-current criterion](virial-reconstruction.md) gives the unconditional implication \(e_{\min}=0\Rightarrow r_{\mathrm T}=0\), where \(r_{\mathrm T}\) is the transverse residual after projecting the virial onto all physical conserved currents of original dimension three. Its converse follows under admission of the demonstrated conserved-current coefficient fields and required finite iterates, as explained by the current construction and projection linked above. General A5 does not automatically supply that admission. Under this explicit condition the zero criteria coincide, without equality of their nonnegative numerical coefficients.

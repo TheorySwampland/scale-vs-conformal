@@ -4,6 +4,8 @@ Status: exact finite-copy model and a controlled low-point limit, 22 September 2
 
 The construction uses an actual free theory; it does not assume that a hypothetical scale theory has a conformal extension. Conformal covariance below is a verified property of the chosen free model, used to compute its correlators.
 
+The later [tensor-product theorem](tensor-product-improvement.md) extends the replica bookkeeping to arbitrary seeds and proves a fixed-test linear lower bound on squared stress vacuum norms for every full-product canonical stress, including alternatives to the summed tensor. It also proves scalar-obstruction additivity under explicit product membership. Those general results retain the distinction between a normalized scalar diagnostic and the actual canonical trace; this free example remains physically improvable.
+
 ## Physical algebra and normalization
 
 Take three independent four-dimensional massless free sectors:
