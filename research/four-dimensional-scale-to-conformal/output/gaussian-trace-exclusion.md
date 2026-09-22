@@ -80,7 +80,7 @@ The [endpoint-polynomial theorem](../work/gaussian-endpoint-polynomial.md) exclu
 
 Equivalently, such Gaussian convergence forces the sum of the stress spin-zero and spin-two spectral coefficients to tend to infinity. One fixed compact stress component detects this divergence. For the actual trace, its convergent two-point coefficient fixes the spin-zero part, so the spin-two coefficient itself must diverge. These statements keep the canonical stress normalization fixed.
 
-For classes with common scalar two/four bounds, bounded stress two-point weights and scalar coefficient bounded away from zero, finitely many local quadruples have a positive full-Wick-discrepancy gap. A finite commutator gap additionally requires common bounds for every scalar order. The probes and gaps depend on the class; no universal numerical gap or Gaussian approximation to an arbitrary optimized trace has been derived.
+For classes with common scalar two/four bounds, bounded stress two-point weights and scalar coefficient bounded away from zero, finitely many local quadruples have a positive full-Wick-discrepancy gap. The [finite-order rigidity theorem](../work/four-point-limit-rigidity.md) gives a finite commutator gap under those same scalar two/four bounds, with no higher scalar compactness premise. It proves the limiting fourth-order Wick identity directly from positivity, locality and the one-sided spectrum; it does not reconstruct a higher hierarchy. The probes and gaps depend on the class; no universal numerical gap or Gaussian approximation to an arbitrary optimized trace has been derived.
 
 ## Consequence for the conjecture
 

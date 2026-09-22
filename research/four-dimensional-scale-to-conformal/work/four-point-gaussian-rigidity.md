@@ -2,6 +2,8 @@
 
 Status: independently reviewed theorem, 22 September 2026. A positive homogeneous Wightman scalar is exactly Gaussian if one particular connected four-point commutator variance vanishes identically. Combined with the [Gaussian stress exclusion](../output/gaussian-trace-exclusion.md), this gives a finite-order criterion for the trace to vanish. The original hypotheses have not been shown to force that criterion.
 
+The later [finite-order limit theorem](four-point-limit-rigidity.md) obtains the fourth-order Wick identity from only compatible positive \(W_0,W_2,W_4\) data, spacelike locality, the ordered spectrum and positive homogeneity. It moves an exterior fourth insertion through the middle commutator and propagates the resulting zero by one-sided spectral uniqueness. No higher hierarchy or limiting field domain is needed for that fourth-order conclusion. The full-field theorem below retains its stronger conclusion of Gaussianity at every order.
+
 ## Statement
 
 Let \(A\) be a Hermitian physical local scalar on the common positive Wightman domain \(\mathcal D\), homogeneous under the original unbroken dilation with \(\Delta>0\). Its vacuum expectation is zero by scaling. For real compactly supported scalar tests \(f,g\), write

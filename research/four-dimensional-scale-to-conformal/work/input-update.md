@@ -47,11 +47,12 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 
 ## 当前结果的适用性
 
-以下判定针对 `ec7d0f6` 基线，包含截至来源复核检查点 `c72d416` 的已提交研究及随后独立复核的端点多项式强化；优先于旧笔记中沿用“原始五假设”或“题面已经提供完整 Ward 框架”的历史措辞。新版来源没有提供完整共形 Ward 前提，而本单元的新证明推导所需有限局域关系，在给定见证及有限系数场接纳条件下补足实际二次流括号，并另行证明给定无迹应力的二次流真空 Ward 恒等式，两者不矛盾。
+以下判定针对 `ec7d0f6` 基线，包含截至端点检查点 `eaf89bc` 的已提交研究，以及随后独立复核的有限阶极限刚性和有限四点改进最小化；优先于旧笔记中沿用“原始五假设”或“题面已经提供完整 Ward 框架”的历史措辞。新版来源没有提供完整共形 Ward 前提，而本单元的新证明推导所需有限局域关系，在给定见证及有限系数场接纳条件下补足实际二次流括号，并另行证明给定无迹应力的二次流真空 Ward 恒等式，两者不矛盾。
 
 | 结果 | 新基线下保留的结论 | 必须补充或调整的范围 |
 | --- | --- | --- |
 | [标量 Gram 障碍](../output/improvement-obstruction.md) | 在固定 \(\mathcal F\) 中，\(e_{\min}\geq0\)，且 \(e_{\min}=0\) 当且仅当存在所需物理标量 | 仍须实际知道 \(\mathcal F_2^{\mathrm{sc}}\)；完备化规则不由 Gram 运算产生 |
+| [有限四点改进最小化](four-point-improvement-minimum.md) | 在既有物理迹与标量改进的有限空间中，有限局域交换子方差给出非负 SOS 四次型；其改进最小值达到，并与 \(e_{\min}^2\) 上下可比 | 不保证最小值为零，不替代物理维数二场空间的确定；常数及测试依赖具体理论和空间 |
 | [横向电流投影](../output/virial-reconstruction.md) | \(r_{\mathrm T}\geq0\)；\(r_{\mathrm T}=0\) 当且仅当存在物理守恒电流减除使 residual 闭合；物理标量改进必然给出 \(r_{\mathrm T}=0\) | 新系数场构造在明确归属条件下给出反向标量抽取；A5 未自动提供该条件，仍不能无条件写 \(r_{\mathrm T}=0\iff e_{\min}=0\) |
 | [闭 virial 改进](closed-virial-improvement.md)及[后续流构造](current-field-completion.md) | 闭 residual 的导数直接构造物理无迹应力；共同定义域、守恒通量及二次流平移关系给出所需局域系数场 | 所用系数场及有限内部迭代仍须属于固定 \(\mathcal F\)；不再以完整共形 Ward 代数为本构造的前提 |
 | [应力代表转移](../output/stress-representative-transfer.md) | [有限流投影](stress-current-projection.md)保持给定无迹应力的 Poincaré 与膨胀流作用，推导所需二次流关系，两次有序操作及有限矩阵逆改善原始应力 | 对所用无迹见证的系数场、有限张量轨道和所需迭代须验证归属，或给出统一承认它们的框架；没有从一般理论构造出无迹见证 |
@@ -65,7 +66,7 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 | [中性限制](neutral-algebra-reduction.md)及[系数场继承](current-coefficient-restriction.md) | 对保持 \(\mathcal F\) 的实际电流作用及中性代表，字面中性子空间继承 A1–A4 和本次明确的守恒系数场规则；条件性转移可在限制中内禀使用 | 一般 A5/OPE/局域网完备化的继承仍需另证；仅在中性 Hilbert 空间 canonical 的辅助应力，不因此对带荷原场也 canonical |
 | [全部应力最小化](stress-minimum-reduction.md) | 有限优化、正性及最小迹为零给出无迹代表；新投影在相应系数场归属条件下使该零条件等价于原始标量目标 | 仍须证明最小值实际为零，并验证转移所用归属条件；正性或有限维数本身不强制归零 |
 | [Gaussian trace 排除](../output/gaussian-trace-exclusion.md)与[四点刚性](four-point-gaussian-rigidity.md) | 原有排除及 \(\tau=0\iff\mathcal C_\tau\equiv0\iff W_{4,\tau}^{\mathrm T}=0\) 保留 | 使用已有物理应力与标量、Poincaré Ward 和 Gaussian 内禀 wedge 局域性；不需要新引入物理标量、完整共形 Ward 或中性限制 |
-| [端点多项式排除](gaussian-endpoint-polynomial.md)、[谱延拓极限](gaussian-spectral-crossing.md)与[完整层级极限](gaussian-limit-closure.md) | 两端局域性和尺度协变使守恒维数四 Gaussian 端点为零；固定局域荷直接传递 Ward 关系。二、四点 Gaussian 极限排除只保留应力真空界，全部共同混合界均可去掉；固定维数且标量谱系数有正下界的理论族在二、四点共同界下有完整 Wick gap，交换子 gap 另需全部标量层级界。实际迹趋于非零 Gaussian 二、四点极限时，应力自旋二权重必须发散 | 任意优化迹的 Gaussian 逼近仍未构造；交换子 gap 的全部标量紧性不能用二、四点数据直接替代；不构造极限应力或证明全局中间延拓 |
+| [端点多项式排除](gaussian-endpoint-polynomial.md)、[谱延拓极限](gaussian-spectral-crossing.md)与[完整层级极限](gaussian-limit-closure.md) | 两端局域性和尺度协变使守恒维数四 Gaussian 端点为零；固定局域荷直接传递 Ward 关系。二、四点 Gaussian 极限排除只保留应力真空界，全部共同混合界均可去掉；固定维数且标量谱系数有正下界的理论族在二、四点共同界下有完整 Wick gap，[有限阶刚性](four-point-limit-rigidity.md)使交换子 gap 也只需同样的二、四点共同界。实际迹趋于非零 Gaussian 二、四点极限时，应力自旋二权重必须发散 | 任意优化迹的 Gaussian 逼近仍未构造；新的有限阶证明不重建高阶层级；不构造极限应力或证明全局中间延拓 |
 | [端点局部延拓](gaussian-endpoint-continuation.md) | 共同端点界给出固定 edge-of-the-wedge 邻域的统一解析界；有限 Lorentz 协变将局部界及极限传到一个欧氏中间插入邻域 | 不提供全局 tempered 中间边界、Ward 归一化或任意优化迹的 Gaussian 逼近 |
 | 自由扩展、OPE descent、wedge/能量界与 source 路线 | 已列出的附加结构下的计算及定理保留 | 新 A5 不自动满足其 OPE 系数闭合、固定局域网、能量界或 source 扩展条件 |
 
@@ -84,7 +85,7 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 
     已证明的有限 Ward 荷端点下界趋零，不能直接提供四点刚性所需的新信息。非守恒流路线须处理其真实源和轮廓依赖；自己的迹所产生的逆三次真空极点为未减除极限提供直接检验。若走红外正范数路线，须控制随尺度变化的体积源 spectator，不能将固定紧支撑 spectator 的 AHR 界自动用于该族。
 
-4. 极限路线已由端点多项式、红外范数约束及固定局域荷 Ward 关系消去全部共同混合关联函数界。下一步应寻找一般优化迹的实际 Gaussian 化机制，或直接控制其完整四点 defect；仅建立中间排序一致界已不能提供新的 Gaussian 排除。二、四点数据版有限 gap 控制完整 Wick 差异；交换子 gap 仍需全部标量层级的共同界。应力真空界可等价写成两个非负谱权重之和有界；实际迹的非零 Gaussian 逼近必须使自旋二权重发散。
+4. 极限路线已由端点多项式、红外范数约束及固定局域荷 Ward 关系消去全部共同混合关联函数界。下一步应寻找一般优化迹的实际 Gaussian 化机制，或直接控制其完整四点 defect；仅建立中间排序一致界已不能提供新的 Gaussian 排除。有限完整 Wick gap 与交换子 gap 都只需二、四点共同界；中间交换子的零恒等式由局域性和单向能谱传播，无须高阶重建。应力真空界可等价写成两个非负谱权重之和有界；实际迹的非零 Gaussian 逼近必须使自旋二权重发散。
 
     [端点的局部延拓估计](gaussian-endpoint-continuation.md)仍是独立的解析结果。它不提供全局 tempered 中间边界；该问题保持开放，但新的端点排除不依赖这一边界或其 Ward 归一化。
 

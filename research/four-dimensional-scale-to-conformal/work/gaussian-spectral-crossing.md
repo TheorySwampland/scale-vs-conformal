@@ -4,7 +4,7 @@ Status: independently reviewed bounded strengthening of the [quadratic stress th
 
 The argument propagates an exact zero by spectral uniqueness. It does not propagate a quantitative estimate by analytic continuation or derive middle-ordering bounds from stress vacuum norm alone.
 
-The subsequent [endpoint-polynomial theorem](gaussian-endpoint-polynomial.md) strengthens the sequence and finite-gap conclusions below by removing their common middle-ordering bound. Two-leg endpoint locality and stress scaling make the finite endpoint vanish, and a fixed local-charge Ward identity supplies the contradiction directly. The existing middle-kernel proof remains a sufficient alternative; global middle uniformity is still not proved or needed for the newer exclusion.
+The subsequent [endpoint-polynomial theorem](gaussian-endpoint-polynomial.md) strengthens the sequence and finite-gap conclusions below by removing their common middle-ordering bound. Two-leg endpoint locality and stress scaling make the finite endpoint vanish, and a fixed local-charge Ward identity supplies the contradiction directly. The further [finite-order rigidity theorem](four-point-limit-rigidity.md) also removes the higher-scalar compactness premise of the commutator gap. The existing middle-kernel and full-hierarchy proofs remain sufficient alternatives; global middle uniformity is still not proved or needed for the newer exclusion.
 
 ## Raw mixed datum
 

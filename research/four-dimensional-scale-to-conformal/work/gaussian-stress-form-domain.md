@@ -272,7 +272,7 @@ The probes and \(\varepsilon\) depend on the class, its common bounds, \(c_0\) a
 
 **Spectral-crossing gap premise.** The same conclusion (23) holds with common scalar two- and four-point bounds, the raw middle bound, and only the first norm bound in (15). Endpoint equicontinuity is automatic under common fourth-order bounds; the subsequence proof then uses the spectral-crossing corollary. The [finite-probe consequence](gaussian-spectral-crossing.md#finite-probe-consequence) also gives a commutator gap when all scalar orders have common bounds, without adding a full mixed hierarchy or a nonvacuum stress-action bound. The full scalar compactness in that latter proof remains distinct from the order-four premise of (23).
 
-The endpoint-polynomial theorem further drops every common mixed-ordering bound from both corollaries: keep scalar two/four bounds and only the stress vacuum part of (15). Its commutator-gap version still requires common bounds for every scalar order. These exclusions bypass middle reconstruction; they do not establish that construction under the smaller assumptions.
+The endpoint-polynomial theorem further drops every common mixed-ordering bound from both corollaries: keep scalar two/four bounds and only the stress vacuum part of (15). The later [finite-order limit theorem](four-point-limit-rigidity.md) also reduces its commutator-gap version to scalar two/four bounds, by proving only the fourth-order Wick identity needed for exclusion. These exclusions bypass middle reconstruction; they do not establish that construction under the smaller assumptions.
 
 ## Earlier domain question and its resolution
 

@@ -4,7 +4,7 @@ Status: reviewed partial result, 2026-09-22. This result reduces the [original c
 
 ## Result
 
-Updated-input qualification (`ec7d0f6`): the finite Gram criterion below remains exact for any fixed pointfield space \(\mathcal F\) with the stated spectral properties. A5's completion rule must be supplied independently. The [input update](../work/input-update.md) changes only the later comparison with \(r_{\mathrm T}\): its zero implies scalar membership only with an additional \(\mathcal F\)-preserving conformal \(K,q\) Ward framework.
+Updated-input qualification (`ec7d0f6`): the finite Gram criterion below remains exact for any fixed pointfield space \(\mathcal F\) with the stated spectral properties. A5’s completion rule must be supplied independently. In the comparison with \(r_{\mathrm T}\), the later [conserved-current construction](../work/current-field-completion.md) and [finite current projection](../work/stress-current-projection.md) provide the required finite Ward relations under explicit coefficient admission; the earlier full conformal Ward framework is no longer necessary for that conditional converse.
 
 Write \(\tau=T^\mu{}_{\mu}\). Under the original five hypothesis groups, let \(L_a\) be a complete basis of Hermitian physical dimension-two scalar operators, modulo null fields and equations of motion. The basis is finite by hypothesis 3 and may be empty. With signature \((+---)\), put \(s=p^2\) and \(H(p)=\theta(p^0)\theta(s)\). Define real coefficients by the Wightman two-point distributions
 
@@ -77,8 +77,25 @@ For \(I_f=\int d^4p\,H(p)|\widehat f(p)|^2/(2\pi)^4\),
 
 Thus \(e_{\min}\) measures the part of the inverse-trace vacuum vector missing from the existing physical scalar space. Finite vacuum norm does not imply an operator on general states, relative locality, or membership in that space. The [vacuum inverse calculation](../work/vacuum-inverse.md) establishes precisely this distinction.
 
+## Finite four-point criterion
+
+The [finite improvement minimum](../work/four-point-improvement-minimum.md) gives an equivalent criterion using actual scalar two- and four-point data. In any fixed nonempty double cone one can choose finitely many real compact pairs \((f_j,g_j)\) such that, on \(\operatorname{span}_{\mathbb R}\{\tau,\Box\mathcal F_2^{\mathrm{sc}}\}\) modulo null fields,
+
+\[
+Q(A)=\sum_j\left\|\left([A(f_j),A(g_j)]-\omega([A(f_j),A(g_j)])\mathbf1\right)\Omega\right\|^2
+\]
+
+is bounded above and below by positive constants times the square of \(A\)'s two-point coefficient. It is a finite sum of squares of quadratic polynomials in real field coefficients. Consequently
+
+\[
+m e_{\min}^2\leq\min_{L\in\mathcal F_2^{\mathrm{sc}}}Q(\tau-\Box L)\leq M e_{\min}^2,
+\qquad 0<m\leq M<\infty.
+\]
+
+The minimum is attained and is zero exactly when \(e_{\min}=0\). The constants and probes depend on the fixed theory and physical improvement space, and this quartic minimizer need not equal the two-point Gram minimizer. The criterion uses the actual defect, not a lower bound obtained by pairing a Ward identity with a stress vector.
+
 ## Remaining implication
 
-The later [conserved-current criterion](virial-reconstruction.md) gives the unconditional implication \(e_{\min}=0\Rightarrow r_{\mathrm T}=0\), where \(r_{\mathrm T}\) is the transverse residual after projecting the virial onto all physical conserved currents of original dimension three. The converse recovers the scalar from a closed virial only with an additional conformal \(K\) and internal \(q\) Ward framework preserving \(\mathcal F\); it is not supplied by the updated A1–A5 alone. Under that extra framework the zero conditions coincide, without equality of the two nonnegative numerical coefficients.
+The later [conserved-current criterion](virial-reconstruction.md) gives the unconditional implication \(e_{\min}=0\Rightarrow r_{\mathrm T}=0\), where \(r_{\mathrm T}\) is the transverse residual after projecting the virial onto all physical conserved currents of original dimension three. Its converse follows under admission of the demonstrated conserved-current coefficient fields and required finite iterates, as explained by the current construction and projection linked above. General A5 does not automatically supply that admission. Under this explicit condition the zero criteria coincide, without equality of their nonnegative numerical coefficients.
 
 The unresolved task is to derive \(e_{\min}=0\) from the original hypotheses. Positive, scale-covariant two-point data and stress-tensor conservation allow a nonzero residual trace channel; those data alone do not implement the stress tensor's full Ward action. A successful proof must use additional consequences of the stated hypotheses, most plausibly higher-point Ward identities or a local reconstruction mechanism. No extra assumption supplying that mechanism is included in this result.
