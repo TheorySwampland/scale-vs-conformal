@@ -77,6 +77,8 @@ Three requirements are not supplied by the preceding Hilbert-space construction.
 2. **Relative locality.** The map must extend to an operator commuting at spacelike separation with every physical field. An inverse differential operator generally spreads support. Locality of \(\tau\) does not imply locality of its inverse.
 3. **Physical membership.** Even a relatively local extension must be identified with an element of the specified algebra. A choice to adjoin every mutually local field would be an extra completeness convention.
 
+The subsequent [causal reconstruction analysis](causal-reconstruction.md) makes the second requirement concrete. Relative locality of an already constructed inverse is equivalent to vanishing of two exterior commutator Cauchy data. It also gives an operator-level warning: adding the translation-constant nonlocal field \(P^2\) leaves the inverse's vacuum map, scaling, and derivative identities unchanged. The local uniqueness proof above excludes such an addition only because locality is already assumed there.
+
 Yonekura's [arXiv:1403.4939v1](https://arxiv.org/abs/1403.4939v1), especially “Well-definedness” and “Locality,” addresses a stronger multipoint reconstruction under explicit crossing and momentum-analyticity assumptions. The present calculation establishes only the vacuum-vector step and does not import those assumptions.
 
 ## Next test

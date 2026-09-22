@@ -23,6 +23,7 @@ There is now also a [restricted theorem for every finite positive free-scalar mu
 | Current neutrality | Original canonical trace scaling forces \(\delta_JL=0\), hence \(B=0\) | The \(J\times J\) scalar coefficient \(E\) can remain nonzero, even when the implemented charge is zero | [Derivation and example](current-descent.md) |
 | Orthogonal descent | A missing scalar annihilates the physical dimension-two scalar product space and has a fixed self-product | A nonzero obstruction requires a negative current-current pairing with a neutral idempotent; no general sign theorem is proved | [Normal form](orthogonal-descent.md) |
 | Finite free scalar | Full matrix reconstruction for all finite \(N\), without prior physical membership of \(J\) | Free Wick structure and explicit local-coefficient closure; arbitrary matrix pairs need not satisfy original canonical scaling | [Proof](free-scalar-descent.md), [result](../output/free-scalar-descent.md) |
+| Causal reconstruction | Exterior Cauchy criterion for locality; individual causal commutators admit causal wave primitives | The primitives must fit one common field. A nonlocal \(P^2\) addition preserves the vacuum inverse and derivative identities | [Criterion and witness](causal-reconstruction.md) |
 
 ## Review
 
@@ -38,6 +39,8 @@ The conditional descent lemma was reviewed by the lead researcher and the counte
 
 The finite-free-scalar theorem received independent algebra review and a full lead review, including the Wick components, uniform matrix bound, polynomial reconstruction, and canonical-scaling qualification. The current-neutrality note was checked independently by both a skeptical reviewer and the free-scalar agent. The orthogonal reduction was independently checked by the current agent, which strengthened scalar-space invariance to annihilation. These are exact derivations, not numerical extrapolations.
 
+The causal note received independent review of the distributional Cauchy argument, cone-supported splitting and convolution, homogeneous ambiguity, and explicit free-field witnesses. The lead researcher also checked these arguments. The note separates exterior time-zero restrictions from generally unavailable global sharp-time composites.
+
 ## Next investigation
 
 The proof priority is to use the full physical stress/virial Ward action to force the finite scalar Gram matrix to saturate. The optimized trace is an effective starting point: it has no two-point overlap with any physical dimension-two scalar, while a positive residual remains spectrally allowed.
@@ -47,6 +50,8 @@ The conditional route has advanced beyond an arbitrary \(B+E\) remainder. Origin
 The stress-self-product channel is another concrete next test. It supplied the missing positive matrix in the free theorem; its general scalar coefficient may impose a further necessary relation involving the ambient \(\Theta\Theta L\) data. Neither the free matrix structure nor a conformal-collider inequality may be imported into the original scale theory before an appropriate extension is justified. Extension existence and physical coefficient closure remain independently unresolved.
 
 The source route should target a dynamical saturation relation, not repeat Wess–Zumino consistency. Adding scalar sources of Weyl weight two already permits independent pure-curvature, mixed curvature/scalar-source, and quadratic scalar-source anomalies. A useful next identity must constrain actual mixed correlators and account for primitive connected four-current divergences.
+
+For direct reconstruction, constructing causal primitives one commutator at a time is insufficient. The remaining task is a common-domain operator whose mixed commutators have zero exterior Cauchy data, compatible with spectral support, products, and the prescribed vacuum vector. The \(P^2\) ambiguity and the nonzero null-transfer \(:\phi^4:\) form factor identify information not supplied by vacuum spectral suppression; neither is a counterexample to the conjecture.
 
 ## Formulation boundary
 
