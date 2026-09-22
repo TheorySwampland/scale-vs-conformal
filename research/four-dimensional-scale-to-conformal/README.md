@@ -20,6 +20,8 @@ A second [conditional descent theorem](output/stress-channel-descent.md) combine
 
 The direct [wedge reconstruction result](output/wedge-reconstruction.md) gives the inverse-trace vacuum vector a symmetric affiliated realization in each wedge, under an explicit physical field-to-net qualification. Bounded-region localization additionally requires reality against every selfadjoint exterior product. An ordinary free-field inverse passes all containing-wedge conditions but fails double-cone localization for some compact smearings. That scalar is not a stress trace, so the actual stress/virial Ward action remains the next source of constraints.
 
+A [restricted virial reconstruction](output/virial-reconstruction.md) now establishes that exterior-product condition when a physical conserved-current subtraction leaves a curl-free virial. Projection onto the finite physical current space characterizes this by a nonnegative transverse residual. A physical primitive on zero-integral smearings and a compensating smearing sent to infinity give the inverse's bounded-region vector localization, with explicit net assumptions, and a local scalar quadratic form. Forcing the residual to vanish and obtaining a point field in the fixed algebra remain open.
+
 The [research state](work/research-state.md) records reviewed findings, source and hypothesis boundaries, the completion audit, and the next calculation. Start there when continuing the investigation.
 
 The decisive target is existence of the local scalar. Checking the algebra of the subsequent stress-tensor improvement, writing an inverse d'Alembertian formally, or finding a conformal extension does not settle that target.
