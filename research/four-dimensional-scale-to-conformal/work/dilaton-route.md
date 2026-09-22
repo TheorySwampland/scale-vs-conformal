@@ -158,6 +158,8 @@ The most informative next test is consequently to derive the fourth-order local 
 
 ## Reconstruction boundary
 
+The later [null-shell analytic test](null-shell-analyticity.md) proves that the already constructed vacuum inverse has ordinary endpoint mixed Wightman tubes. An explicit two-spectator configuration lies outside the endpoint Jost regions while admitting a middle-insertion Jost ordering. A conditional edge-of-the-wedge lemma propagates production zeros on a common complex null-shell domain, but the existence of that domain remains additional work. The note also specifies the shell-compatible spectral cut and uniform residue bounds needed to recover chronological-chamber matching after division by \(p^2\); with covariance and spectral support, that matching implies numerical locality. These are precise sufficient analytic conditions, not consequences silently added to the original hypotheses.
+
 Yonekura's strategy tries to strengthen vacuum-to-state probe decoupling to vanishing single-trace matrix elements between arbitrary states at \(p^2=0\), then divide by \(p^2\). For this problem, three boundaries must be crossed separately:
 
 * Upgrade the null-momentum production result to arbitrary matrix elements, with a justified crossing/analytic-continuation argument.
