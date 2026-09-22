@@ -14,4 +14,4 @@
 ## Research Unit
 
 * [四维 scale-to-conformal 猜想](research/four-dimensional-scale-to-conformal/ENTRY.md)
-    * Status: 已初始化，待启动（2026-09-22）。
+    * Status: 进行中（2026-09-22 23:27 核验，goal 为 active）。输入已更新至 ec7d0f6；局部守恒流系数重建与有限流投影已有阶段成果，但仍依赖明确的场系数接纳条件，普遍饱和与目标物理场框架的完备化问题未解决。见[研究状态](research/four-dimensional-scale-to-conformal/work/research-state.md)。
