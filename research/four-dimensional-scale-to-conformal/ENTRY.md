@@ -49,7 +49,7 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 
 研究检查点 `c4a6db9` 的[实际迹变分](work/trace-variation-ward.md)将完整 Gram 优化后的问题进一步定位到 connected mixed 四点量；应力与 virial 对所有物理维数二标量的二点解耦仍不足以消去它。[有限群 Ward 提升](work/invariant-polynomial-ward.md)在不变多局域轨道多项式受控的明确条件下恢复完整场作用，补出置换限制的固定测试线性成本。[Huygens 检验](work/trace-huygens-rationality.md)则从所有类时 probe 归零推出迹的 self-Huygens 局域性及其全部 n 点层级有理性，统一 pair 极点阶独立于插入数。它仍不提供混合 virial/stress 的类时 Huygens 局域性、primary 共形法则或物理改进标量；下一步须使用这些尚未受控的实际混合数据，保留固定场空间的成员资格要求。
 
-后续[完整自由 Wick 分类](work/free-wick-stress-classification.md)穷尽标准自由尺度作用下的维数四守恒对称张量和维数三向量。对任意紧正交群的完整固定 Wick 场空间，单个不变二次标量的平移 Ward 条件即给出所有 canonical 应力的精确自旋二成本；这是具体框架的结论，不把一般多局域提升前提视为已证。[混合 Huygens 判据](work/mixed-huygens-criterion.md)则把实际 virial 的缺口写成正的混合四点交换子范数：迹的 self-Huygens 性只消去梯度测试，一般向量测试仍待控制。分别 self-Huygens 的两个标量已有正的非混合 Huygens 模型，但该模型缺少 canonical 应力，维数三场也不是 virial。
+研究检查点 `f5b8972` 的[完整自由 Wick 分类](work/free-wick-stress-classification.md)穷尽标准自由尺度作用下的维数四守恒对称张量和维数三向量。对任意紧正交群的完整固定 Wick 场空间，单个不变二次标量的平移 Ward 条件即给出所有 canonical 应力的精确自旋二成本；这是具体框架的结论，不把一般多局域提升前提视为已证。[混合 Huygens 判据](work/mixed-huygens-criterion.md)则把实际 virial 的缺口写成正的混合四点交换子范数：迹的 self-Huygens 性只消去梯度测试，一般向量测试仍待控制。分别 self-Huygens 的两个标量已有正的非混合 Huygens 模型，但该模型缺少 canonical 应力，维数三场也不是 virial。
 
 在迹 self-Huygens 分支，[类时有序锥定理](work/huygens-cone-modular.md)进一步确定迹多项式的闭合取伴随映射：它在迹的循环 Hilbert 空间上等于 PCT 后接半周虚尺度作用。这一结论无需有界局域网或 primary 共形法则；若另有兼容的标准锥代数及迹场 affiliation，其模群就是原尺度群的 \(-2\pi t\) 重参数化。该结果不把实际 \(T,V\) 自动纳入迹代数，也不恢复最小双锥场内容；同锥、不同双锥的既有诊断仍须保留。若迹在整个环境 Hilbert 空间循环，且兼容、尺度协变的环境锥另有分离真空，条件期望比较才进一步识别两种锥；实际场的 affiliation 可由此给出混合 Huygens 性。这些新增前提尚未由原始假设证明。后续应控制真实混合数据或验证具体物理成员资格，不重复把这一分支中已解决的锥尺度关系当作一般归零机制。
 
@@ -64,7 +64,7 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 ### 资源和权限
 
 * 资源：工作目录为 `research/four-dimensional-scale-to-conformal/`；必要启动输入已保存在 `input/`，不依赖其他本地研究仓库或 Project Meta 文档。临时文件可使用运行环境的临时目录。`work/` 保存研究过程，`output/` 保存稳定结果，具体组织按研究需要调整。
-* 权限：允许 Web Search 搜索研究文献、获取原始来源、核对最新进展、查找工具文档及下载工具和依赖。重要外部材料记录精确来源、版本及影响结论的假设；自行补充的输入保存于本单元。`input/source/` 是当前固定版本副本，不在其中直接改写研究内容。Owner 授权更新 reference 时，将旧副本保存在 `input/version/<commit>/`，再同步当前副本、来源记录及受影响控制文档。2026-09-22 的更新及 2026-09-23 的再次核验均获 Owner 明确授权；最近于 03:35:22 +08:00 拉取并查询远端，确认仍为同一版本，详见 [input/README.md](input/README.md)。
+* 权限：允许 Web Search 搜索研究文献、获取原始来源、核对最新进展、查找工具文档及下载工具和依赖。重要外部材料记录精确来源、版本及影响结论的假设；自行补充的输入保存于本单元。`input/source/` 是当前固定版本副本，不在其中直接改写研究内容。Owner 授权更新 reference 时，将旧副本保存在 `input/version/<commit>/`，再同步当前副本、来源记录及受影响控制文档。2026-09-22 的更新及 2026-09-23 的再次核验均获 Owner 明确授权；最近于 04:11:53 +08:00 拉取并查询远端，确认仍为同一版本，详见 [input/README.md](input/README.md)。
 * 写入与提交：研究材料的修改和提交限于本单元，兼顾并发任务；允许使用临时目录及正常的工具依赖缓存。遵守仓库级约定。成果和启动所需说明应保持在本单元内，避免增加对其他单元的隐含依赖。
 * 计算：可优先使用 Wolfram Language 检查符号微分、张量分量恒等式、候选改进项及关联函数表达式；需要精确线性代数、多项式消元或独立代数核验时可使用 SageMath。按问题选择工具，不要求每条路线使用 CAS。Wolfram 使用 `WolframKernel -script <file.wl>`，SageMath 使用 `sage <file.sage>`，Python 使用 `uv run <command>`；记录依赖、假设与可复现脚本。CAS 的形式恒等式检查本身不建立算符的局域性或证明所需的分析性质。
 * 计算资源：CPU、内存及可用内核与同机任务共享，依据实际资源安排计算规模和并发。

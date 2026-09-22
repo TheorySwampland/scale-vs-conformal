@@ -82,7 +82,7 @@
     ]
   },
   "revalidation": {
-    "checked_at": "2026-09-23T03:35:22+08:00",
+    "checked_at": "2026-09-23T04:11:53+08:00",
     "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
     "method": [
       "Reuse the clean independent full-history reference checkout",
@@ -104,12 +104,11 @@
     "archived_files_verified": 5,
     "source_changed": false,
     "new_archive_created": false,
-    "reviewed_research_checkpoint": "c4a6db9",
-    "control_alignment": "Retain the physical scalar-improvement goal and explicit coefficient admission. Align with committed checkpoint c4a6db9: complete Gram optimization removes all mixed stress/virial/trace two-point functions with physical dimension-two scalars, but leaves a connected mixed fourth-order variation. Finite-group Ward lifting restores full-field charge action and the fixed-test linear replica stress cost under an explicit invariant-multilocal or local commutator-graph premise. Vanishing of every strictly timelike trace variance implies trace self-Huygens locality and rationality of its entire scalar hierarchy, with a field-dependent pair pole bound uniform in insertion number. This does not provide mixed virial/stress timelike Huygens locality, scalar-primary conformal covariance or a physical improvement. Strong-net realization remains explicit for cone arguments. Universal saturation and applicability to every intended A5 completion remain unproved.",
+    "reviewed_research_checkpoint": "f5b8972",
+    "control_alignment": "Retain the physical scalar-improvement goal and explicit completion/coefficient admission. Align with committed checkpoint f5b8972: the full finite free massless Wick theory and its compact orthogonal fixed field spaces have a complete conserved stress classification and exact canonical spin-two cost; this is a concrete framework result. Actual mixed virial/trace Huygens locality has an exact positive fourth-order commutator criterion; trace self-Huygens removes gradient tests only. In the self-Huygens trace cyclic Hilbert space, the cone-polynomial adjoint closure is PCT times half-circle imaginary original dilation, without assuming a bounded net. Genuine Tomita/modular identification requires a compatible standard cone algebra and trace affiliation. The ambient comparison additionally requires full trace cyclicity and a compatible dilation-covariant ambient cone with separating vacuum; mixed locality further requires affiliated actual-field extensions agreeing on the original common domain. Prior discussion-only exclusions for these three completed results are historical. General saturation, actual mixed-data control, bounded-region field membership and applicability to every intended A5 completion remain unproved.",
     "discussion_only_research_excluded": [
-      "Complete free-Wick stress and virial classification",
-      "Additional mixed-Huygens positive diagnostics",
-      "Candidate cone modular proof"
+      "Removing full trace cyclicity from the conditional ambient cone comparison",
+      "Identifying original mixed field action from single-field vacuum reality alone"
     ]
   },
   "revalidation_history": [
@@ -263,6 +262,37 @@
       "reviewed_research_checkpoint": "1f91979",
       "control_alignment": "Retain the physical scalar-improvement goal and explicit coefficient admission. Incorporate committed checkpoint 1f91979: a fixed local Ward test forces every full-product canonical stress for N copies to have vacuum norm squared at least cN; scalar obstruction additivity requires physical partial-expectation membership, and equality of spin-two minima additionally requires factor canonical-pair lifting. A stress canonical only on the permutation-invariant restriction retains qualitative divergence, without a proved linear rate. Fixed-theory dimension-four pointfield averaging cannot give a nonzero Gaussian limit, while local polynomial central limits do not supply the requisite pointfield or mixed Ward structure. Quartic stationarity and generic scalar Ward covariance do not force two-point saturation; use actual stress-trace/virial constraints and a detecting family. Universal saturation and applicability to every intended A5 completion remain unproved.",
       "concurrent_draft_excluded": "work/trace-variation-ward.md"
+    },
+    {
+      "checked_at": "2026-09-23T03:35:22+08:00",
+      "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
+      "method": [
+        "Reuse the clean independent full-history reference checkout",
+        "git pull --ff-only in the independent reference checkout",
+        "git ls-remote --symref for HEAD, all refs/heads/* and refs/tags/*",
+        "Compare the complete tracked research-material tree, fetched bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
+        "Verify previous_version file hashes",
+        "Independent full reading of the formulation and both audits, source/archive integrity and current research scope"
+      ],
+      "remote_head_ref": "refs/heads/main",
+      "remote_head_commit": "ec7d0f600248703eba74f436b09c57ddc20aeaa8",
+      "remote_branches": {
+        "main": "ec7d0f600248703eba74f436b09c57ddc20aeaa8"
+      },
+      "remote_tags": {},
+      "pull_result": "Already up to date.",
+      "source_files_verified": 7,
+      "relative_link_replacements_verified": 7,
+      "archived_files_verified": 5,
+      "source_changed": false,
+      "new_archive_created": false,
+      "reviewed_research_checkpoint": "c4a6db9",
+      "control_alignment": "Retain the physical scalar-improvement goal and explicit coefficient admission. Align with committed checkpoint c4a6db9: complete Gram optimization removes all mixed stress/virial/trace two-point functions with physical dimension-two scalars, but leaves a connected mixed fourth-order variation. Finite-group Ward lifting restores full-field charge action and the fixed-test linear replica stress cost under an explicit invariant-multilocal or local commutator-graph premise. Vanishing of every strictly timelike trace variance implies trace self-Huygens locality and rationality of its entire scalar hierarchy, with a field-dependent pair pole bound uniform in insertion number. This does not provide mixed virial/stress timelike Huygens locality, scalar-primary conformal covariance or a physical improvement. Strong-net realization remains explicit for cone arguments. Universal saturation and applicability to every intended A5 completion remain unproved.",
+      "discussion_only_research_excluded": [
+        "Complete free-Wick stress and virial classification",
+        "Additional mixed-Huygens positive diagnostics",
+        "Candidate cone modular proof"
+      ]
     }
   ]
 }
