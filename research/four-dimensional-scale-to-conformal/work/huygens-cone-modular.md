@@ -336,6 +336,12 @@ The earlier [dimension-two/dimension-three Gaussian diagnostic](future-cone-modu
 
 The sign in (27) is a scalar diagnostic, not a virial argument. An actual dimension-three Lorentz vector has the additional minus sign under PCT, which cancels the half-circle dilation phase. The phase contradiction cannot be applied to the actual virial. Both Gaussian models lack a physical canonical local stress and remain outside the conjecture's full hypotheses.
 
+## Subsequent sector and line construction
+
+The [proper-sector theorem](cone-sector-reduction.md) extends the exact restriction of the ambient Tomita operator to a proper trace cyclic Hilbert space. Modular reduction still needs additional information; in the compatible inclusion it is equivalent to a vacuum-preserving expectation, and the stated route to actual mixed Huygens locality further uses an ambient reflection condition. The [explicit models](cone-sector-diagnostic.md) distinguish an actual free theory with a proper trace sector from a positive Gaussian theory with a standard cone and a nontrivial modular remainder. That remainder fails original bounded-region locality; the Gaussian model has no canonical stress and its second scalar is not a virial.
+
+The [Möbius construction](cone-mobius-extension.md) applies when a compatible strong Huygens bounded trace net is supplied. Its bounded double-cone algebra makes the translated-cone relative commutant cyclic, so the standard inclusion gives a time-axis Möbius completion. The original axis double-cone net also has a Möbius extension by the direct line-net theorem. These actions may differ. The completed action need not satisfy the four-dimensional conformal relations with the original boosts, even for a conformal Gaussian net. These refinements supply no physical scalar primitive or automatic four-dimensional action.
+
 ## Scope
 
 Equation (5) follows from the added operator self-Huygens premise within the trace sector. Equation (6) additionally requires the stated algebra realization. A compatible bosonic net with strongly commuting future- and past-cone algebras can supply cone separation from past-cone cyclicity. Weak commutation of unbounded trace fields on \(\mathcal D\) has not been promoted to that strong-net premise.
