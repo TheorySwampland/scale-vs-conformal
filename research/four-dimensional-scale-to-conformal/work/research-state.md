@@ -17,6 +17,7 @@ The reduction uses the original assumptions with their usual Wightman-domain int
 | Weyl-source consistency | Explicit allowed curvature/source anomaly and independent mixed coefficients | A source counterterm does not force a matter operator; consistency does not force Gram saturation | [Review](weyl-consistency-review.md) |
 | Counterexample | Free shift-virial exclusion, ordinary-product spectator exclusion, explicit recovery of omitted scalar from virial products | Selected generating fields are not a verified complete physical algebra; no admissible counterexample found | [Audit](counterexample-audit.md) |
 | Modular/null energy | Exact ball-current virial obstruction; complete null integrals annihilate improvements under stated boundary conditions | Geometric ball flow is not supplied by scale symmetry or wedge modular flow | [Assessment](modular-route.md) |
+| Conditional descent | Two scalar OPE coefficient vectors recover the improvement if the conserved-current remainder is physical | Assumes an appropriate conformal extension, conformal dimensions, and scalar projection closure; the general-current term remains | [Lemma and check](conformal-extension-descent.md) |
 
 ## Review
 
@@ -28,11 +29,13 @@ The dilaton agent independently reviewed the finalized modular and counterexampl
 
 Source versions are recorded in each note. Three archived Weyl-route sources retain their upstream bytes and have SHA-256 records. Paper titles and abstracts are not treated as evidence of a general proof.
 
+The conditional descent lemma was reviewed by the lead researcher and the counterexample agent. The review retained the general-current gap and corrected an overstatement about the effect of one conformal-family projector on derivative-only algebras. The reproducible Wolfram script passed every component identity and the special-conformal flux integrand on Wolfram 15.0.0. It does not test physical locality. Relative Markdown links, source archive integrity, and archived SHA-256 records were also checked.
+
 ## Next investigation
 
 The proof priority is to use the full physical stress/virial Ward action to force the finite scalar Gram matrix to saturate. The optimized trace is an effective starting point: it has no two-point overlap with any physical dimension-two scalar, while a positive residual remains spectrally allowed.
 
-A bounded conditional route is being tested: if a conformal local extension containing the improvement scalar can first be reconstructed, can physical stress and virial fields force that scalar back into the original algebra through local operator products? This must handle conserved-current admixtures and cancellations. A nonzero three-point function alone is insufficient: descendants can mediate it without a primary scalar coefficient in the retained product. Any use of OPE completeness must remain an explicit additional premise until justified for the specified algebra.
+A bounded conditional route now gives a lemma: if an appropriate conformal local extension and scalar OPE projection closure are supplied, a physical conserved-current remainder lets two local product channels recover the scalar. The next calculation is whether the general-current coefficient vector \(B+E\), defined in the [descent note](conformal-extension-descent.md), is constrained by the original scale generator, current Ward action, and positivity. It must be derived to be physical or controlled sufficiently to isolate \(L\); its vanishing is not known. Independently, extension existence and the requisite OPE closure remain unproved. A nonzero three-point function alone is insufficient because descendants can mediate it without a primary scalar coefficient.
 
 The source route should target a dynamical saturation relation, not repeat Wess–Zumino consistency. Adding scalar sources of Weyl weight two already permits independent pure-curvature, mixed curvature/scalar-source, and quadratic scalar-source anomalies. A useful next identity must constrain actual mixed correlators and account for primitive connected four-current divergences.
 
@@ -49,6 +52,6 @@ The fixed input has not been changed. The selected-field free-scalar constructio
 | Advance proof with counterexample checks and independent review | Spectral reduction, explicit source calculation, free-field tests, review record | Partial research progress |
 | Derive existence of physical local improvement from original hypotheses | No proof of Gram saturation or complete reconstruction | Incomplete |
 | Alternatively, exhibit a counterexample satisfying every hypothesis | Available examples fail a hypothesis or depend on incomplete-field interpretation | Incomplete |
-| Commit reviewable batches while accounting for concurrent work | Startup and spectral commits use explicit-path staging; route batch follows completed file review | Ongoing |
+| Commit reviewable batches while accounting for concurrent work | Startup, spectral, route-audit, and conditional-descent batches use explicit-path staging after review | Done for this batch |
 
 The goal remains active. This batch changes authoritative research state and is progress; no external blocker has been established.

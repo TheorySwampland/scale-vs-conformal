@@ -12,6 +12,8 @@ The conjecture is unresolved in this unit. The first reviewed result is a [finit
 
 Other routes investigate dilaton decoupling and locality, physical subalgebras and counterexample tests, Weyl-source consistency, and modular/null-energy constraints. A proof under additional hypotheses is partial progress, not completion.
 
+A reviewed [conditional descent lemma](work/conformal-extension-descent.md) recovers the improvement from two local product channels when an appropriate conformal extension, scalar projection closure, and physical conserved-current remainder are supplied. Its tensor identities have a reproducible Wolfram check; its extra premises remain explicit.
+
 The [research state](work/research-state.md) records reviewed findings, source and hypothesis boundaries, the completion audit, and the next calculation. Start there when continuing the investigation.
 
 The decisive target is existence of the local scalar. Checking the algebra of the subsequent stress-tensor improvement, writing an inverse d'Alembertian formally, or finding a conformal extension does not settle that target.
