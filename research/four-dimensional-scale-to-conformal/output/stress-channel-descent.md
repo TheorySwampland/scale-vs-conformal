@@ -75,6 +75,64 @@ That same model disproves a proposed universal sign inequality for neutral scala
 
 For a general extension, \(\mathcal D\) can have a nonphysical component. The stress-pair relation then constrains rather than eliminates \(L_0\). Conformal-collider positivity gives a quantitative bound, recorded in the full calculation, but does not force that component to vanish. Extension existence, the internal-current Ward realization, and physical coefficient closure have not been derived from the original five hypotheses.
 
+## Scalar-product criterion
+
+Add physical dimension-two scalar coefficient closure for scalar-scalar and stress-scalar products. The [finite algebraic calculation](../work/stress-product-spectrum.md) then gives
+
+\[
+\mathcal D\star\mathcal D-t\mathcal D\in S,
+\qquad t=\frac1{9s_3^2}.
+\]
+
+Consequently an exact ambient coefficient relation
+
+\[
+\boxed{\mathcal D\star\mathcal D=\kappa\mathcal D,
+\qquad \kappa\ne t}
+\]
+
+is sufficient for descent, even when \(\mathcal D\ne0\). This is a finite reconstruction, rather than an assumed positivity property of the scalar product. Set
+
+\[
+\delta=\frac a{24},\quad
+R=\mathcal H+\frac F{24}=\mathcal D-\delta L_0\in S,
+\quad
+\Xi_R=aR-\frac83L_0\star R\in S.
+\]
+
+The scalar coefficient \(\Xi_R\) is extracted from the physical product \(T\times R\). Then
+
+\[
+\Phi=R\star R+tR-\frac{3\delta}{4}\Xi_R-\frac{3\delta^2}{8}F
+=\mathcal D\star\mathcal D-t\mathcal D\in S,
+\]
+
+and
+
+\[
+\mathcal D=\frac{\Phi}{\kappa-t},\qquad
+L_0=\frac{\mathcal D-R}{\delta}
+\]
+
+are explicitly physical. The full lemma permits finite polynomial relations in left multiplication by \(\mathcal D\), with fixed bracketing; it assumes no Jordan identity or associativity.
+
+This applies to an ambient \(\mathcal N=2\) SCFT with a unique stress supermultiplet. Superconformal representation theory then makes its dimension-two \(SU(2)_R\times U(1)_r\)-invariant scalar space the single stress-bottom line. Universal stress-multiplet three-point identities give, for \(r=a_{\mathrm C}/c_{\mathrm C}\) and \(k=1/(4\pi^2)\),
+
+\[
+\kappa=\frac{8k^2}{9}(r-1)(4r-3),\qquad
+t=\frac{4k^2}{9}.
+\]
+
+Thus a missing improvement requires
+
+\[
+\boxed{(2r-1)(4r-5)=0.}
+\]
+
+In particular, descent holds throughout \(1/2<r<5/4\), under the extension, Ward, and stronger coefficient-closure premises. The physical algebra need not preserve the ambient supersymmetry or R symmetry. The [full supersymmetric test](../work/supersymmetric-stress-test.md) derives the component normalization, checks the representation-theoretic uniqueness criterion, and records primary sources. It leaves the two endpoint ratios unclassified and does not infer ambient supersymmetry or uniqueness from the original scale-theory hypotheses.
+
 ## Review
 
-Independent tensor and current reviewers checked the two coefficient formulas, current neutrality, and the finite reconstruction identity. The current reviewer confirmed that this direct proof needs only the original stress-virial and stress-stress scalar projections. The stronger scalar-product closure used for the orthogonal idempotent analysis is unnecessary here. The lead researcher checked the relative coefficients and the interacting example; this is a conditional result, not a solution of the original conjecture.
+Independent tensor and current reviewers checked the two coefficient formulas, current neutrality, and the finite reconstruction identity. The current reviewer confirmed that the first reconstruction proof needs only the original stress-virial and stress-stress scalar projections. Scalar-product closure is unnecessary for that proof. The lead researcher checked the relative coefficients and the interacting example; this is a conditional result, not a solution of the original conjecture.
+
+The scalar-product corollary does use its separately stated stronger closure premise. The quotient proof, explicit \(\Phi\), supersymmetric component calibration, and sufficient stress-multiplet uniqueness condition received independent review. The [Wolfram check](../work/verify-stress-channel.wl) passed all tensor identities, collider constants, direct reconstruction, and the endpoint-polynomial factorization. Those checks do not supply any of the missing physical premises.

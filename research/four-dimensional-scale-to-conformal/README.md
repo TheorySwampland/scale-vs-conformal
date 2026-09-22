@@ -16,7 +16,7 @@ A reviewed [conditional descent lemma](work/conformal-extension-descent.md) reco
 
 The stronger [finite free-scalar theorem](output/free-scalar-descent.md) handles arbitrary conserved-current mixing without prior current membership. Stress and virial self-products yield a uniformly positive matrix; finitely many further local products recover the improvement. The free-extension and coefficient-closure premises are stated explicitly.
 
-A second [conditional descent theorem](output/stress-channel-descent.md) combines the stress-virial and stress-stress scalar coefficients. Under the stated extension and current-Ward premises, the improvement is physical exactly when the ambient conformal stress-pair scalar coefficient is physical. Its vanishing is sufficient. An interacting supersymmetric test defeats an auxiliary sign inequality but satisfies this stronger descent criterion.
+A second [conditional descent theorem](output/stress-channel-descent.md) combines the stress-virial and stress-stress scalar coefficients. Under the stated extension and current-Ward premises, the improvement is physical exactly when the ambient conformal stress-pair scalar coefficient is physical. Its vanishing is sufficient. With additional scalar-product closure, an algebraic criterion proves descent for \(\mathcal N=2\) extensions with a unique stress supermultiplet and anomaly ratio \(1/2<a/c<5/4\). An interacting test defeats an auxiliary sign inequality but satisfies the stronger stress-channel criterion.
 
 The [research state](work/research-state.md) records reviewed findings, source and hypothesis boundaries, the completion audit, and the next calculation. Start there when continuing the investigation.
 

@@ -251,3 +251,9 @@ There is no kinematic requirement to set the coefficient of \(K\) to zero becaus
 is a transverse and traceless distribution equal to \(K\) away from coincidence. Its difference from \(K\) consists of derivatives of delta functions. This algebraic completion does not by itself specify every stress Ward contact term; it illustrates why the separated tensor is consistent with local distributional adjustments.
 
 The independent tensor reviewer reproduced the five linear constraints and their one-dimensional kernel, and separately checked the two mixed derivatives, the double-improvement sign, the collider normalization, and the free-scalar match. The reviewer also supplied the explicit contact completion above. The supersymmetric spectrum check was developed independently in the idempotent sign test and checked against its primary sources for the application here. The original five-hypothesis conjecture remains unresolved. This note adds a conditional stress-channel descent criterion and an explicit collider norm bound; the outstanding tasks include constructing the extension, deriving physical scalar projection closure, and excluding the remaining interacting obstruction when \(\mathcal D\notin S\).
+
+The [reproducible Wolfram check](verify-stress-channel.wl) passed on Wolfram 15.0.0 for Mac OS X ARM on 2026-09-22. It checks all 256 fourth-derivative, mixed-improvement, and double-improvement components, separated traces and divergences, the tensor-constraint rank, collider normalization, and the direct reconstruction identity. Its additional scalar-polynomial check verifies the factorization used in the supersymmetric test; it does not establish any CFT spectrum, local coefficient closure, or distributional contact prescription. Run from the repository root:
+
+```sh
+WolframKernel -script research/four-dimensional-scale-to-conformal/work/verify-stress-channel.wl
+```
