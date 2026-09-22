@@ -10,7 +10,7 @@ Owner 最新指定 [chimingchang/scale-vs-conformal](https://github.com/chimingc
 
 * 来源提交：[ec7d0f600248703eba74f436b09c57ddc20aeaa8](https://github.com/chimingchang/scale-vs-conformal/tree/ec7d0f600248703eba74f436b09c57ddc20aeaa8)，提交时间 2026-09-22 21:25:53 +08:00。
 * 同步日期：2026-09-22。通过单独克隆 reference repository 获取完整历史及当前 HEAD；本地研究仓库的 `origin` 是另一仓库，本次未合并 reference 的 Git 分支。
-* 最近核验：2026-09-23 04:11:53 +08:00。按 Owner 的新指令，在干净独立 reference 完整历史副本执行 `git pull --ff-only`，结果为 `Already up to date.`；远端查询仍只返回 `main` 与上述提交，无 tag。全部七份研究材料、七组来源与本地哈希、七处链接替换及五个历史文件哈希均吻合。本次更新核验记录并原样保留前次 provenance 及全部历史项，来源和归档字节无需替换。控制文档对齐到已提交的 `f5b8972`，纳入完整自由 Wick 分类、实际混合 Huygens 四点判据及类时有序锥定理；兼容标准锥、场 affiliation 和环境锥比较所需的附加前提保持明确。主目标仍是物理标量改进，一般归零机制未证明。
+* 最近核验：2026-09-23 05:12:15 +08:00。按 Owner 的新指令，在干净独立 reference 完整历史副本执行 `git pull --ff-only`，结果为 `Already up to date.`；远端查询仍只返回 `main` 与上述提交，无 tag。全部七份研究材料、七组来源与本地哈希、七处链接替换及五个历史文件哈希均吻合。前次 provenance 对象及全部历史项原样保留，来源和归档字节无需替换。控制文档对齐已提交的 `91c828e`：纳入迹子空间的精确 Tomita 限制、锥模型诊断及条件性时间轴 Möbius 构造，保留模约化、环境反射、强网实现和原始场成员资格的各自前提。主目标仍是物理标量改进；下一步检验实际混合数据和原轴作用的四维相容性。
 * `source/` 保存该提交的全部七个研究材料文件，包括原始 TeX、BibTeX 和随附 PDF；源仓库的 Git 配置及 `.gitignore` 不作为研究输入。
 * [provenance.json](provenance.json) 记录精确提交、文件哈希、链接规范化和旧版本位置。[更新影响记录](../work/input-update.md) 说明题面差异及结果、目标和路线的调整。
 
