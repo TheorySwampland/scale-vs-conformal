@@ -22,8 +22,4 @@ Owner 指定 [yuriever/scale-vs-conformal](https://github.com/yuriever/scale-vs-
 
 除下面两处链接调整外，所有材料按来源提交逐字节复制：`research-notes.md` 指向 `four-dimensional-conjecture.md` 和 `references.bib` 的两处原作者本机绝对路径改为同目录相对链接。研究文字、公式和文献数据未改写；LaTeX、PDF 与题面 Markdown 均保留来源字节。
 
-## 使用
-
-启动阅读及题面理解所需材料均位于本单元。外部论文可按研究需要通过 Web Search 获取，并在本单元记录来源及关键版本；没有把源文献综述自动当作已独立复核的结论。源材料的检索截止日期也不代表此后的研究现状。
-
-保留 `source/` 作为固定输入。新增文献、纠错记录及后续来源版本另存，不覆盖本次题面依据。科学内容存在版本差异时，以本单元固定的 Markdown 题面作为启动解释入口，并对影响问题的差异显式处理。
+固定的 Markdown 题面是启动解释入口，LaTeX 与 PDF 为同一来源的辅助版本。综述中的检索截止日期属于来源记录，不代表此后的研究现状。
