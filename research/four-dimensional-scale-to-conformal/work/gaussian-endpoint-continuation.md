@@ -2,7 +2,7 @@
 
 Status: independently reviewed bounded local result. Common tempered bounds for the two endpoint orderings give uniform compact bounds on a fixed edge-of-the-wedge neighborhood. For physical mixed three-point functions, finite tensor covariance transports this control to a small complex neighborhood of a Euclidean midpoint in the middle-ordering tube. No uniform estimate at the entire middle boundary is established.
 
-This identifies part of the continuation problem left by [Gaussian spectral crossing](gaussian-spectral-crossing.md). That note needs a tempered middle limit, but no Hilbert-continuous stress column. The present result supplies a local analytic estimate; the existence of a global tempered continuation of endpoint limits remains a separate question.
+This identifies part of the continuation problem left by [Gaussian spectral crossing](gaussian-spectral-crossing.md). That note needs a tempered middle limit, but no Hilbert-continuous stress column. The present result supplies a local analytic estimate; the existence of a global tempered continuation of endpoint limits remains a separate question. The later [endpoint-polynomial theorem](gaussian-endpoint-polynomial.md) excludes the relevant Gaussian limits directly from endpoint scaling and a fixed local Ward identity, so neither a global middle continuation nor a Euclidean flux extension is required for that exclusion.
 
 ## Endpoint geometry
 

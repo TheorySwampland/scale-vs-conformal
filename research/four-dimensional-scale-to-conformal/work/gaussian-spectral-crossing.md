@@ -4,6 +4,8 @@ Status: independently reviewed bounded strengthening of the [quadratic stress th
 
 The argument propagates an exact zero by spectral uniqueness. It does not propagate a quantitative estimate by analytic continuation or derive middle-ordering bounds from stress vacuum norm alone.
 
+The subsequent [endpoint-polynomial theorem](gaussian-endpoint-polynomial.md) strengthens the sequence and finite-gap conclusions below by removing their common middle-ordering bound. Two-leg endpoint locality and stress scaling make the finite endpoint vanish, and a fixed local-charge Ward identity supplies the contradiction directly. The existing middle-kernel proof remains a sufficient alternative; global middle uniformity is still not proved or needed for the newer exclusion.
+
 ## Raw mixed datum
 
 Let \(\Phi\) be the Gaussian scalar with positive spectral density \(\rho(s)=c s^{\Delta-2}\), where \(c>0\) and \(\Delta>1\). Its Fock space is only a diagnostic realization of the limiting scalar two- and four-point functions. Define
@@ -295,9 +297,9 @@ This replaces the full mixed and two-stress bounds in the [earlier commutator-ga
 
 ## Remaining boundary
 
-The remaining uniformity question on this sequence route is whether the retained bound for the middle ordering follows from endpoint bounds and the original physical hypotheses. The present proof does not answer that question. It starts with an existing tempered middle limit and propagates its exact locality zero. Ordinary uniqueness of analytic continuation does not provide a uniform estimate on a family of middle boundary distributions. A separate mechanism is also needed to make an arbitrary optimized obstruction approach a Gaussian scalar limit at all.
+For the particular middle-kernel proof above, the remaining uniformity question is whether its retained bound follows from endpoint bounds and the original physical hypotheses. The subsequent endpoint-polynomial proof bypasses this question for the sequence and gap conclusions. The present proof does not answer that question. It starts with an existing tempered middle limit and propagates its exact locality zero. Ordinary uniqueness of analytic continuation does not provide a uniform estimate on a family of middle boundary distributions. A separate mechanism is also needed to make an arbitrary optimized obstruction approach a Gaussian scalar limit at all.
 
-The subsequent [local endpoint-continuation theorem](gaussian-endpoint-continuation.md) proves a bounded part of this analytic problem. A function-independent edge-of-the-wedge neighborhood and a Banach-to-Fréchet closed-graph argument give common compact analytic bounds. A fixed imaginary boost carries them to a neighborhood of a Euclidean middle insertion, and endpoint distributional convergence gives a compact-open middle limit there. The remaining issue is global tempered continuation with the required Ward normalization, or another way to pass the Ward information; the local estimate does not remove this note's middle-bound assumption.
+The subsequent [local endpoint-continuation theorem](gaussian-endpoint-continuation.md) proves a bounded part of this analytic problem. A function-independent edge-of-the-wedge neighborhood and a Banach-to-Fréchet closed-graph argument give common compact analytic bounds. A fixed imaginary boost carries them to a neighborhood of a Euclidean middle insertion, and endpoint distributional convergence gives a compact-open middle limit there. For that analytic construction the remaining issue is global tempered continuation with the required Ward normalization. The local estimate does not remove this note's middle-bound assumption; the later endpoint-polynomial proof instead passes the Ward information directly at a fixed compact geometry.
 
 The real-wedge approximation concerns known Gaussian scalar vectors. It does not reconstruct a local stress from its vacuum vector, identify mass-filtered scalars with the original physical point-field algebra, or prove that an arbitrary trace is Gaussian. No fixed input was changed.
 
