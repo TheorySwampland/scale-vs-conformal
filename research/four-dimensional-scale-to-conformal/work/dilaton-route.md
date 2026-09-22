@@ -94,7 +94,7 @@ Two logically separate propositions are therefore still needed to turn these obs
 1. Exhaustiveness: every nonzero trace satisfying the complete on-shell decoupling conditions is either locally improvable or belongs to the generalized-free alternative in the necessary sense.
 2. Reconstruction: the improvement obtained in the first alternative belongs to the fixed physical algebra.
 
-Excluding one proposed nonconformal behavior does not prove exhaustiveness. In particular, the generalized-free alternative in the DKST summary cannot be used while forgetting the unproved inverse field-redefinition statement earlier in the same section.
+Excluding one proposed nonconformal behavior does not prove exhaustiveness. The subsequent [Gaussian-trace exclusion](../output/gaussian-trace-exclusion.md) now rules out a nonzero exact Gaussian Wightman trace using the original physical stress, with no background-source premise. This closes that branch, but does not prove the first proposition or upgrade selected probe identities to exact Gaussian Wightman correlators. In particular, the generalized-free alternative in the DKST summary cannot be used while forgetting the unproved inverse field-redefinition statement earlier in the same section.
 
 ## A constructive use of the physical virial current
 

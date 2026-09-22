@@ -1,0 +1,61 @@
+# Exclusion of an exact generalized-free stress trace
+
+Status: independently reviewed theorem, 22 September 2026. The result excludes one proposed branch of the [original problem](../input/source/four-dimensional-conjecture.md). The general scale-to-conformal conjecture remains unresolved.
+
+## Statement
+
+Assume the original five hypothesis groups, with their physical Wightman domain and canonical smeared translation Ward action. If the stress trace \(\tau=T^\mu{}_{\mu}\) has exactly Gaussian Wightman correlators, then
+
+\[
+\boxed{\tau=0.}
+\]
+
+Exact Gaussianity means that all connected Wightman distributions of order greater than two vanish, with the resulting Gaussian null relations. A statement only about separated chronological correlators, a selected on-shell amplitude, or a limit of some correlators is insufficient.
+
+No additional ambient net realization, stress affiliation, conformal extension, operator-product closure, or repeated compressed-stress domain is assumed. The auxiliary mass-filtered fields need not belong to the specified physical algebra. They are used to test an existing physical stress, not as candidate improvements.
+
+The full proof is in [mass-resolved locality](../work/gaussian-mass-locality.md); the decisive locality step has a separate [independent derivation](../work/gaussian-locality-review.md).
+
+## Proof
+
+Suppose \(\tau\ne0\). Scaling and positivity give its continuum spectral density \(c\,\theta(p^0)\theta(p^2)(p^2)^2\), with \(c>0\). Exact Gaussian reconstruction identifies the trace cyclic space with symmetric Fock space. In the unweighted one-particle realization, \(\tau(g)\Omega\) has amplitude \(\kappa p^2\widehat g(p)\).
+
+Compress the physical stress to this cyclic space: \(t(f)=PT(f)|_{\mathcal D_\tau}\). The [compression lemma](../work/generalized-free-stress-compression.md) gives a symmetric operator, finite vacuum norm, relative locality with \(\tau\), and the inherited canonical translation Ward matrix elements. The Gaussian polynomial domain \(\mathcal D_\tau\) consists of finite-particle vectors. The projected ambient domain is invariant under all Schwartz-smeared Gaussian fields.
+
+For real smooth \(h\) supported in a compact interval of strictly positive mass square, define \(\phi_h(g)\) by creation amplitude \(h(p^2)\widehat g(p)\). It equals \(\kappa^{-1}\tau(H_hg)\), where \(\widehat{H_hg}=h(p^2)\widehat g/p^2\) is Schwartz. Thus every product needed below, with one stress and two filtered fields, already has a defined domain and tempered matrix elements.
+
+Relative locality transfers to \(\phi_h\). For spacelike separated stress and field supports, choose a separating wedge. Intrinsic Gaussian wedge localization puts \(\phi_h(g)\Omega\) in the real closure of ordinary real trace smearings in that wedge. If their one-particle vectors are \(v_n\to v_h\), the Segal estimate gives
+
+\[
+\|[\Phi(v_n)-\Phi(v_h)]\psi\|
+\leq2\|v_n-v_h\|\,\|(N+1)^{1/2}\psi\|.
+\]
+
+Apply this estimate to both finite-particle vectors in the locality pairing \(\langle t\chi,\Phi(v_n)\psi\rangle=\langle\Phi(v_n)\chi,t\psi\rangle\). The stress vectors stay fixed. Passing to the limit and using the existing product domains proves \([t(f),\phi_h(g)]\psi=0\). No convergence in the stress graph norm is used.
+
+Resolve the two filtered insertions jointly in positive masses \(s,t\). The vacuum double commutator of one stress and these two fields satisfies a Klein–Gordon equation in each relative coordinate. Relative locality and the central Gaussian commutator give causal support in both coordinates. Its four joint equal-time Cauchy data are therefore supported at the two spatial origins. On each compact positive-mass rectangle, the distributional support theorem and Cauchy evolution give one finite polynomial in the two on-shell momenta, with distributional mass coefficients.
+
+Its frequency sectors identify the vacuum-to-two-particle stress kernel and the one-particle stress kernel as two sign evaluations of that same polynomial. Finite \(\|t(f)\Omega\|\) makes the combined polynomial coefficients locally \(L^2(ds\,dt)\): reduce the mass-shell identities and invert the positive Gram matrix of the resulting independent momentum polynomials on a compact patch. This controls cancellations and excludes a nonzero mass-diagonal distribution.
+
+Now smear the translation density with
+
+\[
+Q_R=\int d^4x\,R^{-1}\alpha(x^0/R)\chi(\mathbf x/R)T_{00}(x),
+\qquad \int\alpha=1,
+\]
+
+using a spatial plateau wide enough for the spacelike-shell Ward construction. Canonical scaling gives \(\|Q_R\Omega\|=O(R^{-1})\). Conservation and locality stabilize its action on compact sources; Schwartz tails then extend the Ward matrix-element limit to any smooth one-particle packet with compact positive mass and momentum support:
+
+\[
+\lim_{R\to\infty}\langle\psi,Q_R\psi\rangle
+=\langle\psi,P_0\psi\rangle>0
+\qquad (\psi\ne0).
+\]
+
+The polynomial kernel gives the opposite limit. Set \(\mathbf q=\mathbf p-\mathbf u/R\) in the same matrix element. The spatial Jacobian cancels its factor \(R^3\); the time factor \(\widehat\alpha(R[E_s(\mathbf p)-E_t(\mathbf p-\mathbf u/R)])\) tends to zero for almost every \(s\ne t\). The locally \(L^2\) mass coefficients and Schwartz \(\widehat\chi(\mathbf u)\) give an integrable dominating function on the external compact supports. Hence \(\langle\psi,Q_R\psi\rangle\to0\), a contradiction. Therefore \(\tau=0\). \(\square\)
+
+## Consequence for the conjecture
+
+In this branch the original stress is already traceless, so \(L=0\) supplies the required improvement. The result also applies to any admissible physically improved canonical stress representative whose trace is exactly Gaussian.
+
+To settle the full conjecture, an argument must still constrain traces with non-Gaussian correlations. No exhaustive dichotomy between a physical scalar improvement and exact Gaussian behavior has been established from the original hypotheses. Excluding the Gaussian branch does not supply that missing implication.
