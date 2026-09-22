@@ -226,7 +226,7 @@ This is a well-defined tensor-product distribution in the independent variables 
 \tag{20}
 \]
 
-The second equality follows from \(\Box_z z^2=8\) and \(\partial_{z^\mu}\partial_{z^\nu}z^2=2\eta_{\mu\nu}\). Thus causality, scaling and the divergence equation allow a transverse term with timelike support. Equation (19) is only a differential-equation diagnostic. No positive mixed Wightman hierarchy, Jacobi identity or QFT realizing it as an additional commutator has been constructed. It is not a counterexample to a possible stronger theorem using those conditions.
+The second equality follows from \(\Box_z z^2=8\) and \(\partial_{z^\mu}\partial_{z^\nu}z^2=2\eta_{\mu\nu}\). Thus causality, scaling and the divergence equation allow a transverse term with timelike support. Equation (19) is only a differential-equation diagnostic. No positive mixed Wightman hierarchy, Jacobi identity or QFT realizing (19) as an additional commutator has been constructed. It is not a counterexample to a possible stronger theorem using those conditions. The subsequent [positive mixed diagnostic](mixed-huygens-criterion.md) supplies a different, genuine common-domain Gaussian example: dimension-four and dimension-three scalars are separately self-Huygens but not mutually Huygens. It has no canonical stress, and its dimension-three field is not a virial vector, so the actual virial implication remains open.
 
 Nor does two-point Huygens support constrain the optimized transverse weight. In the dimension-three vector spectrum one may write, with a common positive Fourier normalization,
 
@@ -239,7 +239,7 @@ Nor does two-point Huygens support constrain the optimized transverse weight. In
 \tag{21}
 \]
 
-It is a second derivative of the dimension-two scalar two-point distribution. Its numerical commutator is therefore null-supported for every allowed pair of weights, as are the differentiated mixed and trace two-point commutators. If \(V\) is the optimized residual, \(c_{\mathrm T}\) is the corresponding residual coefficient; no vanishing follows from this numerical support property. Operator self-Huygens locality is a stronger, higher-point premise, and (18) alone has not transferred it to \(V\) or \(T\).
+It is a second derivative of the dimension-two scalar two-point distribution. Its numerical commutator is therefore null-supported for every allowed pair of weights, as are the differentiated mixed and trace two-point commutators. If \(V\) is the optimized residual, \(c_{\mathrm T}\) is the corresponding residual coefficient; no vanishing follows from this numerical support property. Operator self-Huygens locality is a stronger, higher-point premise, and (18) alone has not transferred it to \(V\) or \(T\). The [mixed four-point criterion](mixed-huygens-criterion.md#positive-mixed-four-point-criterion) makes the missing datum exact: mixed Huygens locality is equivalent to \(\|[V(F),\tau(g)]\Omega\|^2=0\) for all strictly timelike real compact pairs. Trace self-Huygens removes gradient vector tests only. Full vector-multiplet self-Huygens is sufficient, but is an additional premise.
 
 ## Conformal and bilocal scope
 
@@ -310,7 +310,7 @@ For timelike tips \(a,b\) with the double cone \(O=(a+V_+)\cap(b+V_-)\), isotony
 
 No identification of a Minkowski past cone with a causal complement on the conformal cover is needed. Only its Huygens commutation was used. This example has genuine strong Weyl locality and known geometric cone modular flow, yet its minimal bounded net is not determined by the displayed cone intersection. It therefore rules out that reconstruction step from Huygens/conformal cone geometry alone. The Gaussian construction has no physical canonical stress implementing translations and is not a counterexample to the original five hypotheses.
 
-For the [future-cone modular route](future-cone-modular-test.md), whole-net Huygens commutation can thus address standardness in the indicated net setting. It does not by this argument identify the cone modular remainder with an action on the original bounded local field framework.
+The subsequent [chronological cone theorem](huygens-cone-modular.md) sharpens the dilation statement. On the trace cyclic Hilbert space, self-Huygens locality and the original dimension-four dilation law identify the closure of the cone polynomial adjoint map with scalar PCT followed by \(e^{-\pi D}\), without using rationality or a bounded net. If a compatible standard cone algebra with affiliated trace fields is supplied, its actual modular group is \(U(-2\pi t)\). This removes the modular remainder in that trace-cone setting; it does not admit \(T,V\) into the trace sector or identify the original bounded-region field content. A separate conditional expectation comparison identifies trace and ambient cones only when the trace is cyclic in the full Hilbert space and a compatible dilation-covariant ambient cone also has a separating vacuum; actual field affiliation is still required for mixed Huygens locality. The counterexample (26) to automatic cone-intersection reconstruction remains applicable.
 
 ## Remaining trace test
 

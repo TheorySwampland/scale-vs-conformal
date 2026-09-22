@@ -49,6 +49,10 @@ Gaussian 极限路线的[端点多项式定理](work/gaussian-endpoint-polynomia
 
 研究检查点 `c4a6db9` 的[实际迹变分](work/trace-variation-ward.md)将完整 Gram 优化后的问题进一步定位到 connected mixed 四点量；应力与 virial 对所有物理维数二标量的二点解耦仍不足以消去它。[有限群 Ward 提升](work/invariant-polynomial-ward.md)在不变多局域轨道多项式受控的明确条件下恢复完整场作用，补出置换限制的固定测试线性成本。[Huygens 检验](work/trace-huygens-rationality.md)则从所有类时 probe 归零推出迹的 self-Huygens 局域性及其全部 n 点层级有理性，统一 pair 极点阶独立于插入数。它仍不提供混合 virial/stress 的类时 Huygens 局域性、primary 共形法则或物理改进标量；下一步须使用这些尚未受控的实际混合数据，保留固定场空间的成员资格要求。
 
+后续[完整自由 Wick 分类](work/free-wick-stress-classification.md)穷尽标准自由尺度作用下的维数四守恒对称张量和维数三向量。对任意紧正交群的完整固定 Wick 场空间，单个不变二次标量的平移 Ward 条件即给出所有 canonical 应力的精确自旋二成本；这是具体框架的结论，不把一般多局域提升前提视为已证。[混合 Huygens 判据](work/mixed-huygens-criterion.md)则把实际 virial 的缺口写成正的混合四点交换子范数：迹的 self-Huygens 性只消去梯度测试，一般向量测试仍待控制。分别 self-Huygens 的两个标量已有正的非混合 Huygens 模型，但该模型缺少 canonical 应力，维数三场也不是 virial。
+
+在迹 self-Huygens 分支，[类时有序锥定理](work/huygens-cone-modular.md)进一步确定迹多项式的闭合取伴随映射：它在迹的循环 Hilbert 空间上等于 PCT 后接半周虚尺度作用。这一结论无需有界局域网或 primary 共形法则；若另有兼容的标准锥代数及迹场 affiliation，其模群就是原尺度群的 \(-2\pi t\) 重参数化。该结果不把实际 \(T,V\) 自动纳入迹代数，也不恢复最小双锥场内容；同锥、不同双锥的既有诊断仍须保留。若迹在整个环境 Hilbert 空间循环，且兼容、尺度协变的环境锥另有分离真空，条件期望比较才进一步识别两种锥；实际场的 affiliation 可由此给出混合 Huygens 性。这些新增前提尚未由原始假设证明。后续应控制真实混合数据或验证具体物理成员资格，不重复把这一分支中已解决的锥尺度关系当作一般归零机制。
+
 附加假设下的定理、特殊理论类的结果、必要条件、关键引理以及可核验的障碍均可构成部分进展，须明确与完整目标之间的缺口。题面本身若存在实质歧义或错误，记录证据及修订建议，避免在研究过程中默默更换问题。
 
 ### 补充背景

@@ -8,7 +8,7 @@ Owner 最新一次更新指令后，Lacia 于 2026-09-23 03:35:22 +08:00 完成�
 
 完整重读题面和两份审计，独立语义复核确认主目标及 A5/共形 Ward 范围保持。控制文档对齐至已提交的 `c4a6db9`：完整 Gram 优化的二点解耦仍留下 connected mixed 四点变分；有限群 Ward 提升在明确不变多局域或局域荷交换子图收敛前提下恢复完整场作用及复制线性成本；所有严格类时 probe 归零给出迹的 self-Huygens 局域性和全部 n 点有理性，但不自动给出实际 virial/stress 的混合类时 Huygens 性、primary 共形法则或物理改进标量。下一步继续控制这些实际混合数据并验证所用物理完备化，不另设替代主目标。
 
-本次同步不纳入尚仅见于讨论的完整自由 Wick 分类、补充混合 Huygens 诊断及候选锥模证明；它们须经研究批次完整记录与复核。此前 `347308a` 所排除的迹变分草稿已在 `c4a6db9` 提交，旧排除记录只保留为历史。
+来源核验批次 `1de3fb0` 当时未纳入仅见于讨论的完整自由 Wick 分类、补充混合 Huygens 诊断及候选锥模证明；本轮将其完整记录、复核并纳入下述当前适用性表。该核验的 provenance 排除记录仍保留历史含义。此前 `347308a` 所排除的迹变分草稿已在 `c4a6db9` 提交。
 
 ## 前次核验
 
@@ -61,7 +61,7 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 
 ## 当前结果的适用性
 
-以下判定针对 `ec7d0f6` 基线，覆盖已提交至 `c4a6db9` 的研究，包括 `1f91979` 的复制成本、局域平均和四点变分检验，以及后续实际迹变分、不变多项式 Ward 提升与 Huygens 有理性推导；优先于旧笔记中沿用“原始五假设”或“题面已经提供完整 Ward 框架”的历史措辞。新版来源没有提供完整共形 Ward 前提，而本单元的新证明推导所需有限局域关系，在给定见证及有限系数场接纳条件下补足实际二次流括号，并另行证明给定无迹应力的二次流真空 Ward 恒等式，两者不矛盾。
+以下判定针对 `ec7d0f6` 基线，覆盖已提交至 `c4a6db9` 的研究，包括 `1f91979` 的复制成本、局域平均和四点变分检验，以及后续实际迹变分、不变多项式 Ward 提升与 Huygens 有理性推导，并纳入本轮完整自由 Wick 分类、混合四点判据和类时有序锥推导；优先于旧笔记中沿用“原始五假设”或“题面已经提供完整 Ward 框架”的历史措辞。新版来源没有提供完整共形 Ward 前提，而本单元的新证明推导所需有限局域关系，在给定见证及有限系数场接纳条件下补足实际二次流括号，并另行证明给定无迹应力的二次流真空 Ward 恒等式，两者不矛盾。
 
 | 结果 | 新基线下保留的结论 | 必须补充或调整的范围 |
 | --- | --- | --- |
@@ -82,9 +82,12 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 | [Gaussian trace 排除](../output/gaussian-trace-exclusion.md)与[四点刚性](four-point-gaussian-rigidity.md) | 原有排除及 \(\tau=0\iff\mathcal C_\tau\equiv0\iff W_{4,\tau}^{\mathrm T}=0\) 保留 | 使用已有物理应力与标量、Poincaré Ward 和 Gaussian 内禀 wedge 局域性；不需要新引入物理标量、完整共形 Ward 或中性限制 |
 | [端点多项式排除](gaussian-endpoint-polynomial.md)、[谱延拓极限](gaussian-spectral-crossing.md)与[完整层级极限](gaussian-limit-closure.md) | 两端局域性和尺度协变使守恒维数四 Gaussian 端点为零；固定局域荷直接传递 Ward 关系。二、四点 Gaussian 极限排除只保留应力真空界，全部共同混合界均可去掉；固定维数且标量谱系数有正下界的理论族在二、四点共同界下有完整 Wick gap，[有限阶刚性](four-point-limit-rigidity.md)使交换子 gap 也只需同样的二、四点共同界。实际迹趋于非零 Gaussian 二、四点极限时，应力自旋二权重必须发散 | 任意优化迹的 Gaussian 逼近仍未构造；新的有限阶证明不重建高阶层级；不构造极限应力或证明全局中间延拓 |
 | [复制与改进](tensor-product-improvement.md) | 固定局域 Ward 测试使任意 full-product canonical 应力的真空范数平方至少线性增长；归一化标量的四点 defect 缩为原值的 \(1/N\)。明确物理部分期望规则下，标量障碍可加 | 自旋二最小值等号另需因子 canonical pair 能提升到所选 product 框架；仅在置换不变点场限制 canonical 的应力只保定性发散；若进一步控制全部不变多局域轨道多项式，[有限群 Ward 提升](invariant-polynomial-ward.md)恢复单因子作用及同一固定测试的线性下界，额外完备化要求须验证 |
+| [完整自由 Wick 分类](free-wick-stress-classification.md) | 在指定完整有限 Wick 点场空间及标准尺度作用中，全部维数四守恒对称张量为矩阵 kinetic 应力加物理标量改进；任意紧正交群固定空间的 canonical 应力均有精确 \(t_2=N t_{2,\mathrm{free}}\) | 使用实际存在的不变二次标量；不是一般 A5 分类或连续群版本的多局域 Ward 提升，改进标量在此明确框架中已存在 |
+| [混合 Huygens 判据](mixed-huygens-criterion.md) | 实际混合 Huygens 性等价于所有严格类时向量—标量测试的正交换子范数归零；迹 self-Huygens 只消去梯度测试。有限 scalar-Gaussian 完整 Wick 类中，每个维数三向量均为物理 \(\partial L+J_{\mathrm{cons}}\) | 正 Gaussian 标量诊断只否定一般传递捷径，缺少 canonical 应力且维数三场不是 virial；一般向量测试商空间不等同于单粒子横向谱部门 |
 | [局域平均](local-averaging-test.md)与[四点变分](four-point-variation.md) | 同一有限物理维数四场空间禁止趋于非零 Gaussian 极限；局域多项式可有不同意义的统计极限。实际自由场标量区分四点与二点优化，严格类时 probe 可漏检非零 raw trace | 不把一般标量诊断当作 trace 反例；不排除未经分析的近似点场极限；归零仍须使用实际 trace/virial 关系及充分测试族 |
 | [实际迹变分](trace-variation-ward.md) | 真实 canonical 自由迹在某个二点正交方向上有非零四点梯度；完全优化后 \(T_*,V_*,\tau_*\) 与所有物理 \(L_2\) 的二点函数均为零，梯度仍留下 connected mixed 四点量 | 自由例的完整改进最小值为零；二点解耦不允许删去更高混合插入，尺度流的梯度涂抹或 time-cap 改写仍保留 bulk 项 |
 | [Huygens 与有理性](trace-huygens-rationality.md) | 所有严格类时 probe 方差归零给出实际迹的 self-Huygens 局域性与全标量层级有理性，pair 极点阶有独立于插入数的上界；给定具有强类时 Huygens 交换性的网中可作锥标准性检验 | 不给出混合 virial/stress Huygens、primary 共形法则或物理 \(L_2\)；无应力 GFF 的同锥、不同双锥检验排除自动锥交集重建 |
+| [类时有序锥定理](huygens-cone-modular.md) | 在 self-Huygens 迹的循环 Hilbert 空间上，锥多项式取伴随映射的闭包为 PCT 后接 \(e^{-\pi D}\)，无需有界网或有理性；兼容标准锥代数与迹 affiliation 给出实际模群 \(U(-2\pi t)\) | self-Huygens 本身仍是额外分支前提；真 Tomita 结论保留标准性与 affiliation，不自动提供实际 \(T,V\) 成员资格、primary 共形法则或最小双锥重建；迹在环境空间循环且兼容、尺度协变的环境锥另有分离真空时，条件期望才识别两锥，实际场 affiliation 再给出混合 Huygens 性 |
 | [端点局部延拓](gaussian-endpoint-continuation.md) | 共同端点界给出固定 edge-of-the-wedge 邻域的统一解析界；有限 Lorentz 协变将局部界及极限传到一个欧氏中间插入邻域 | 不提供全局 tempered 中间边界、Ward 归一化或任意优化迹的 Gaussian 逼近 |
 | 自由扩展、OPE descent、wedge/能量界与 source 路线 | 已列出的附加结构下的计算及定理保留 | 新 A5 不自动满足其 OPE 系数闭合、固定局域网、能量界或 source 扩展条件 |
 
@@ -105,7 +108,7 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 
 4. 极限路线已由端点多项式、红外范数约束及固定局域荷 Ward 关系消去全部共同混合关联函数界。下一步应寻找一般优化迹的实际 Gaussian 化机制，或直接控制其完整四点 defect；仅建立中间排序一致界已不能提供新的 Gaussian 排除。有限完整 Wick gap 与交换子 gap 都只需二、四点共同界；中间交换子的零恒等式由局域性和单向能谱传播，无须高阶重建。应力真空界可等价写成两个非负谱权重之和有界；实际迹的非零 Gaussian 逼近必须使自旋二权重发散。
 
-    已检验的复制 Gaussian 化不能保持 full-product canonical 应力成本有界；物理部分期望规则下，复制本身也不减少标量障碍。同一有限物理维数四空间中的平均不能提供非零 Gaussian 替代序列，而固定区域内多项式的统计 Gaussian 极限尚不具备所需点场和混合 Ward 结构。四次目标的下降不等于二点障碍下降；实际迹变分进一步把完整 Gram 优化后的缺口定位为 connected mixed 四点量。二点完全解耦、尺度流梯度涂抹及 time-cap 守恒相消均未消去它。下一步须约束这个实际高阶量或构造物理降迹操作。若先得到所有类时 probe 归零，可使用已证明的 self-Huygens、有理性及统一 pair 极点阶；仍须处理 null 支持上的交换子和实际 \(V,T\) 混合数据，不能直接调用 primary 共形 OPE 分类。
+    已检验的复制 Gaussian 化不能保持 full-product canonical 应力成本有界；物理部分期望规则下，复制本身也不减少标量障碍。同一有限物理维数四空间中的平均不能提供非零 Gaussian 替代序列，而固定区域内多项式的统计 Gaussian 极限尚不具备所需点场和混合 Ward 结构。四次目标的下降不等于二点障碍下降；实际迹变分进一步把完整 Gram 优化后的缺口定位为 connected mixed 四点量。二点完全解耦、尺度流梯度涂抹及 time-cap 守恒相消均未消去它。混合 Huygens 路线现在有实际四点正范数判据，须控制一般向量测试，不能用已自动 null-supported 的混合二点交换子代替。下一步须约束这个实际高阶量或构造物理降迹操作。若先得到所有类时 probe 归零，可使用已证明的 self-Huygens、有理性及统一 pair 极点阶；仍须处理 null 支持上的交换子和实际 \(V,T\) 混合数据，不能直接调用 primary 共形 OPE 分类。类时有序锥推导已确定该迹分支的闭合取伴随映射，并在明确标准性与 affiliation 条件下确定原尺度模群；下一步须处理实际 \(T,V\) 及有界区域的物理归属，而非重复由形式周期性猜测同一锥关系。
 
     [端点的局部延拓估计](gaussian-endpoint-continuation.md)仍是独立的解析结果。它不提供全局 tempered 中间边界；该问题保持开放，但新的端点排除不依赖这一边界或其 Ward 归一化。
 
