@@ -1,0 +1,80 @@
+# Descent from the stress-pair scalar coefficient
+
+Status: conditional theorem, 2026-09-22. A conformal extension whose stress-pair product has no dimension-two scalar coefficient cannot hide the required improvement, under the explicit coefficient-closure and current-Ward premises below. This does not construct such an extension for the original scale theory.
+
+## Statement
+
+Suppose the physical algebra \(\mathcal A\), with the original real, algebraically diagonalizable, locally finite scaling spectrum and canonical physical \(T,V\), sits in a unitary four-dimensional conformal field algebra on the same Hilbert space. Assume
+
+\[
+T=\Theta-\frac13 I L_0,\qquad V=\partial L_0+J,
+\qquad I_{\mu\nu}=\partial_\mu\partial_\nu-\delta_{\mu\nu}\Box,
+\]
+
+where \(L_0\) is an ambient Hermitian scalar primary of conformal dimension two, \(J\) is a conserved primary current of conformal dimension three, and \(\Theta\) is a conformal stress tensor.
+
+The additional premises are the [internal-current Ward realization](../work/current-descent.md), \(D_{\mathrm{conf}}=D+Q_J\), and physical membership of the ambient dimension-two scalar-primary coefficient vectors of the two original products \(T\times V\) and \(T\times T\). The current action preserves the vacuum scalar pairing, commutes with translations, and preserves ambient conformal dimensions. Neither a complete conformal-family projection, scalar-scalar product closure, nor prior physical membership of \(J\) is required.
+
+Let \(S=\mathcal A\cap\mathcal B_2\), where \(\mathcal B_2\) is the ambient dimension-two scalar space, and define the stress-pair scalar coefficient \(\mathcal D\) by
+
+\[
+\langle Z|\Theta_{\mu\nu}(x)\Theta_{\rho\sigma}(0)|0\rangle
+=(Z,\mathcal D)\partial_\mu\partial_\nu\partial_\rho\partial_\sigma |x|^{-2},
+\qquad Z\in\mathcal B_2.
+\]
+
+Pairings obey \(\langle X(x)Y(0)\rangle=(X,Y)/|x|^4\), with null fields quotiented. The coefficient is defined at separated points; the [full calculation](../work/stress-scalar-channel.md) checks tensor uniqueness and the Ward contact qualification.
+
+Then
+
+\[
+\boxed{\mathcal D\in S\quad\Longleftrightarrow\quad L_0\in\mathcal A.}
+\]
+
+In particular, descent holds if the ambient \(\Theta\times\Theta\) product has no dimension-two scalar-primary coefficient, so \(\mathcal D=0\). The conclusion supplies the original physical improvement \(T^\mu{}_{\mu}=\Box L_0\), with original dimension two.
+
+## Proof
+
+Write \(\delta_J=i[Q_J,\cdot]\) for the local Ward action. The trace \(\tau=\Box L_0\) has dimension four under both the original and ambient conformal scaling. Therefore \(\Box\delta_J L_0=0\). The Hermitian field \(\delta_JL_0\) has ambient dimension two, and positivity forces such a harmonic scalar to vanish: for a dimension-two scalar \(X\), the separated two-point coefficient of \(\Box X\) is \(192(X,X)\). This is the [neutrality lemma](../work/current-descent.md), and it gives \(\delta_JL_0=0\) and zero scalar-current coefficient \(B\). Once physical membership is established below, neutrality identifies the original dimension of \(L_0\) as two.
+
+Put
+
+\[
+s_3=2\pi^2,\qquad a=-\frac8{3s_3}.
+\]
+
+Let \(C\) denote the dimension-two scalar-primary coefficient of \(L_0\times L_0\), initially interpreted through its pairings with scalar bras. The two physical coefficients are
+
+\[
+F=aL_0-\frac83C,\qquad
+\mathcal H=\mathcal D-\frac{a}{12}L_0+\frac19C.
+\]
+
+Here \(F\) multiplies the stress-virial tensor
+
+\[
+S_{\mu\nu\rho}(x)
+=-\partial_\rho\left(\frac{x_\mu x_\nu}{r^6}-\frac{\delta_{\mu\nu}}{4r^4}\right),
+\]
+
+while \(\mathcal H\) multiplies the stress-pair tensor \(\partial_\mu\partial_\nu\partial_\rho\partial_\sigma r^{-2}\). These are the coefficients of the original physical representatives; no prior optimization is needed. Their derivations are in the [stress-virial calculation](../work/conformal-extension-descent.md) and [stress-pair calculation](../work/stress-scalar-channel.md).
+
+Eliminating \(C\) gives the finite reconstruction identity
+
+\[
+\boxed{L_0=\frac{24\mathcal D-24\mathcal H-F}{a}.}
+\]
+
+The right side is physical when \(\mathcal D\) is physical, because \(F,\mathcal H\) are the two assumed physical projections and \(a\ne0\). Rearranging also proves the converse. Equalities can first be checked against every scalar bra; positivity identifies their local scalar fields. The physical \(F\) identity expresses \(C\) through existing local fields, and then the \(\mathcal H\) identity does the same for \(\mathcal D\). No finite ambient multiplicity, arbitrary infinite field sum, scalar-product algebra, or use of original spectral local finiteness is needed for this reconstruction. Those original spectrum assumptions remain part of the problem's context, rather than extra steps in this proof.
+
+## Interacting test and limit
+
+At generic sufficiently weak nonzero coupling, use the standard \(\mathcal N=4\) \(SU(N)\), \(N\ge2\), super-Yang–Mills spectrum with no additional accidental dimension-two scalar. The dimension-two scalar space is \(\mathbf{20}'\) of \(SU(4)_R\); the Konishi singlet acquires positive anomalous dimension. Since \(\Theta\) is an R-symmetry singlet, \(\langle\Theta\Theta Z\rangle=0\) for this entire scalar space. Thus \(\mathcal D=0\), and the theorem applies to candidate physical subalgebras satisfying its premises. The [spectrum and protected-correlator audit](../work/idempotent-sign-test.md) records the primary sources, this spectrum qualification, and the distinction from exactly zero coupling.
+
+That same model disproves a proposed universal sign inequality for neutral scalar idempotents. Some stress-virial and virial-virial scalar coefficients can cancel simultaneously, but the stress-stress coefficient recovers the missing scalar. It supplies an interacting check of why the extra channel matters, not a scale-to-conformal counterexample.
+
+For a general extension, \(\mathcal D\) can have a nonphysical component. The stress-pair relation then constrains rather than eliminates \(L_0\). Conformal-collider positivity gives a quantitative bound, recorded in the full calculation, but does not force that component to vanish. Extension existence, the internal-current Ward realization, and physical coefficient closure have not been derived from the original five hypotheses.
+
+## Review
+
+Independent tensor and current reviewers checked the two coefficient formulas, current neutrality, and the finite reconstruction identity. The current reviewer confirmed that this direct proof needs only the original stress-virial and stress-stress scalar projections. The stronger scalar-product closure used for the orthogonal idempotent analysis is unnecessary here. The lead researcher checked the relative coefficients and the interacting example; this is a conditional result, not a solution of the original conjecture.

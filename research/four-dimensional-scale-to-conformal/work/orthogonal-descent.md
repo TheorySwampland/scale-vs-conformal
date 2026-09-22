@@ -1,6 +1,6 @@
 # Orthogonal form of a possible descent obstruction
 
-Status: reviewed conditional reduction, 2026-09-22. The original conjecture is not proved. Inside a conformal extension with the explicit projection and Ward premises below, a missing improvement can be put in a much more restrictive form: it annihilates every physical dimension-two scalar under the scalar OPE product, its own product is fixed, and its current-current coupling has a required sign. This supplies a specific target for a further positivity argument.
+Status: reviewed conditional reduction, 2026-09-22. The original conjecture is not proved. Inside a conformal extension with the explicit projection and Ward premises below, a missing improvement can be put in a much more restrictive form: it annihilates every physical dimension-two scalar under the scalar OPE product, its own product is fixed, and its current-current coupling has a required sign. The proposed universal idempotent-current sign inequality has subsequently failed an [interacting test](idempotent-sign-test.md); the [stress-pair channel](stress-scalar-channel.md) adds an independent constraint and excludes that particular candidate.
 
 ## Premise
 
@@ -152,7 +152,7 @@ e\star e=e,\qquad e\star S=0,
 \boxed{(e,E)=-\frac{2}{s_3^2}\|e\|^2<0.}
 \]
 
-If one could prove nonnegativity of the current-current pairing for this class of neutral dimension-two idempotents, descent would follow. No such universal positivity theorem is assumed or established here. Hilbert positivity of two-point functions alone does not fix the sign of a three-point coefficient, as the neutral example in the [current analysis](current-descent.md) demonstrates. The idempotent and annihilation constraints are the additional information to test.
+Nonnegativity of the current-current pairing for the full class of possible descent obstructions would imply descent. Neutrality and idempotence alone do not imply it: the [interacting supersymmetric test](idempotent-sign-test.md) realizes the negative sign and even its required magnitude in the full ambient dimension-two scalar space. Thus the universal auxiliary inequality is false. A successful argument would have to use additional physical-subalgebra consequences. In that test, the [stress-pair coefficient](stress-scalar-channel.md) recovers the improvement despite cancellations in the stress-virial and virial-virial channels.
 
 There is a useful exact check in free scalar theories. In the notation of the [finite free-scalar result](free-scalar-descent.md),
 
@@ -171,8 +171,8 @@ E=2c\,q_{AA^{\mathsf T}},
 
 This contradicts the required negative pairing for a nonzero obstruction. It supplies a second proof of descent for the canonically admissible free-scalar case. The direct stress-self-product proof is stronger in its matrix range: it allows arbitrary antisymmetric mixing without first imposing the original canonical scaling constraint.
 
-For an interacting extension, the scalar coefficient product need not be the special matrix Jordan product above. Importing its positive-cone property would add an unjustified assumption. Determining whether the required sign follows from actual CFT crossing and current Ward identities, or finding an admissible interacting violation, is a sharply defined next test.
+For an interacting extension, the scalar coefficient product need not be the special matrix Jordan product above. Importing its positive-cone property would add an unjustified assumption. The supersymmetric test makes the failure explicit: removing the anomalous Konishi scalar from the exact-dimension-two projection introduces a trace subtraction, permitting idempotents with a negative current pairing. This rejects that sign route without producing an admissible counterexample to descent.
 
 ## Review
 
-The lead researcher derived the normal form and free-matrix sign check. The current-descent agent independently checked the coefficients, the algebraic eigencomponent argument, preservation of \(D\) under optimization, and the Frobenius argument; it strengthened invariance to \(L\star S=0\). The calculation uses only the explicitly stated conditional extension premises and separated scalar coefficient identities. It leaves extension existence, physical projection closure, and the general idempotent-current sign unresolved.
+The lead researcher derived the normal form and free-matrix sign check. The current-descent agent independently checked the coefficients, the algebraic eigencomponent argument, preservation of \(D\) under optimization, and the Frobenius argument; it strengthened invariance to \(L\star S=0\). The calculation uses only the explicitly stated conditional extension premises and separated scalar coefficient identities. Extension existence, physical projection closure, and exclusion of the remaining interacting obstruction remain unresolved. The universal idempotent-current sign proposal has been rejected by the separately reviewed test.

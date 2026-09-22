@@ -1,6 +1,6 @@
 # Research state
 
-Updated: 2026-09-22. The original target remains a physical proof under all five hypothesis groups, or a physical counterexample satisfying them. It has not been achieved. This checkpoint records concrete startup progress and the next unresolved calculation.
+Updated: 2026-09-22. The original target remains a physical proof under all five hypothesis groups, or a physical counterexample satisfying them. It has not been achieved. This checkpoint records the reviewed partial result and the next unresolved calculation.
 
 ## Established partial result
 
@@ -9,6 +9,8 @@ The [reviewed spectral obstruction](../output/improvement-obstruction.md) gives 
 The reduction uses the original assumptions with their usual Wightman-domain interpretation. It adds no conformal-primary bound, Lagrangian, curved-space source functional, or local-field completion assumption.
 
 There is now also a [restricted theorem for every finite positive free-scalar multiplet](../output/free-scalar-descent.md). Stress and virial products produce a matrix bounded below by one fifth of the identity. Local scalar products and Cayley–Hamilton then recover the improvement, even with arbitrary antisymmetric current mixing. Its ambient-free-theory and coefficient-closure premises are additional; it does not settle interacting scale theories.
+
+The [stress-channel theorem](../output/stress-channel-descent.md) gives a direct conditional equivalence. Let \(F,\mathcal H\) be the physical scalar coefficients of the original \(T\times V,T\times T\), and \(\mathcal D\) the ambient \(\Theta\times\Theta\) coefficient. Current neutrality and the exact identity \(aL=24\mathcal D-24\mathcal H-F\) show that \(L\) is physical if and only if \(\mathcal D\) is physical. In particular, \(\mathcal D=0\) suffices. This proof needs only those two physical coefficient projections, not scalar-product closure or a physical conserved-current remainder.
 
 ## Route assessment
 
@@ -21,7 +23,9 @@ There is now also a [restricted theorem for every finite positive free-scalar mu
 | Modular/null energy | Exact ball-current virial obstruction; complete null integrals annihilate improvements under stated boundary conditions | Geometric ball flow is not supplied by scale symmetry or wedge modular flow | [Assessment](modular-route.md) |
 | Conditional descent | Two scalar OPE coefficient vectors recover the improvement if the conserved-current remainder is physical | Assumes an appropriate conformal extension, conformal dimensions, and scalar projection closure; the general-current term remains | [Lemma and check](conformal-extension-descent.md) |
 | Current neutrality | Original canonical trace scaling forces \(\delta_JL=0\), hence \(B=0\) | The \(J\times J\) scalar coefficient \(E\) can remain nonzero, even when the implemented charge is zero | [Derivation and example](current-descent.md) |
-| Orthogonal descent | A missing scalar annihilates the physical dimension-two scalar product space and has a fixed self-product | A nonzero obstruction requires a negative current-current pairing with a neutral idempotent; no general sign theorem is proved | [Normal form](orthogonal-descent.md) |
+| Orthogonal descent | A missing scalar annihilates the physical dimension-two scalar product space and has a fixed self-product | A nonzero obstruction requires a negative current-current pairing; neutrality and idempotence alone do not exclude it | [Normal form](orthogonal-descent.md) |
+| Interacting sign test | Protected \(\mathcal N=4\) data realize the negative pairing and its required magnitude | This disproves the auxiliary sign proposal, but physical stress-pair closure recovers the scalar | [Counterexample to the sign claim](idempotent-sign-test.md) |
+| Stress-pair descent | Exact reconstruction from physical \(TT,TV\) scalar coefficients and ambient \(\mathcal D\); \(\mathcal D=0\) suffices | General \(\mathcal D\) need not be physical; collider positivity supplies a bound, not its vanishing | [Calculation](stress-scalar-channel.md), [theorem](../output/stress-channel-descent.md) |
 | Finite free scalar | Full matrix reconstruction for all finite \(N\), without prior physical membership of \(J\) | Free Wick structure and explicit local-coefficient closure; arbitrary matrix pairs need not satisfy original canonical scaling | [Proof](free-scalar-descent.md), [result](../output/free-scalar-descent.md) |
 | Causal reconstruction | Exterior Cauchy criterion for locality; individual causal commutators admit causal wave primitives | The primitives must fit one common field. A nonlocal \(P^2\) addition preserves the vacuum inverse and derivative identities | [Criterion and witness](causal-reconstruction.md) |
 
@@ -41,13 +45,15 @@ The finite-free-scalar theorem received independent algebra review and a full le
 
 The causal note received independent review of the distributional Cauchy argument, cone-supported splitting and convolution, homogeneous ambiguity, and explicit free-field witnesses. The lead researcher also checked these arguments. The note separates exterior time-zero restrictions from generally unavailable global sharp-time composites.
 
+The interacting sign test received independent checks of protected multiplet correlators, the weak nonzero-coupling scalar spectrum, matrix normalization, current sign, and exact cancellation magnitude. The lead researcher recomputed the projected scalar product and current coefficient. A separate tensor reviewer checked the stress-pair tensor, improvement coefficients, contact completion, and conformal-collider normalization against the primary source. Finally, the current reviewer verified the direct reconstruction identity and its weaker two-product closure requirement. The supersymmetric application retains its generic weak-coupling spectrum qualification.
+
 ## Next investigation
 
 The proof priority is to use the full physical stress/virial Ward action to force the finite scalar Gram matrix to saturate. The optimized trace is an effective starting point: it has no two-point overlap with any physical dimension-two scalar, while a positive residual remains spectrally allowed.
 
-The conditional route has advanced beyond an arbitrary \(B+E\) remainder. Original canonical scaling gives \(B=0\). After removing the physical scalar projection, any remaining improvement \(L\) obeys \(L\star S=0\), \(L\star L=-L/s_3\), and \((L,E)=2\|L\|^2/s_3\). The normalized idempotent \(e=-s_3L\) would have a negative pairing with the current-current coefficient. This is impossible in the free matrix Jordan algebra, yielding a second free-field proof. A universal interacting sign inequality is only a candidate and must be tested, including in supersymmetric CFTs with protected dimension-two scalars.
+The conditional route has advanced beyond an arbitrary \(B+E\) remainder. Original canonical scaling gives \(B=0\). Under the stronger scalar-product closure premises, an optimized missing improvement obeys \(L\star S=0\), \(L\star L=-L/s_3\), and \((L,E)=2\|L\|^2/s_3\). A universal nonnegative idempotent-current pairing is now ruled out by genuine interacting protected data. Repeating that sign proposal would discard a verified counterexample to it.
 
-The stress-self-product channel is another concrete next test. It supplied the missing positive matrix in the free theorem; its general scalar coefficient may impose a further necessary relation involving the ambient \(\Theta\Theta L\) data. Neither the free matrix structure nor a conformal-collider inequality may be imported into the original scale theory before an appropriate extension is justified. Extension existence and physical coefficient closure remain independently unresolved.
+The stress-self-product channel supplies the missing independent constraint. Directly, the improvement and \(\mathcal D\) represent the same obstruction up to a fixed nonzero factor modulo physical scalars. With the stronger orthogonal premises, \(P_{S^\perp}\mathcal D=aL/24\), and the collider bound gives \(8s_3^2\|L\|^2\le N_B\). The bound allows a nonzero obstruction for positive \(N_B\). The interacting \(\mathcal N=4\) sign example has \(\mathcal D=0\) by R symmetry and therefore cannot evade descent. A next useful test is whether simultaneous scalar self-product and stress-pair conditions exclude obstructions in a broader supersymmetric class, with degeneracies and spectrum assumptions kept explicit. Neither conformal representation theory nor the collider inequality applies to the original scale theory before an appropriate extension is justified. Extension existence and physical coefficient closure remain independent main gaps.
 
 The source route should target a dynamical saturation relation, not repeat Wess–Zumino consistency. Adding scalar sources of Weyl weight two already permits independent pure-curvature, mixed curvature/scalar-source, and quadratic scalar-source anomalies. A useful next identity must constrain actual mixed correlators and account for primitive connected four-current divergences.
 
@@ -66,6 +72,6 @@ The fixed input has not been changed. The selected-field free-scalar constructio
 | Advance proof with counterexample checks and independent review | Spectral reduction, explicit source calculation, free-field tests, review record | Partial research progress |
 | Derive existence of physical local improvement from original hypotheses | No proof of Gram saturation or complete reconstruction | Incomplete |
 | Alternatively, exhibit a counterexample satisfying every hypothesis | Available examples fail a hypothesis or depend on incomplete-field interpretation | Incomplete |
-| Commit reviewable batches while accounting for concurrent work | Startup, spectral, route-audit, and conditional-descent batches use explicit-path staging after review | Done for this batch |
+| Commit reviewable batches while accounting for concurrent work | Startup, spectral, route-audit, free-scalar, reconstruction, and conditional-descent batches use explicit-path staging after review | Done for this batch |
 
 The goal remains active. This batch changes authoritative research state and is progress; no external blocker has been established.
