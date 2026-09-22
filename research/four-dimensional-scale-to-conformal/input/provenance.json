@@ -82,7 +82,7 @@
     ]
   },
   "revalidation": {
-    "checked_at": "2026-09-23T05:12:15+08:00",
+    "checked_at": "2026-09-23T05:39:20+08:00",
     "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
     "method": [
       "Reuse the clean independent full-history reference checkout",
@@ -104,13 +104,14 @@
     "archived_files_verified": 5,
     "source_changed": false,
     "new_archive_created": false,
-    "reviewed_research_checkpoint": "91c828e",
-    "control_alignment": "Retain the physical scalar-improvement goal and explicit completion/coefficient admission. Align with committed checkpoint 91c828e: compatible standard ambient cones admit exact Tomita restriction to a proper trace cyclic space; modular reduction is additional and, for the compatible trace inclusion, equivalent to modular invariance and a vacuum-preserving expectation. The stated mixed-Huygens route further uses an ambient reflection condition and affiliated actual-field extensions agreeing on the original domain. An actual free theory has a proper trace sector and a physical improvement. A separate positive Gaussian model has a standard cone whose modular remainder fails original bounded-net covariance, but has no canonical stress. A compatible strong Huygens bounded trace net gives a Mobius action on its original time-axis net. The cone-intersection completion can choose a different action and has a concrete Gaussian obstruction to compatibility with the original four-dimensional Poincare representation. Test the original axis action against physical spatial translations, boosts and mixed stress/virial data; geometric modular action on every nested double cone is a sufficient target, not an established consequence. General saturation, actual mixed-data control, bounded-region field membership and applicability to every intended A5 completion remain unproved.",
+    "reviewed_research_checkpoint": "7601f24",
+    "control_alignment": "Retain the physical scalar-improvement goal and explicit completion/coefficient admission. Align with committed checkpoint 7601f24: under a compatible strongly Huygens bounded trace net and trace affiliation, the original time-axis trace vacuum distribution generates only lowest weights 1 through 4, and internal vacuum lowering terminates within four steps. Its second lowering has only weights 1 and 2; nonvanishing, original-domain four-dimensional pointfield membership and the trace identity remain unproved. The off-axis modular criterion requires localization inclusions at every ray center and arbitrarily small radii, a uniform signed time window and open-cover additivity; its premise and matching to original Poincare/Ward data remain research obligations. Finite pairwise Huygens jointly Gaussian scalar families admit local differential elimination preserving the original minimal net and original Poincare/dilation actions, with a compatible original-axis conformal representation. This finite classification supplies no general physical stress: any nonzero Gaussian field of dimension greater than one remains excluded by canonical stress, while the dimension-one free class is allowed. Two already admissible scale choices on the same field framework and stress have identical Ward actions and unitary dilation groups if their virials differ by an original-dimension-three conserved current; nonzero zero-Ward currents remain possible. The earlier discussion-only dilation-shift exclusion is historical. Next test actual free stress/trace calibration and mixed Ward identification of the vacuum candidates, retaining the original trace-net versus ambient-net distinction. General saturation, mixed-data control and applicability to every intended A5 completion remain unproved.",
     "discussion_only_research_excluded": [
       "Automatic modular reduction or whole-ambient cone identification without the additional compatible-inclusion premises",
-      "Identifying original mixed field action from single-field vacuum reality alone",
-      "Automatic four-dimensional conformal compatibility of the original axis Mobius action",
-      "Message-only dilation-shift rigidity, curl-test quotient and zero-Ward current norm proposals"
+      "Identifying original-domain physical pointfields or mixed Ward actions from single-field vacuum reality or the finite axis lowering bound alone",
+      "Automatic four-dimensional compatibility or off-axis modular localization for a general original trace net",
+      "Message-only curl-test quotient and zero-Ward current norm proposals",
+      "Unproved free-stress calibration and general trace identity for the second axis-lowering candidate"
     ]
   },
   "revalidation_history": [
@@ -324,6 +325,38 @@
       "discussion_only_research_excluded": [
         "Removing full trace cyclicity from the conditional ambient cone comparison",
         "Identifying original mixed field action from single-field vacuum reality alone"
+      ]
+    },
+    {
+      "checked_at": "2026-09-23T05:12:15+08:00",
+      "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
+      "method": [
+        "Reuse the clean independent full-history reference checkout",
+        "git pull --ff-only in the independent reference checkout",
+        "git ls-remote --symref for HEAD, all refs/heads/* and refs/tags/*",
+        "Compare the complete tracked research-material tree, fetched bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
+        "Verify previous_version file hashes",
+        "Independent full reading of the formulation and both audits, source/archive integrity and current research scope"
+      ],
+      "remote_head_ref": "refs/heads/main",
+      "remote_head_commit": "ec7d0f600248703eba74f436b09c57ddc20aeaa8",
+      "remote_branches": {
+        "main": "ec7d0f600248703eba74f436b09c57ddc20aeaa8"
+      },
+      "remote_tags": {},
+      "pull_result": "Already up to date.",
+      "source_files_verified": 7,
+      "relative_link_replacements_verified": 7,
+      "archived_files_verified": 5,
+      "source_changed": false,
+      "new_archive_created": false,
+      "reviewed_research_checkpoint": "91c828e",
+      "control_alignment": "Retain the physical scalar-improvement goal and explicit completion/coefficient admission. Align with committed checkpoint 91c828e: compatible standard ambient cones admit exact Tomita restriction to a proper trace cyclic space; modular reduction is additional and, for the compatible trace inclusion, equivalent to modular invariance and a vacuum-preserving expectation. The stated mixed-Huygens route further uses an ambient reflection condition and affiliated actual-field extensions agreeing on the original domain. An actual free theory has a proper trace sector and a physical improvement. A separate positive Gaussian model has a standard cone whose modular remainder fails original bounded-net covariance, but has no canonical stress. A compatible strong Huygens bounded trace net gives a Mobius action on its original time-axis net. The cone-intersection completion can choose a different action and has a concrete Gaussian obstruction to compatibility with the original four-dimensional Poincare representation. Test the original axis action against physical spatial translations, boosts and mixed stress/virial data; geometric modular action on every nested double cone is a sufficient target, not an established consequence. General saturation, actual mixed-data control, bounded-region field membership and applicability to every intended A5 completion remain unproved.",
+      "discussion_only_research_excluded": [
+        "Automatic modular reduction or whole-ambient cone identification without the additional compatible-inclusion premises",
+        "Identifying original mixed field action from single-field vacuum reality alone",
+        "Automatic four-dimensional conformal compatibility of the original axis Mobius action",
+        "Message-only dilation-shift rigidity, curl-test quotient and zero-Ward current norm proposals"
       ]
     }
   ]
