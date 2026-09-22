@@ -82,13 +82,13 @@
     ]
   },
   "revalidation": {
-    "checked_at": "2026-09-22T23:25:49+08:00",
-    "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed",
+    "checked_at": "2026-09-23T00:49:44+08:00",
+    "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed on 2026-09-23",
     "method": [
       "Fresh full-history clone of reference_repository",
       "git pull --ff-only in the independent reference checkout",
-      "git ls-remote --symref for HEAD and all refs/heads/*",
-      "Compare fetched file bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
+      "git ls-remote --symref for HEAD, all refs/heads/* and refs/tags/*",
+      "Compare the complete tracked research-material tree, fetched bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
       "Verify previous_version file hashes"
     ],
     "remote_head_ref": "refs/heads/main",
@@ -96,12 +96,39 @@
     "remote_branches": {
       "main": "ec7d0f600248703eba74f436b09c57ddc20aeaa8"
     },
+    "remote_tags": {},
     "pull_result": "Already up to date.",
     "source_files_verified": 7,
     "relative_link_replacements_verified": 7,
     "archived_files_verified": 5,
     "source_changed": false,
     "new_archive_created": false,
-    "control_alignment": "Retain the physical scalar-improvement goal; incorporate reviewed local-current construction, finite projection and specific neutral coefficient-recognition inheritance from research checkpoints 95ff724 and 2af358e; retain explicit field admission and unresolved universal saturation"
-  }
+    "reviewed_research_checkpoint": "07e667a",
+    "control_alignment": "Retain the physical scalar-improvement goal and explicit field admission; incorporate reviewed point-splitting admission, fixed quadratic-current completion criterion and action uniqueness, and local bracket closure for a supplied projected traceless stress under first-through-third coefficient admission. Keep vacuum Ward consistency, arbitrary field-space preservation, global implementation and universal saturation separate; exclude pending research drafts."
+  },
+  "revalidation_history": [
+    {
+      "checked_at": "2026-09-22T23:25:49+08:00",
+      "authorization": "Owner renewed the request to pull the reference and update input, controls, goals and routes as needed",
+      "method": [
+        "Fresh full-history clone of reference_repository",
+        "git pull --ff-only in the independent reference checkout",
+        "git ls-remote --symref for HEAD and all refs/heads/*",
+        "Compare fetched file bytes and both SHA-256 records, permitting exactly the recorded Markdown link replacements",
+        "Verify previous_version file hashes"
+      ],
+      "remote_head_ref": "refs/heads/main",
+      "remote_head_commit": "ec7d0f600248703eba74f436b09c57ddc20aeaa8",
+      "remote_branches": {
+        "main": "ec7d0f600248703eba74f436b09c57ddc20aeaa8"
+      },
+      "pull_result": "Already up to date.",
+      "source_files_verified": 7,
+      "relative_link_replacements_verified": 7,
+      "archived_files_verified": 5,
+      "source_changed": false,
+      "new_archive_created": false,
+      "control_alignment": "Retain the physical scalar-improvement goal; incorporate reviewed local-current construction, finite projection and specific neutral coefficient-recognition inheritance from research checkpoints 95ff724 and 2af358e; retain explicit field admission and unresolved universal saturation"
+    }
+  ]
 }

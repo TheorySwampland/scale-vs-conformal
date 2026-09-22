@@ -2,7 +2,7 @@
 
 ## 来源与权威性
 
-Owner 最新指定 [chimingchang/scale-vs-conformal](https://github.com/chimingchang/scale-vs-conformal) 为本单元的权威输入仓库，并于 2026-09-22 明确要求拉取更新、更新 input，并按需调整控制文档、目标和路线。题面、定义、约定及研究背景的解释优先依照该仓库；相较一般参考材料及未经核验的模型记忆，给予它更高的初始可信度和解释权重。
+Owner 最新指定 [chimingchang/scale-vs-conformal](https://github.com/chimingchang/scale-vs-conformal) 为本单元的权威输入仓库，并于 2026-09-22 明确要求拉取更新、更新 input，并按需调整控制文档、目标和路线；2026-09-23 再次要求核验更新。题面、定义、约定及研究背景的解释优先依照该仓库；相较一般参考材料及未经核验的模型记忆，给予它更高的初始可信度和解释权重。
 
 这一优先级不保证原文完全正确。猜想作为待解决命题，其所列假设用于界定研究对象；已有论证、文献判断及“已知结论”则按实际依赖核验，不因来源权威而自动视为已证明。新证据可以支持纠错或推翻其中的判断，须记录原文位置、冲突、依据和对研究目标的影响。题面解释发生实质冲突时明确提出，不默默改变原假设。
 
@@ -10,7 +10,7 @@ Owner 最新指定 [chimingchang/scale-vs-conformal](https://github.com/chimingc
 
 * 来源提交：[ec7d0f600248703eba74f436b09c57ddc20aeaa8](https://github.com/chimingchang/scale-vs-conformal/tree/ec7d0f600248703eba74f436b09c57ddc20aeaa8)，提交时间 2026-09-22 21:25:53 +08:00。
 * 同步日期：2026-09-22。通过单独克隆 reference repository 获取完整历史及当前 HEAD；本地研究仓库的 `origin` 是另一仓库，本次未合并 reference 的 Git 分支。
-* 再次核验：2026-09-22 23:25:49 +08:00。按 Owner 的新指令重新克隆并执行 `git pull --ff-only`，结果为 `Already up to date.`；直接查询远端确认 `HEAD` 指向 `main`，唯一远端分支仍为上述提交。七个当前材料的来源及本地哈希、七处链接替换和五个历史文件哈希全部一致，因此本次不产生新来源版本或重复归档。
+* 最近核验：2026-09-23 00:49:44 +08:00。按 Owner 的新指令重新克隆并执行 `git pull --ff-only`，结果为 `Already up to date.`；直接查询远端确认 `HEAD` 指向 `main`，唯一远端分支仍为上述提交，未返回 tag。七个当前材料的来源及本地哈希、七处链接替换和五个历史文件哈希全部一致，因此本次更新核验记录，不产生新来源版本或重复归档。此前 2026-09-22 23:25:49 +08:00 的核验记录保留在 provenance 的历史项中。
 * `source/` 保存该提交的全部七个研究材料文件，包括原始 TeX、BibTeX 和随附 PDF；源仓库的 Git 配置及 `.gitignore` 不作为研究输入。
 * [provenance.json](provenance.json) 记录精确提交、文件哈希、链接规范化和旧版本位置。[更新影响记录](../work/input-update.md) 说明题面差异及结果、目标和路线的调整。
 

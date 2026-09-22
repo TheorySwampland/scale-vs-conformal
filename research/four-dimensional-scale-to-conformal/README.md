@@ -6,7 +6,7 @@ Prove the scalar-improvement target in the [current field-space formulation](inp
 
 At Owner's request, the reference was updated on 2026-09-22 to `chimingchang/scale-vs-conformal` commit `ec7d0f600248703eba74f436b09c57ddc20aeaa8`. The revised formulation and both new audits were read fully. The startup snapshot `2f94e42` is preserved in `input/version/2f94e42/`; [input provenance](input/README.md) records both versions and exact copying exceptions. The [update assessment](work/input-update.md) controls the current applicability of earlier results.
 
-Owner's renewed request was checked at 23:25:49 +08:00 the same day by a fresh reference clone, fast-forward-only pull and direct remote-ref query. The remote remains at `ec7d0f6`; all seven current input files match the recorded upstream bytes with the documented link substitutions. The source needs no replacement. Entry and route controls now reflect the reviewed coefficient construction and finite-projection results committed as `2af358e`.
+Owner's latest request was checked on 2026-09-23 at 00:49:44 +08:00 by a fresh reference clone, fast-forward-only pull and direct remote-ref query. The remote still has only `main` at `ec7d0f6`, with no tags returned; all seven current input files and five archived files match their recorded hashes, allowing the documented source-link substitutions. Input provenance records this check and preserves the previous check. Entry and route controls now incorporate reviewed research through `07e667a`, including fixed-completion uniqueness and conditional closure of the actual quadratic-current bracket. No new upstream formulation was obtained, and the scalar-improvement goal remains unresolved.
 
 ## Status
 
