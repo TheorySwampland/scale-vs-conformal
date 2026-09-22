@@ -136,6 +136,8 @@ on the corresponding real Hermitian field space. Finite scaling multiplicity and
 
 Translation commutation is essential to this last step. For a quadratic stress current, the general criterion (7) still proves vacuum invariance of its full stabilized action when the premise holds, but that action includes orbital terms and does not commute with translations. One cannot conclude that its centered \(k\) coefficient vanishes by (13). If vacuum invariance is established for both quadratic-current actions and the commutator has the internal finite-iterate properties proved in [the algebra diagnostic](quadratic-current-algebra.md), the Gram argument may instead be applied to that commutator.
 
+For the supplied projected traceless stress and its stated finite coefficient admission, the subsequent [current-closure theorem](quadratic-current-closure.md) now proves that commutator zero directly from its physical Maxwell remainder and positive two-point response. It does not require (7) or establish the separate vacuum invariance of each quadratic action. The sufficient infrared criterion here retains its scope for other currents and for that remaining vacuum question.
+
 ## Homogeneous field and product
 
 A positive homogeneous vacuum spectral measure of a nonzero positive-dimension field \(A\) has total radial energy weight \(E^{2\Delta_A-1}dE\), after its finite angular measure is integrated. This follows by disintegrating its degree-\(2\Delta_A\) measure under simultaneous momentum scaling. The angular measure is finite because an energy annulus bounded away from zero is compact within the forward cone and the original measure is locally finite; null-cone support is allowed in the same argument.

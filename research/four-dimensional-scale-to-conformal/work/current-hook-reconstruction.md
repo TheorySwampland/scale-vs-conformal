@@ -266,13 +266,13 @@ F_{\mu\nu}=\tfrac1{16}k^\lambda Q_{\lambda;\mu\nu}.
 \tag{24}
 \]
 
-The physical \(F\) requires the indicated second \(k\)-coefficients of \(\Theta\) to be admitted. With the needed third coefficients admitted as well, (19) also gives \(kF=0\). The assumed \([q,k]=0\) gives \(qF=0\). Formula (24) leaves a possible nonzero physical Maxwell field and does not assert \(k\Theta=0\).
+The physical \(F\) requires the indicated second \(k\)-coefficients of \(\Theta\) to be admitted. With the needed third coefficients admitted as well, (19) also gives \(kF=0\). The assumed \([q,k]=0\) gives \(qF=0\). Formula (24) alone leaves a possible nonzero physical Maxwell field and does not assert \(k\Theta=0\). The subsequent [current-closure theorem](quadratic-current-closure.md) uses the actual current Jacobi identity and this same field's positive two-point response to set \(F=0\) in this projected-stress application, under the stated third-coefficient admission.
 
 ## Scope
 
 All identities hold in the compatible local-field realization, with compact coefficients already in the original polynomial algebra. Their membership in \(\mathcal F\) uses the stated coefficient admission. The proof establishes a physical primitive by a finite current coefficient, not by interpreting a formal momentum-space inverse as a pointfield.
 
-Neither the hook theorem nor (24) identifies all stress contact actions or proves that the lowering action on the stress vanishes. No commutator between two lowering operations, full conformal Ward algebra, or lowering-charge vacuum invariance has entered the argument.
+Neither the hook theorem nor (24) alone identifies all stress contact actions or proves that the lowering action on the stress vanishes. No commutator between two lowering operations, full conformal Ward algebra, or lowering-charge vacuum invariance has entered this reconstruction proof; the subsequent closure theorem supplies a separate argument for the stress application.
 
 ## Review
 
