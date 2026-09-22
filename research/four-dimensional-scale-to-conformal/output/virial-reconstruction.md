@@ -1,6 +1,6 @@
 # Conserved-current criterion for physical improvement
 
-Status: exact transverse criterion and conditional scalar reconstruction, scope revised 2026-09-22. Under the updated five hypotheses, zero transverse obstruction gives a physical closed virial residual and a physical canonical traceless stress with unchanged Poincaré Ward action. Reconstructing a scalar from that stress additionally requires a conformal Ward action preserving the specified pointfield space. The revised A4 does not supply that action, and A5 leaves the admissible completion rule unspecified. See the [input-update audit](../work/input-update.md).
+Status: exact transverse criterion and conditional scalar reconstruction, scope revised 2026-09-22. Under the updated five hypotheses, zero transverse obstruction gives a physical closed virial residual and a physical canonical traceless stress with unchanged Poincaré Ward action. The earlier scalar proof below uses a conformal Ward action preserving the specified pointfield space. A subsequent [current-coefficient construction](../work/current-field-completion.md) derives the required limited operations and supplies an alternative sufficient completion property, without assuming a full conformal Ward algebra. A5 leaves admission of these constructed fields unspecified. See the [input-update audit](../work/input-update.md).
 
 ## Transverse obstruction
 
@@ -53,7 +53,7 @@ The [scalar obstruction](improvement-obstruction.md) always obeys
 \boxed{e_{\min}=0\quad\Longrightarrow\quad r_{\mathrm T}=0.}
 \]
 
-Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse, and hence the former zero equivalence, is conditional on the additional Ward premise below.
+Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse, and hence the former zero equivalence, follows under either the additional Ward premise below or the explicit [current-coefficient completion property](../work/current-field-completion.md#result-and-scope).
 
 Subtracting \(J_*\) changes the scale current by a conserved current. The proof retains the **original** \(D\) and treats the current's internal Ward action explicitly; no shifted real-spectrum assumption or globally implemented internal charge is needed.
 

@@ -4,6 +4,8 @@ Status: exact derivative-stress construction and conditional scalar reconstructi
 
 The additional premise used below is that the currents of the constructed traceless stress admit common-domain local \(\mathsf D_\Theta,\mathsf K\) operations, preserve the fixed pointfield space (including the coefficient fields and iterates used), and satisfy the stated covariance, Ward algebra, consistency, and appropriate vacuum Ward identities. Their induced internal action must preserve the finite scalar spaces. A4 now specifies only the original Poincaré and scale Ward actions; A5 supplies no automatic completion theorem for new Ward fields. The algebraic calculation does not itself use special-conformal vacuum annihilation, and no global special-conformal charge is assumed. The [energy reconstruction](primitive-energy-bound.md) remains a separate result with its own reconstruction assumptions.
 
+Subsequent progress: the [current-coefficient construction](current-field-completion.md) derives the limited local operations and translation relation needed here, using conserved cutoff commutators and a [joint Wightman domain](current-field-domain.md). Its explicit current-coefficient completion property is an alternative sufficient premise for the scalar conclusion; a full conformal Ward algebra is unnecessary in that construction. Physical field admission remains conditional. The proof below retains its earlier, stronger Ward framework and does not claim that the revised A5 already supplies either premise.
+
 ## Statement
 
 Let \(T_{\mu\nu}\) and \(V_\mu\) be the canonical original-dilation representatives in the fixed problem. Suppose a Hermitian physical conserved original-dimension-three current \(J_*\) has been found such that
