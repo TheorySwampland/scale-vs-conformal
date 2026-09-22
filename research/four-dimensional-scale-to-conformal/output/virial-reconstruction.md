@@ -1,6 +1,6 @@
 # Conserved-current criterion for physical improvement
 
-Status: restricted physical theorem, 2026-09-22. Under the five hypotheses and local-current Ward convention of the fixed problem, the finite transverse obstruction vanishes exactly when the required physical scalar improvement exists. The converse uses a physical traceless stress tensor built directly from a closed virial residual, followed by a local conformal Ward operation. Proving that the obstruction vanishes in every admissible theory remains open.
+Status: exact transverse criterion and conditional scalar reconstruction, scope revised 2026-09-22. Under the updated five hypotheses, zero transverse obstruction gives a physical closed virial residual and a physical canonical traceless stress with unchanged Poincaré Ward action. Reconstructing a scalar from that stress additionally requires a conformal Ward action preserving the specified pointfield space. The revised A4 does not supply that action, and A5 leaves the admissible completion rule unspecified. See the [input-update audit](../work/input-update.md).
 
 ## Transverse obstruction
 
@@ -41,23 +41,25 @@ The residual \(U\) is physical, has original scaling dimension three, and satisf
 
 \[
 \boxed{r_{\mathrm T}=0
-\iff \exists J\in\mathcal A_{\mathrm{loc},\Delta_D=3},\quad\partial\cdot J=0:
+\iff \exists J\in\mathcal F_3^{\mathrm{vec}},\quad\partial\cdot J=0:
 \partial_\mu(V-J)_\nu-\partial_\nu(V-J)_\mu=0.}
 \]
 
 For the forward implication, the optimal \(J_*\) works. Conversely any such subtraction has zero transverse weight, forcing the minimum to vanish. This is a local operator statement about an already physical curl.
 
-The [scalar obstruction](improvement-obstruction.md) obeys
+The [scalar obstruction](improvement-obstruction.md) always obeys
 
 \[
-\boxed{e_{\min}=0\quad\Longleftrightarrow\quad r_{\mathrm T}=0.}
+\boxed{e_{\min}=0\quad\Longrightarrow\quad r_{\mathrm T}=0.}
 \]
 
-Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse is proved below in the fixed physical field algebra.
+Indeed, a physical scalar \(L_*\) with \(\tau=\Box L_*\) gives the conserved current \(V-\partial L_*\), which is precisely \(J_*\) modulo null fields. The converse, and hence the former zero equivalence, is conditional on the additional Ward premise below.
 
 Subtracting \(J_*\) changes the scale current by a conserved current. The proof retains the **original** \(D\) and treats the current's internal Ward action explicitly; no shifted real-spectrum assumption or globally implemented internal charge is needed.
 
-## Physical Ward reconstruction
+## Conditional physical Ward reconstruction
+
+The additional premise is a regular local conformal Ward framework for the constructed \(\Theta\): the dilation and special-conformal operations exist on the common domain, their translated coefficient fields and the iterates used below belong to the fixed \(\mathcal F\), and they obey the required Ward algebra, covariance, consistency, and vacuum Ward identities. The induced internal action must preserve the relevant finite field spaces. These properties are not inferred from conserved coordinate currents or from an unspecified A5 completion. No globally implemented special-conformal charge is required. The algebra below does not separately use special-conformal vacuum annihilation; the physical Ward interpretation nevertheless needs its appropriate consistency framework.
 
 Assume \(r_{\mathrm T}=0\), so the physical residual \(U=V-J_*\) is curl free. Define
 
@@ -77,7 +79,7 @@ The translation improvement is a superpotential. For Lorentz transformations the
 =-\int d^3x\,x_j\partial_iC_j=0.
 \]
 
-Thus the Poincaré Ward action is unchanged without assuming a scalar primitive. The physical traceless tensor supplies local conformal-current Ward actions in the same framework as the [fixed problem's improvement proposition](../input/source/four-dimensional-conjecture.md). This is a statement about physical smeared currents, not a conclusion drawn from affiliated wedge operators.
+Thus the Poincaré Ward action is unchanged without assuming a scalar primitive. This part follows from the updated assumptions and gives conserved coordinate conformal currents. Using those currents as local conformal Ward actions is the additional premise just stated; the [revised improvement proposition](../input/source/four-dimensional-conjecture.md) explicitly separates those conclusions.
 
 Let \(q\) be the internal Ward derivation of \(J_*\). The current identity gives
 
@@ -89,14 +91,14 @@ j^\Theta_\mu-j^D_\mu
 \mathsf D_\Theta=\mathsf D+q.
 \]
 
-Canonical scaling of the physical currents makes \(q\) preserve original dimensions, commute with translations, and act on the physical field algebra. Write
+For the field-preserving \(q\) supplied by the additional framework, canonical scaling and current covariance give preservation of original dimensions and commutation with translations. Write
 
 \[
 A_{\rho\nu}=(\mathsf K_\rho U_\nu)(0),
 \qquad S=A^\rho{}_\rho.
 \]
 
-Here the origin notation means the translated local coefficient of the special-conformal Ward action. Original dimension four of \(\Theta\) makes \(A\) a physical dimension-two tensor and \(S\) a Hermitian physical scalar. No conformal-primary assignment to \(U\) is assumed.
+Here the origin notation means the translated local coefficient of the assumed special-conformal Ward action. Its closure on \(\mathcal F\), together with original scale covariance, makes \(A\) a physical dimension-two tensor and \(S\) a Hermitian physical scalar. Joint smearing of original products alone would not establish their membership under revised A5. No conformal-primary assignment to \(U\) is assumed.
 
 Applying the translation–special-conformal Ward algebra to the vanishing curl gives
 
@@ -119,7 +121,7 @@ The antisymmetric part of \(A\) drops out of its double divergence. Scale-theory
 \boxed{\Box(S/16)=(1+q/2)\tau.}
 \]
 
-The [full proof](../work/closed-virial-improvement.md) gives the physical compact-charge expression for \(S(f)\), derives the Ward coefficients, and checks the dimension-two tensor statement against DKST Appendix A.
+The [full conditional proof](../work/closed-virial-improvement.md) retains the compact-charge candidate for \(S(f)\), derives the Ward coefficients, and checks the dimension-two tensor statement against DKST Appendix A. Admitting that candidate as a pointfield is part of the additional framework.
 
 ## Finite internal-current inverse
 
@@ -136,7 +138,7 @@ Q_R\Omega=D_RQ_1\Omega,\qquad
 
 The charge vectors are orthogonal to the unique vacuum. Their energy is squeezed toward zero, so \(Q_R\Omega\rightharpoonup0\). Taking vacuum expectations of the stabilized commutators proves vacuum invariance of \(q\). The norm need not tend to zero.
 
-Here \(D_R O(x)D_R^{-1}=R^\Delta O(Rx)\), so \(HD_R=D_RH/R\). On each finite original-dimension scalar space \(\mathcal S_2,\mathcal S_4\), remove null fields and use its positive real vacuum Gram form. Invariance gives
+Here \(D_R O(x)D_R^{-1}=R^\Delta O(Rx)\), so \(HD_R=D_RH/R\). Once the internal Ward action preserves the specified finite scalar spaces \(\mathcal S_2,\mathcal S_4\), remove null fields and use their positive real vacuum Gram forms. The weak-vacuum argument proves invariance of defined commutators; it does not itself prove this field-space closure. Invariance then gives
 
 \[
 q_\Delta^{\mathsf T}G_\Delta+G_\Delta q_\Delta=0.
@@ -162,10 +164,10 @@ in the stipulated physical field algebra. If \(J_*=0\), the construction reduces
 
 The earlier [compact-primitive and exterior-product proof](../work/virial-vector-split.md) and [energy-controlled field construction](../work/primitive-energy-bound.md) remain valid. They concern what can be recovered from a closed vector and its vacuum inverse with specified analytic or net assumptions. Their domain and affiliation qualifications cannot be dropped for generic fields.
 
-For the actual stress/virial system, the physical Ward argument above now bypasses those qualifications once \(r_{\mathrm T}=0\): it constructs the needed scalar through existing local current operations. It uses no extra energy bound, conformal extension, OPE projection closure, or identification with a larger local net. No claim about arbitrary closed-operator extensions follows.
+For the actual stress/virial system with \(r_{\mathrm T}=0\), the derivative construction gives the traceless stress directly. Under the additional conformal Ward and field-space closure premise, the argument then constructs a scalar through those admitted local operations. It uses no inverse-field energy bound or larger-net identification. The revised assumptions alone do not yet remove the pointfield membership and Ward-realization questions.
 
-The general conjecture is still unresolved. Its remaining implication on this route is precisely that the physical stress/virial hypotheses force \(r_{\mathrm T}=0\). The [coordinate-current diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) continues to exclude the earlier shortcut for a residual with nonzero curl.
+The general conjecture is still unresolved. This route needs both a reason for \(r_{\mathrm T}=0\) and a scalar reconstruction valid in the chosen field framework; the displayed reconstruction is conditional on the additional Ward premise. The [coordinate-current diagnostic](../work/virial-vector-split.md#coordinate-current-ward-diagnostic) continues to exclude the earlier shortcut for a residual with nonzero curl.
 
 ## Review
 
-Independent reviews checked the vector improvement and boost Ward term, the general-\(q\) curl identity, the local point-field interpretation of the charge operation, the weak-vacuum limit, and the finite inverse on both scalar spaces. The lead researcher read the full proof and the primary tensor-positivity statement. The [reproducible Wolfram check](../work/verify-closed-virial.wl) verifies the stress identities and Ward coefficients; it does not prove locality, Ward realization, or vacuum invariance.
+The original reviews checked the vector improvement, boost Ward term, general-\(q\) curl identity, proposed Ward-field operation, weak-vacuum limit, and both finite inverses against the former formulation. The [input-update audit](../work/input-update.md) supersedes the earlier unconditional scalar-reconstruction scope: those algebraic checks do not supply the missing conformal Ward and field-space closure premise. The [reproducible Wolfram check](../work/verify-closed-virial.wl) verifies stress identities and Ward coefficients, not their symmetry realization.

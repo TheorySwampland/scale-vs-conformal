@@ -1,6 +1,6 @@
 # Transfer between physical stress representatives
 
-Status: restricted physical theorem, 2026-09-22. Under the five hypotheses and local-current Ward convention of the [fixed problem](../input/source/four-dimensional-conjecture.md), the existence of any physical canonical traceless stress tensor with the original Poincaré Ward action implies a physical scalar improvement for the specified stress tensor. Consequently the general improvement problem can be reduced to a representative invariant under every physical canonical internal-current action. This reduction does not prove that the remaining obstruction vanishes.
+Status: conditional physical transfer, scope revised 2026-09-22. The present proof transferring a physical canonical traceless stress with the original Poincaré action to a scalar improvement uses an additional conformal Ward framework preserving the fixed pointfield space. Revised A4 does not supply that framework, and A5 leaves its completion rule unspecified. Finite averaging survives for admitted field-preserving current actions; its reverse zero implications and universal reduction are conditional. See the [input-update audit](../work/input-update.md).
 
 ## Transfer theorem
 
@@ -13,7 +13,7 @@ Keep the original dilation \(D\), physical operator algebra, and specified field
 \Delta_D\Theta=4,
 \]
 
-and generates the same translation and Lorentz Ward actions as \(T\). No local potential for \(\Theta-T\) is assumed. Then there is a Hermitian physical scalar \(L\), of dimension two under the original \(D\), such that \(\Box L=\tau\).
+and generates the same translation and Lorentz Ward actions as \(T\). Additionally assume that its local \(\mathsf D_\Theta,\mathsf K\) operations exist on the common domain, preserve the specified \(\mathcal F\) including the iterates used below, and satisfy the stated covariance, conformal algebra, consistency, and appropriate vacuum Ward identities. This also supplies the required field-preserving internal difference \(q\). No globally implemented special-conformal charge or local potential for \(\Theta-T\) is assumed. Under this extra premise there is a Hermitian physical \(L\) of original dimension two with \(\Box L=\tau\).
 
 Let \(\mathsf K_\mu\) be the local special-conformal Ward operation supplied by \(\Theta\), and set
 
@@ -23,7 +23,7 @@ S=\mathsf K^\rho\mathsf K_\rho\tau,\qquad
 R=\mathsf K^\mu\mathsf K^\nu T_{\mu\nu}.
 \]
 
-The \(\mathsf K\) operations denote translated origin coefficients of local Ward identities, not point evaluations of distributions. They make \(S,R\) existing physical original-dimension-two scalar fields. On the finite real space \(\mathcal S_2\) of such Hermitian scalars, modulo null fields, write \(q_2=q|_{\mathcal S_2}\). An explicit improvement is
+The \(\mathsf K\) operations denote translated origin coefficients. Their existence and closure on \(\mathcal F\) are the extra premise that makes \(S,R\) physical original-dimension-two scalars. On the finite scalar space write \(q_2=q|_{\mathcal S_2}\). The conditional explicit improvement is
 
 \[
 \boxed{
@@ -45,9 +45,9 @@ j^q_\mu=x^\nu(\Theta-T)_{\mu\nu}+V_\mu,
 
 Its Ward action commutes with translations and Lorentz transformations because \(\Theta-T\) has zero Poincaré Ward action. Original canonical scaling makes this coordinate-dependent current homogeneous of effective dimension three, so \([\mathsf D,q]=0\). It need not admit a translation-covariant current representative.
 
-Centering its compact partial charge at an insertion changes the current only by a zero-charge multiple of \(\Theta-T\). The resulting commutator, after smearing the insertion, is a joint Schwartz smearing of existing Wightman products. Cutoff independence and locality supply a physical tempered local field. The same construction with the centered quadratic-coordinate \(\Theta\) current supplies the \(\mathsf K\) descendants and lowers their original dimension by one. The [full proof](../work/stress-representative-transfer.md#physical-field-action-and-vacuum-invariance) gives the common-domain construction.
+Centering the partial charge changes its current by a zero-charge multiple of \(\Theta-T\). Its joint Schwartz kernel gives a candidate tempered Ward distribution; it does not alone prove a common-domain pointfield in the fixed \(\mathcal F\). The same caveat applies to the quadratic-coordinate \(\Theta\) operation and its iterates. Their admission and covariance are part of the additional framework; see the [full conditional construction](../work/stress-representative-transfer.md#physical-field-action-and-vacuum-invariance).
 
-Use the local conformal Ward algebra in the same current framework as the fixed formulation's improvement proposition:
+Within the additional framework, use the local conformal Ward algebra:
 
 \[
 [\mathsf K_\rho,\partial_\mu]
@@ -56,7 +56,7 @@ Use the local conformal Ward algebra in the same current framework as the fixed 
 [\mathsf D_\Theta,\mathsf K_\rho]=-\mathsf K_\rho.
 \]
 
-Original scaling also gives \([\mathsf D,\mathsf K_\rho]=-\mathsf K_\rho\), hence \([q,\mathsf K_\rho]=0\). This step uses the full local conformal Ward algebra; conservation and the translation–special-conformal commutator alone would not suffice. No global \(\mathsf K\) operator, special-conformal vacuum invariance, or conformal-primary decomposition is used.
+Covariance of the admitted actions gives \([\mathsf D,\mathsf K_\rho]=-\mathsf K_\rho\), hence \([q,\mathsf K_\rho]=0\). This uses a full Ward consistency relation absent from revised A4. The displayed contraction does not separately use special-conformal vacuum annihilation; its physical Ward interpretation still requires the appropriate consistency and vacuum framework. No global \(\mathsf K\) operator or conformal-primary decomposition is invoked.
 
 For \(A_\rho=\mathsf K_\rho\tau\), applying this algebra twice to stress conservation gives, after scalar extraction,
 
@@ -96,10 +96,10 @@ Thus both \(q_2\) and \(q_4\) have imaginary spectrum, and \(p(q_\Delta)\) is in
 
 ## Neutral representative
 
-Return to the original problem without assuming a traceless \(\Theta\). Let \(q_X\) range over the local Ward derivations of all Hermitian physical conserved original-dimension-three currents. Their actions preserve
+Return to the original problem without assuming a traceless \(\Theta\). For all-current averaging, assume that every Hermitian physical conserved original-dimension-three current has a defined Ward derivation preserving \(\mathcal F\) and the normalized Ward data; conservation and unspecified completion alone do not provide this. These admitted actions preserve the finite subspace
 
 \[
-\mathcal F=E_3\oplus\mathcal S_2\oplus\mathcal S_4\oplus\mathcal T_4,
+\mathcal F_{\mathrm{fin}}=E_3\oplus\mathcal S_2\oplus\mathcal S_4\oplus\mathcal T_4,
 \]
 
 where \(E_3\) contains all physical vectors of original dimension three and \(\mathcal T_4\) contains all physical symmetric conserved tensors of original dimension four. A single finite collection of separating vacuum smearings gives a positive real Gram form preserved by every \(q_X\). The closure \(\mathcal G\) of the finite matrix group generated by their exponentials is therefore compact.
@@ -120,7 +120,7 @@ The complete conserved-current and scalar-improvement projections commute with t
 \bar e_{\min}\le e_{\min},
 \]
 
-and, more strongly,
+Under the additional conformal Ward premise for the corresponding traceless stresses in the transfer theorem, the stronger zero equivalences are
 
 \[
 \boxed{
@@ -130,13 +130,13 @@ and, more strongly,
 }
 \]
 
-For the nontrivial reverse direction, an improvement of \(\bar T\) supplies a physical canonical traceless tensor with the original Poincaré action. The transfer theorem then improves \(T\). The equivalence involving \(r_{\mathrm T}\) also uses the [conserved-current criterion](virial-reconstruction.md). Equality of the numerical obstruction coefficients is not asserted.
+For the reverse scalar implication, an improvement of \(\bar T\) supplies a physical traceless tensor. For the reverse transverse implication, \(\bar r_{\mathrm T}=0\) supplies such a tensor directly through the unconditional curl and derivative-stress construction in the [virial analysis](virial-reconstruction.md). In each case transfer to \(T\) requires the same additional Ward premise; no separate scalar-primitive premise is needed. Without transfer, the contractions give only \(e_{\min}=0\Rightarrow\bar e_{\min}=0\) and \(r_{\mathrm T}=0\Rightarrow\bar r_{\mathrm T}=0\).
 
 ## Neutral physical algebra
 
 The reduction can also remove the internal-charge ambiguity on the whole physical algebra being studied. Let \(\mathcal B\) consist of the existing original point fields annihilated by every canonical conserved-current Ward action, and their ordinary smeared field algebra. Restrict to its vacuum cyclic Hilbert space. First optimize \(\bar T,\bar V\) against all original dimension-two scalars and conserved dimension-three currents, obtaining \(T_0,W\). Equivariance puts both fields in \(\mathcal B\).
 
-The [physical subalgebra theorem](../work/neutral-algebra-reduction.md) proves that this cyclic theory inherits all five hypotheses with the original restricted dilation. Its scale current is \(xT_0-W\): the removed conserved current has zero Ward action on \(\mathcal B\). Restriction creates no new local null-field relations, since an original local field annihilating the vacuum is zero. Consequently every physical canonical conserved current of \(\mathcal B\) has trivial Ward action on all of \(\mathcal B\), and
+For the literal existing field subspace, the [neutral restriction analysis](../work/neutral-algebra-reduction.md) gives direct inheritance of A1–A4 with the original dilation, once the stated field-preserving current actions and neutral representatives are supplied. A5 additionally requires a specified admissible completion rule under which this subspace is an allowed complete framework; that inheritance is not proved by restriction. Its scale current is \(xT_0-W\), and restriction creates no new original local null identities. For that literal subspace, every admitted canonical conserved current has trivial Ward action and
 
 \[
 e_{\min}^{\mathcal B}(T_0)=\bar e_{\min},
@@ -144,10 +144,10 @@ e_{\min}^{\mathcal B}(T_0)=\bar e_{\min},
 \qquad P_{C_3(\mathcal B)}W=0.
 \]
 
-Nonzero conserved current fields may remain. A scalar constructed in this literal subalgebra is already an original physical field, and its improvement equation lifts back to the original algebra. Together with stress transfer, a proof for this restricted class therefore suffices for the full conjecture; any counterexample also yields one in this class. No enlarged operator content is used.
+Nonzero conserved current fields may remain. A scalar in the literal subspace is an original field, and its equation lifts back. A universal-proof or counterexample reduction additionally requires both A5 completion compatibility and the conditional stress-transfer premise. Completing a restricted net must not silently adjoin fields or alter the displayed obstruction spaces.
 
 ## Remaining target
 
-In the conserved-current criterion, \(r_{\mathrm T}=c_{\mathrm T}-d^{\mathsf T}G^{-1}d\) is the transverse vacuum spectral weight left after projection of \(V\) onto every physical conserved original-dimension-three current. Its vanishing is equivalent to the required physical scalar improvement. The transfer theorem permits the search to be restricted to the neutral pair \(\bar T,\bar V\), with the same original dilation and physical algebra. The unresolved implication is still that the original hypotheses force \(\bar r_{\mathrm T}=0\).
+The transverse quantity \(r_{\mathrm T}\) still measures the weight after complete physical current subtraction. Scalar improvement implies its vanishing; the reverse implication requires the additional Ward reconstruction. Neutral averaging and restriction therefore remain conditional reductions for the scalar-improvement target, rather than a proof that only \(\bar r_{\mathrm T}=0\) remains to be established.
 
-The [full derivation](../work/stress-representative-transfer.md) records the two intermediate tensor identities and the current construction. Independent reviews checked those identities, the centered-current vacuum argument, both finite inverses, and the simultaneous averaging corollary. The [Wolfram check](../work/verify-stress-transfer.wl) verifies the tensor contractions and polynomial coefficient; it does not establish locality or Ward realization.
+The [full derivation](../work/stress-representative-transfer.md) preserves the tensor identities, finite inverse, and current candidates. Earlier reviews and the [Wolfram check](../work/verify-stress-transfer.wl) remain algebraic validation; their former unconditional interpretation is superseded by the [input-update audit](../work/input-update.md).

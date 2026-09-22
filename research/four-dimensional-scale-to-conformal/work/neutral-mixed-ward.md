@@ -1,10 +1,12 @@
 # The neutral mixed Ward target
 
-Status: a reduction of the mixed soft identity, 2026-09-22. The neutral-algebra construction removes the conserved-current subtraction by changing to an already physical canonical virial. A separate spectral lemma eliminates the nonlocal part of its lower-dimension pairwise Ward contacts. A compact-spectator theorem proves a smeared soft divergence vanishes, with an explicit boundary on its use in the fixed-momentum identity. The completed local coefficient is not forced to vanish.
+Status: a conditional reduction of the mixed soft identity, 2026-09-22. For a supplied canonical pair with the stated current and scalar projections, the calculation has no conserved-current subtraction. A separate spectral lemma eliminates the nonlocal part of its lower-dimension pairwise Ward contacts. A compact-spectator theorem proves a smeared soft divergence vanishes, with an explicit boundary on its use in the fixed-momentum identity. The completed local coefficient is not forced to vanish.
+
+Updated-input qualification (`ec7d0f6`): producing this pair by neutral reduction requires supplied physical-field-preserving internal Ward actions; treating the restricted field framework as admissible requires a compatible A5 completion. Transfer to the initial scalar-improvement target additionally needs the conformal \(K,q\) Ward framework. These premises are separate from conservation, as recorded in the [input update](input-update.md). The spectral and compact-spectator arguments below remain valid for the explicitly supplied pair.
 
 ## The canonical pair after reduction
 
-Use the [neutral-algebra reduction](neutral-algebra-reduction.md), with its vacuum representation and physical-domain qualification. It supplies a physical algebra \(\mathcal B\), the original dilation restricted to that algebra, and a canonical pair
+Assume a physical pointfield framework \(\mathcal B\), its vacuum representation and common field domain, the original dilation restricted to it, and a canonical pair satisfying (1)–(2). The [neutral-algebra reduction](neutral-algebra-reduction.md) supplies one conditional route to these data, subject to its additional Ward and completion premises. The pair is
 
 \[
 T^0_{\mu\nu},\qquad W_\mu,
@@ -13,7 +15,7 @@ T^0_{\mu\nu},\qquad W_\mu,
 \tag{1}
 \]
 
-Every physical canonical conserved current of \(\mathcal B\) acts trivially on every field of \(\mathcal B\). Moreover
+Assume that the supplied internal Ward actions preserve \(\mathcal B\) and annihilate its fields. No action is inferred for another current merely from conservation. Independently require the complete current and scalar projections
 
 \[
 P_C^{\mathcal B}W=0,
@@ -24,11 +26,11 @@ P_C^{\mathcal B}W=0,
 \tag{2}
 \]
 
-where \(H=\theta(p^0)\theta(p^2)\), and \(e,r\) are the optimized coefficients of the neutral representative. Their zero conditions are equivalent to those of the initial theory; their numerical values need not equal the initial coefficients.
+where \(H=\theta(p^0)\theta(p^2)\), and \(e,r\) are the optimized coefficients of this supplied representative. The projection \(P_C^{\mathcal B}\) includes all existing conserved dimension-three fields, regardless of whether an internal action is supplied. Comparing these zero conditions with the initial theory requires the additional neutral-reduction and representative-transfer premises; even then their numerical values need not equal the initial coefficients.
 
-Thus, when applying the [mixed stress Ward calculation](mixed-stress-ward-kernel.md) to (1), its \(V\) and \(U\) are both \(W\), and its \(J_*\) is zero. The replacement uses the canonical Ward action of the new physical pair. It is not obtained by discarding contacts in the old \(J_*UU\) kernel.
+For this supplied pair and its original-\(D\) Ward identity, applying the [mixed stress Ward calculation](mixed-stress-ward-kernel.md) makes its \(V\) and \(U\) both \(W\), and its \(J_*\) zero. The replacement uses the canonical Ward action of that pair. It is not obtained by discarding contacts in the old \(J_*UU\) kernel.
 
-Before this reduction, neutrality only gives \(q_XJ_*=P_Cq_XV=0\) and removes the ordinary single-spectator contact proportional to \(\delta(x-y)q_{J_*}U(y)\). It does not by itself set every localized current contact to zero. For example, if a neutral physical scalar \(L\) of dimension two exists, the numerical pairwise contact
+Before this reduction, for supplied field-preserving actions commuting with \(P_C\), neutrality gives \(q_XJ_*=P_Cq_XV=0\). If \(q_{J_*}\) is also a supplied neutral action, it removes the ordinary single-spectator contact proportional to \(\delta(x-y)q_{J_*}U(y)\). It does not set every localized current contact to zero. For example, if a neutral physical scalar \(L\) of dimension two exists, the numerical pairwise contact
 
 \[
 \Delta\mathrm T\{J_\rho(x)U_\alpha(y)\}
@@ -67,7 +69,7 @@ Equation (4) makes the corresponding two-point Wightman distribution zero. A tim
 
 ## The local contact expansion
 
-The following reduction applies to a homogeneous local Ward prescription whose pairwise coefficients are existing physical local fields. It assumes compatible stress, scale-current, and trace product identities. The original spectral hypotheses prove (4); they do not by themselves specify a preferred time-ordered extension or a nonlinear source functional.
+The following reduction applies to a homogeneous local Ward prescription whose pairwise coefficients are existing physical local fields. It assumes compatible stress, scale-current, and trace product identities. Spectral positivity and the scalar orthogonality assumed in (2) prove (4); they do not specify a preferred time-ordered extension or a nonlinear source functional.
 
 Center the contacts at one spectator \(y\). Denote the unnormalized stress-divergence contact by \(C_{T\nu;\alpha}\), and the scale-current contact by \(C_{D;\alpha}\). Beyond the fixed translation contact, a derivative of order \(m\) in \(C_T\) has coefficient dimension \(4-m\). After subtracting the orbital term \(y^\nu C_{T\nu;\alpha}\), the scale contact has the fixed intrinsic term \(-3i\delta(x-y)W_\alpha(y)\); an additional derivative of order \(m\geq1\) has coefficient dimension \(3-m\).
 
@@ -202,7 +204,7 @@ There is a second precise boundary: arbitrary coincident chronological spectator
 
 ## What internal Jacobi now says
 
-Every internal-current action annihilates \(T^0,W\) and their physical product coefficients in \(\mathcal B\). Thus Ward Jacobi with the original \(P,M,D\) requires the completed coefficient in (9) to be internally invariant. The displayed polynomial already satisfies that requirement for every \(r\). The nonconserved \(W\) itself supplies no additional internal charge Ward identity: its divergence is the remaining trace.
+The stipulated internal Ward actions annihilate \(T^0,W\); assume the compatible product prescription has physical coefficient fields in \(\mathcal B\), so those coefficients are also annihilated. Ward Jacobi with the original \(P,M,D\) then requires the completed coefficient in (9) to be internally invariant. The displayed polynomial satisfies that requirement for every \(r\). The nonconserved \(W\) itself supplies no additional internal charge Ward identity: its divergence is the remaining trace.
 
 Even if a compatible source prescription is additionally available, neutrality makes a source for \(W\) an internal singlet. Its transverse quadratic functional with kernel \((p_\alpha p_\beta-\eta_{\alpha\beta}p^2)\log[(-p^2-i0)/\mu^2]\) is internally invariant for any coefficient. Its functional derivatives commute, while its scale response is a local quadratic polynomial. Therefore internal/source commutation alone cannot eliminate that scale response. The genuine CFT current check in the [mixed stress note](mixed-stress-ward-kernel.md#a-genuine-cft-current-checks-the-contact-dependence) exhibits this compatibility in a physical source prescription. That current is removed by current projection, so the example is a test of the proposed Ward inference, not a theory with positive optimized \(r\).
 
@@ -210,6 +212,6 @@ There is also no general inference from an integrated neutral charge to the abse
 
 ## Scope and next test
 
-The new content is the disappearance of nonlocal lower-dimension pairwise contacts, the exact cancellation of arbitrary first stress moments, and the compact-spectator soft theorem (11). Neutrality removes the conserved-current charge bookkeeping through the separate physical-algebra reduction; it does not remove the local scale coefficient. The remaining test is the completed identity (9) for \(WWW\), including \(\mathcal A_{\mathrm{loc}}\), or a direct argument that the transverse production norm of \(W\) vanishes.
+The new content is the disappearance of nonlocal lower-dimension pairwise contacts, the exact cancellation of arbitrary first stress moments, and the compact-spectator soft theorem (11). For the supplied canonical pair the conserved-current subtraction is absent; the separate neutral-reduction argument remains conditional and does not remove the local scale coefficient. The remaining test is the completed identity (9) for \(WWW\), including \(\mathcal A_{\mathrm{loc}}\), or a direct argument that the transverse production norm of \(W\) vanishes.
 
 Independent derivations and completed read-only reviews checked the spectral lemma, contact dimensions, first-moment cancellation, local polynomial, and shell theorem. Review clarified integer contact dimensions, the open-patch measure argument, and weak endpoint pairings. The shell theorem was proposed by the lead researcher and independently checked here; its spectator-domain and limit-interchange boundaries remain explicit. Only this reserved note was written; no fixed input was changed and no commit was made.

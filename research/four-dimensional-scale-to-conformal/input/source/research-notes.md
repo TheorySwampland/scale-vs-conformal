@@ -71,7 +71,11 @@ The standard result combines the two-dimensional stress-tensor structure and pos
 
 ## 4. Four dimensions: major progress, but avoid an unqualified theorem
 
-A precise working conjecture, with explicit physical-current and spectrum hypotheses and a separate proof of the improvement proposition, is recorded in [four-dimensional-conjecture.md](four-dimensional-conjecture.md).
+A working conjecture relative to a specified physical field framework, with explicit physical-current and spectrum hypotheses and a separate proof of the improvement proposition, is recorded in [four-dimensional-conjecture.md](four-dimensional-conjecture.md).
+
+**Openness audit, 22 September 2026.** The intended nonperturbative problem retains a qualified open status, but the original fixed-algebra formulation needed an explicit local-field completeness convention. The revised formulation includes it. The [audit record](openness-audit.md) compares the main proof claims, includes additional Weyl-gauging/ERG/entanglement arguments, and explains the artificial field-truncation test that exposed this specification issue.
+
+**Well-posedness audit, 22 September 2026.** The added completeness convention still lacks a mathematical completion rule, so the formulation is not yet a fully specified axiomatic proposition. The [new audit](well-posedness-audit.md) makes this limitation explicit, distinguishes pointfields from smeared algebras and local nets, fixes domain and spin-cover conventions, states an equivalent virial-obstruction quotient, and separates the conserved-current calculation from the full conformal Ward interpretation. It finds no contradiction or circularity in the intended physics conjecture.
 
 ### 4.1 The perturbative result and the limit-cycle controversy
 

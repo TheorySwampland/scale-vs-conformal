@@ -1,0 +1,84 @@
+{
+  "reference_repository": "https://github.com/chimingchang/scale-vs-conformal",
+  "commit": "ec7d0f600248703eba74f436b09c57ddc20aeaa8",
+  "commit_time": "2026-09-22T21:25:53+08:00",
+  "synchronized_date": "2026-09-22",
+  "authorization": "Owner explicitly requested reference/input/control/route update on 2026-09-22",
+  "excluded": [
+    ".gitignore",
+    ".git/"
+  ],
+  "markdown_absolute_prefix_replaced": "/Users/chang/Library/CloudStorage/Dropbox/projects/CFT/scale-vs-conformal/",
+  "files": [
+    {
+      "path": "four-dimensional-conjecture.md",
+      "upstream_sha256": "c7287777ed916fbb5edbf6c2565b0244ed1522724ed2f7ff29fe6fd90b00e03e",
+      "local_sha256": "349faf5a54142a088082536ed4caae1130cf79b76537ccd063403d1830ad188e",
+      "relative_link_replacements": 2
+    },
+    {
+      "path": "four-dimensional-conjecture.tex",
+      "upstream_sha256": "26eaa87c2693f5a7d8e8e63226dc21742ff1ddeeaa5cf4a7a900b2d2475a7020",
+      "local_sha256": "26eaa87c2693f5a7d8e8e63226dc21742ff1ddeeaa5cf4a7a900b2d2475a7020",
+      "relative_link_replacements": 0
+    },
+    {
+      "path": "openness-audit.md",
+      "upstream_sha256": "a86230544d948ca40a0cd1e092d89124f7d4c4fa870ae2aa0308b7a5096c533d",
+      "local_sha256": "2d2bd47e46821b14775818c1a2f55a3d3c75675ee71bcf3c5fc3e46c0f9fc2e6",
+      "relative_link_replacements": 1
+    },
+    {
+      "path": "output/pdf/four-dimensional-conjecture.pdf",
+      "upstream_sha256": "718d1ded5cc03ce4d92ad844750e07ac178ef892b72f1e4d88cd9cbe0320f224",
+      "local_sha256": "718d1ded5cc03ce4d92ad844750e07ac178ef892b72f1e4d88cd9cbe0320f224",
+      "relative_link_replacements": 0
+    },
+    {
+      "path": "references.bib",
+      "upstream_sha256": "6aaa9952b909d5b230e256111ddddbb7e2a209ee7f0efb9439b20f6587fe6eec",
+      "local_sha256": "6aaa9952b909d5b230e256111ddddbb7e2a209ee7f0efb9439b20f6587fe6eec",
+      "relative_link_replacements": 0
+    },
+    {
+      "path": "research-notes.md",
+      "upstream_sha256": "7dc5f7238d57675f06fa5a15149e4e978ab424ac61ab8fe19cedeabfc7dfcf13",
+      "local_sha256": "33e7cf0a2bed0fb5a274de04a7babb4361072fc017d97cd6728229e290d3b00d",
+      "relative_link_replacements": 4
+    },
+    {
+      "path": "well-posedness-audit.md",
+      "upstream_sha256": "fb50e608c3a1f33c57190fc72d2a9c923748c8e08491b61287d9338eb36471e5",
+      "local_sha256": "fb50e608c3a1f33c57190fc72d2a9c923748c8e08491b61287d9338eb36471e5",
+      "relative_link_replacements": 0
+    }
+  ],
+  "previous_version": {
+    "original_reference_repository": "https://github.com/yuriever/scale-vs-conformal",
+    "commit": "2f94e42e3a0b1f5eef35d2efdaacef232f774691",
+    "path": "version/2f94e42",
+    "preserves": "Exact local input bytes before this update, including the two previously normalized research-notes links",
+    "files": [
+      {
+        "path": "four-dimensional-conjecture.md",
+        "sha256": "22709188f7ffd356a3e1e729a1c97d78a542b8b5dcdb73ef404cd8303363fee1"
+      },
+      {
+        "path": "four-dimensional-conjecture.tex",
+        "sha256": "ff04d39d2970d33477944d533335e86e8e0f304bbbd5f1a1ce6aff63b86ac00c"
+      },
+      {
+        "path": "output/pdf/four-dimensional-conjecture.pdf",
+        "sha256": "c44986d8873316d42a4288a93b247bc71925eef41737a67dcb67fc73f5a1aec2"
+      },
+      {
+        "path": "references.bib",
+        "sha256": "6aaa9952b909d5b230e256111ddddbb7e2a209ee7f0efb9439b20f6587fe6eec"
+      },
+      {
+        "path": "research-notes.md",
+        "sha256": "a6698130de5d8cc2137becdcd35512dd872860b42fd0a8ba7eb897f9d44f5cf7"
+      }
+    ]
+  }
+}

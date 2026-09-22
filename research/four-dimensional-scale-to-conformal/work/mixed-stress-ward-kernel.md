@@ -4,9 +4,11 @@ Status: charge-fixed Ward constraints and a conditional soft theorem, 2026-09-22
 
 The new result is an explicit contact-independent combination of the leading soft stress trace, once a regular soft limit and the remaining contacts are controlled. Individual soft stress components depend on symmetric contact moments that the Poincaré charges do not fix. The completed combination reproduces the local logarithmic scale coefficient; it does not make that coefficient vanish.
 
+Updated-input qualification (`ec7d0f6`): the finite projection below includes all existing conserved dimension-three fields, without inferring an internal symmetry realization for any of them. The original \(T,V,D\) Ward identities and the explicitly supplied chronological prescription suffice for the displayed calculation. Scalar membership from \(r_{\mathrm T}=0\) and any neutral-algebra reduction retain the extra Ward and A5-completion premises of the [input update](input-update.md).
+
 ## Convention
 
-Let \(U=V-J_*\) be the physical current-projected residual in the [virial criterion](../output/virial-reconstruction.md). Use \((+---)\), Fourier kernels \(e^{i(kx+py+qz)}\), and strip \(k+p+q=0\). Normalize
+Let \(U=V-J_*\) be the physical current-projected residual in the [virial criterion](../output/virial-reconstruction.md), with \(J_*\) defined by the finite spectral projection onto all existing conserved fields. This definition requires no internal charge action. Use \((+---)\), Fourier kernels \(e^{i(kx+py+qz)}\), and strip \(k+p+q=0\). Normalize
 
 \[
 R_{\alpha\beta}(p)=\frac{\langle\!\langle\mathrm T U_\alpha(p)U_\beta(-p)\rangle\!\rangle}{i},
@@ -168,7 +170,7 @@ Let \(\Gamma\) denote the unnormalized stress kernel, \(H_\rho=\langle\mathrm T 
 \tag{13}
 \]
 
-Use \(V\), not automatically \(U\), on the left: the fixed charge is the original \(D\). Although \(W_{J_*U}=0\), the three-point divergence \(\partial\langle\mathrm T J_*UU\rangle\) can carry internal-current Ward contacts. Two-point Gram orthogonality does not remove them.
+Use \(V\), not automatically \(U\), on the left: the fixed charge is the original \(D\). Although \(W_{J_*U}=0\), the three-point divergence \(\partial\langle\mathrm T J_*UU\rangle\) can carry localized current contacts. Interpreting them as an internal Ward action requires that action to be supplied. Two-point Gram orthogonality does not remove the contacts.
 
 For (4), \(x^\nu\partial_\lambda\delta=y^\nu\partial_\lambda\delta-\delta^\nu_\lambda\delta\) gives the intrinsic coefficient \(S\) in \(x^\nu C_{T\nu}\). This does not make \(xT\) a separately conserved symmetry current. The physical scale current acts with coefficient three. One can record this in a matched scale-contact representative, retaining all additional terms in \(\mathcal E_D\). With \(M_\rho=H_\rho/i^2\), equation (13) then reads
 

@@ -1,8 +1,8 @@
 # Physical improvement from a closed virial residual
 
-Status: independently reviewed restricted physical proof, 22 September 2026. Under the five hypotheses and current/Ward convention of the [fixed problem](../input/source/four-dimensional-conjecture.md), a physical curl-free original-dimension-three virial residual supplies a physical original-dimension-two improvement scalar. No inverse-field energy bound, Haag duality, or enlargement of the physical field algebra is used. The unresolved general step is obtaining that closed residual, equivalently proving that the finite transverse obstruction vanishes.
+Status: exact derivative-stress construction and conditional scalar reconstruction, scope revised 22 September 2026. A physical closed virial residual still supplies a physical canonical symmetric conserved traceless stress with unchanged Poincaré Ward action. Under the revised [fixed problem](../input/source/four-dimensional-conjecture.md), the subsequent scalar construction additionally requires a conformal Ward framework whose coefficient fields remain in the specified \(\mathcal F\). The [input-update audit](input-update.md) supersedes the former unconditional reconstruction claim.
 
-This argument uses the ordinary local Ward action of physical conserved currents, as stipulated for the stress tensor in the fixed problem. It does not assert strong convergence of partial charges or construct a new global conformal representation before using local current algebra. The [energy reconstruction](primitive-energy-bound.md) remains a separate result for closed fields without the physical stress/current information used here.
+The additional premise used below is that the currents of the constructed traceless stress admit common-domain local \(\mathsf D_\Theta,\mathsf K\) operations, preserve the fixed pointfield space (including the coefficient fields and iterates used), and satisfy the stated covariance, Ward algebra, consistency, and appropriate vacuum Ward identities. Their induced internal action must preserve the finite scalar spaces. A4 now specifies only the original Poincaré and scale Ward actions; A5 supplies no automatic completion theorem for new Ward fields. The algebraic calculation does not itself use special-conformal vacuum annihilation, and no global special-conformal charge is assumed. The [energy reconstruction](primitive-energy-bound.md) remains a separate result with its own reconstruction assumptions.
 
 ## Statement
 
@@ -15,21 +15,21 @@ U_\mu=V_\mu-J_{*\mu},\qquad
 \tag{1}
 \]
 
-Then there is a Hermitian physical scalar \(L\), of dimension two under the original \(D\), with
+Under the additional Ward premise stated above, there is a Hermitian physical scalar \(L\), of dimension two under the original \(D\), with
 
 \[
 \boxed{\Box L=\tau,\qquad \partial_\mu L=U_\mu.}
 \tag{2}
 \]
 
-In particular, the [conserved-current projection](../output/virial-reconstruction.md) and [scalar improvement obstruction](../output/improvement-obstruction.md) obey
+Under that same premise, the [conserved-current projection](../output/virial-reconstruction.md) and [scalar improvement obstruction](../output/improvement-obstruction.md) obey
 
 \[
 \boxed{r_{\mathrm T}=0\quad\Longleftrightarrow\quad e_{\min}=0.}
 \tag{3}
 \]
 
-The known implication from right to left uses the conserved current \(V-\partial L\). The converse is proved below. Equation (3) does not establish that either obstruction vanishes in every theory satisfying the fixed hypotheses.
+The implication from right to left uses \(V-\partial L\) and remains valid under the revised assumptions alone. The converse is conditional on the Ward premise. Without it, equations (4)–(8) below still construct a traceless stress but do not establish a physical scalar primitive.
 
 ## Traceless physical stress tensor
 
@@ -92,7 +92,7 @@ k_\mu{}^\rho=(2x^\rho x^\nu-x^2\eta^{\rho\nu})\Theta_{\mu\nu}.
 \tag{9}
 \]
 
-Use their local charge Ward actions in the same sense as the fixed problem's proposition for a physical traceless improved stress tensor. The scalar improvement is not a premise of that Ward construction: the relevant premises are locality, symmetry, conservation, tracelessness, and the unchanged Poincaré action, all established above. Only the translation–special-conformal current algebra will be needed. The standard traceless-stress criterion is stated in [Dymarsky–Komargodski–Schwimmer–Theisen, arXiv:1309.2921v1, §1](https://arxiv.org/pdf/1309.2921v1).
+Equations (9) are conserved currents under the revised assumptions. Their use as local conformal Ward operations is the extra premise of this note, not a consequence proved from locality, symmetry, conservation, tracelessness, and the original Poincaré action. The revised input explicitly separates those statements. The calculation below needs the translation–special-conformal algebra and closure of its coefficient fields on \(\mathcal F\); the standard physical conformal interpretation also requires the corresponding consistency and vacuum Ward framework. The conventional traceless-stress criterion is discussed in [Dymarsky–Komargodski–Schwimmer–Theisen, arXiv:1309.2921v1, §1](https://arxiv.org/pdf/1309.2921v1), but that discussion does not fill the revised input's missing framework.
 
 The new dilation action need not be identified with the original one. At the current level, (1) gives
 
@@ -110,7 +110,7 @@ Let \(q\) denote the internal local Ward derivation of \(J_*\). Thus
 \tag{11}
 \]
 
-Here \(\mathsf D\) is the Ward action with the convention \(i[D,O(x)]=(x\cdot\partial+\Delta)O(x)\). The symbol \(q\) is an action on fields, not an assumption that \(Q_{J_*}\) exists as a global selfadjoint operator. Conservation and locality make its action independent of the enclosing charge cutoff. Translation and Lorentz covariance make it an internal scalar derivation commuting with derivatives. Canonical dimension three of \(J_*\) makes \(q\) preserve every original scaling space. It preserves Hermiticity and obeys the Leibniz rule.
+Here \(\mathsf D\) is the stipulated original Ward action. The symbol \(q\) denotes the field-preserving internal derivation supplied within the additional framework, not a global selfadjoint \(Q_{J_*}\). Conservation and locality control its stabilized commutators; covariance and canonical dimension three then make this admitted action commute with derivatives and preserve original scaling spaces and Hermiticity. Closure of the resulting coefficient fields on \(\mathcal F\) is required before these become finite-dimensional field-space assertions.
 
 For clarity, use the following origin Ward-algebra conventions:
 
@@ -123,7 +123,7 @@ For clarity, use the following origin Ward-algebra conventions:
 \tag{12}
 \]
 
-These relations follow from translation Ward action on the explicit coordinates in (9), together with the established Poincaré action. They do not require a conformal-primary assumption about \(U\). Canonical original dimension four of \(\Theta\) makes the special-conformal charge action lower original dimension by one. Therefore
+Within the assumed Ward framework, translation action on the explicit coordinates in (9) gives these relations with the established Poincaré action. They do not require a conformal-primary assignment to \(U\). Covariance of the admitted special-conformal action and original dimension four of \(\Theta\) make it lower original dimension by one. Therefore, conditional on closure on \(\mathcal F\),
 
 \[
 A_{\rho\nu}=(\mathsf K_\rho U_\nu)(0),\qquad
@@ -133,7 +133,7 @@ S=A^\rho{}_{\rho}
 
 are physical original-dimension-two fields, with \(S\) a Hermitian scalar. Equation (13) denotes the translation-covariant origin coefficient in the local Ward identity, rather than point evaluation of an unbounded operator distribution.
 
-Membership can also be displayed with compact smearings. Put \(v^{\rho\nu}(x)=2x^\rho x^\nu-x^2\eta^{\rho\nu}\). For real compact \(f\), take compact physical special-conformal partial charges \(Q_h^\rho\) whose cutoffs enclose the causal support needed for \(U(f)\). Translation current algebra gives
+The admitted Ward operation has the following compact-smearing expression. Put \(v^{\rho\nu}(x)=2x^\rho x^\nu-x^2\eta^{\rho\nu}\). For real compact \(f\), take the special-conformal partial charges \(Q_h^\rho\) supplied by that framework, with cutoffs enclosing the causal support needed for \(U(f)\). The assumed translation current algebra gives
 
 \[
 \begin{aligned}
@@ -145,7 +145,7 @@ S(f)={}&i[Q_h^\mu,U_\mu(f)]
 \tag{14}
 \]
 
-The coefficient \(4\) includes \(\partial_\nu v^{\mu\nu}=8x^\mu\). All terms are finite physical smeared Ward operations on the original common field domain. Cutoff independence is local conservation and shell locality. Thus (13) does not adjoin a field defined by an inverse differential operator or by an unbounded-operator limit.
+The coefficient \(4\) includes \(\partial_\nu v^{\mu\nu}=8x^\mu\). In the additional framework these are defined physical Ward operations, with cutoff independence controlled by conservation and shell locality. Formula (14) is not, by itself, a proof that its translated coefficient belongs to the fixed pointfield space.
 
 The point-field and tempered-distribution meaning can be made explicit by centering the charge at its insertion. Choose a compact normalized time profile \(\beta\) and a spatial cutoff \(\zeta\) equal to one on a ball larger than its time support. With \(z=x-y\), the translated origin coefficient is
 
@@ -156,7 +156,7 @@ S(y)=i\int d^4z\,\beta(z^0)\zeta(\mathbf z)
 \tag{14a}
 \]
 
-After smearing \(y\) with a Schwartz function, this is an ordinary original two-field commutator with a joint Schwartz kernel: the change from \((y,z)\) to \((y,x)\) is linear and invertible, while the polynomial in \(z\) multiplies a compact smooth function. Original Wightman temperedness therefore gives the tempered field distribution directly. In the standard polynomial Wightman domain allowing joint Schwartz smearings, one such insertion replaces a field by two original insertions with a joint Schwartz kernel, so finite products preserve that domain. The same construction without the coordinate polynomial, replacing \(\Theta\) by \(J_*\), defines \(qO(y)\) for each original physical field \(O\). Conservation and locality permit arbitrarily small admissible cutoffs, proving locality of these Ward fields with the original family. These are joint smearings of existing field products, with their usual common-domain Ward interpretation, rather than restrictions of a product distribution to coincident points. No separate assertion about closed-operator affiliation in an incompletely specified von Neumann net is used.
+After smearing \(y\), the expression has a joint Schwartz kernel: the coordinate change is linear and the polynomial in \(z\) multiplies a compact smooth function. This controls the numerical mixed distributions and supplies a candidate Ward-field expression. It does not automatically extend the stipulated invariant domain to arbitrary joint smearings, nor identify a new pointfield with an element of \(\mathcal F\). The analogous centered \(J_*\) expression is subject to the same distinction. Admitting these candidates, their repeated operations, cutoff-independent local interpretation, and field-space closure is part of the additional Ward/completion framework. Revised A5 explicitly leaves its topology and admissible local-limit rule unspecified. Thus (14a) preserves the proposed construction, but no longer serves as an unconditional membership proof.
 
 ## Contracted curl identity
 
@@ -253,7 +253,7 @@ This establishes invariance for arbitrary fixed local products, not just for one
 
 ## Finite physical inverse
 
-For \(\Delta=2,4\), let \(\mathcal S_\Delta\) be the real space of Hermitian physical scalar fields of original dimension \(\Delta\), modulo null fields. These spaces are finite dimensional by the fixed scaling-spectrum hypothesis. The internal derivation restricts to real matrices \(q_\Delta\) on them.
+For \(\Delta=2,4\), let \(\mathcal S_\Delta\) be the finite real physical scalar space specified by A3. Under the assumed field-preserving Ward action, the internal derivation restricts to real matrices \(q_\Delta\). The weak-vacuum argument above proves invariance of defined commutators; it does not independently establish this closure on \(\mathcal F\).
 
 A finite collection of real test smearings gives a positive definite real vacuum Gram form on each nonnull finite field space: take the real part of the sum of the smeared Hilbert inner products. Null vectors are removed as stipulated. Vacuum invariance (22), the Leibniz rule, and preservation of adjoints imply
 
@@ -301,12 +301,12 @@ The vector \(W_\mu=U_\mu-\partial_\mu L\) is a physical original-dimension-three
 
 Positivity and Lorentz covariance force a closed vector's nonzero light-cone spectral measure to be longitudinal, proportional to \(p_\mu p_\nu\theta(p^0)\delta(p^2)\). That distribution has vector scaling dimension two, incompatible with dimension three. Derivatives of a delta distribution are not positive spectral measures, and a zero-momentum contribution is excluded by positive dimension and the unique vacuum. Equivalently, use the dimension-three vector spectral classification already established in [the virial-vector analysis](virial-vector-split.md): it has no additional light-cone term, while (27) removes all positive-mass spectral weight. Thus \(W\Omega=0\), and locality and the Reeh–Schlieder zero-field argument give \(W=0\). This proves the second equation in (2).
 
-The physical stress tensor in (4) is consequently the usual scalar improvement. The proof upgrades the vanishing-transverse-obstruction case to a scalar in the original physical field algebra. The former point-field and membership gap for that case is bypassed by the stress/current Ward operation; it is not closed by a stronger inference from wedge vectors, affiliation, or energy bounds.
+Under the additional Ward premise, (4) is consequently the usual scalar improvement and the finite inverse gives an element of the original \(\mathcal F_2^{\mathrm{sc}}\). Without that premise, only the derivative-defined traceless stress (4)–(8) is established here. Wedge vectors, affiliation, and joint smearing do not by themselves close the remaining pointfield membership or symmetry-realization gap.
 
-What remains for the general conjecture is a mechanism forcing \(r_{\mathrm T}=0\), or equivalently \(e_{\min}=0\), from the original hypotheses. A generic positive-dimension closed vector without the physical stress and Ward input used in (4), (9), and (12) is outside this argument. In particular, a derivative-only generalized free-field example cannot invalidate the present restricted implication merely by sharing its spectral and energy bounds.
+For the general conjecture this route needs a mechanism forcing \(r_{\mathrm T}=0\) and a reconstruction within the specified completion framework, or another proof of \(e_{\min}=0\). The equivalence between these zero conditions is conditional here. A generic closed vector with no admissible stress and Ward framework remains outside the scalar argument.
 
 ## Review
 
-Independent full-artifact reviews checked the first-derivative stress improvement, the boost-current residual, the physical Ward-field construction including (14a), the coefficient in (17), the simultaneous time/spatial charge scaling in (18)–(22), the real vacuum Gram, and the need for inverses on both finite scalar spaces in (24)–(26). The primary tensor-positivity statement was checked against DKST v1 Appendix A, with its double-divergence qualification retained.
+The original full-artifact reviews checked the derivative stress, boost residual, proposed Ward-field construction, coefficient (17), weak-vacuum argument, and finite inverses against the former formulation. The [input-update audit](input-update.md) reclassifies the scalar implication as conditional: neither those reviews nor (14a) establish the newly explicit Ward and completion requirements. The tensor-positivity calculation retains its double-divergence qualification.
 
 The separate [Wolfram verification](verify-closed-virial.wl) passed ten algebraic checks, including all components of the curl identity, the contracted and scalar coefficients, the orbital divergence and smeared coefficients, the stress superpotential, trace, conservation modulo the closed-current identities, and the dilation-current surface term. Those checks validate algebraic signs and coefficients; they do not replace the physical Ward construction, spectral positivity, or vacuum-invariance argument. No fixed input was changed.

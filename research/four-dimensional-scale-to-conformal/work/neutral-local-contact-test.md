@@ -1,12 +1,14 @@
 # The three-leg local contact test
 
-Status: finite-order flat Ward compatibility and an explicit formal kernel family, 2026-09-22. The calculation treats the neutral, optimized \(W\) as the original canonical virial. It derives a compatibility condition linking the three distinguished-leg trace equations and a fixed ratio in the local cubic virial vertex. These tests admit positive longitudinal and transverse two-point coefficients at the level of the displayed kernels. Their physical local-stress realization is not established.
+Status: finite-order flat Ward compatibility and an explicit formal kernel family, 2026-09-22. Given a supplied neutral, optimized canonical pair, the calculation treats its \(W\) as the original canonical virial. It derives a compatibility condition linking the three distinguished-leg trace equations and a fixed ratio in the local cubic virial vertex. These tests admit positive longitudinal and transverse two-point coefficients at the level of the displayed kernels. Their physical local-stress realization is not established.
+
+Updated-input qualification (`ec7d0f6`): producing that neutral pair requires supplied physical-field-preserving internal Ward actions and a compatible A5 completion for any restricted framework. Transfer to the initial scalar target requires additional conformal \(K,q\) Ward premises. These are not inferred from conservation; see the [input update](input-update.md). The formal polynomial and flat Ward compatibility calculations below retain their explicitly stated scope.
 
 No nonlinear background gauging is assumed. Commuting source variables below are a way to construct and check local tensor polynomials and permutation symmetry. They do not assert that the original theory possesses the corresponding source functional or chosen operator-response prescription.
 
 ## Convention and scope
 
-Use the canonical pair of the [neutral-algebra reduction](neutral-algebra-reduction.md), with \(\operatorname{tr}T=\partial\cdot W\), original \(D\), and no conserved-current subtraction. Keep the \((+---)\) and Fourier conventions of the [mixed stress calculation](mixed-stress-ward-kernel.md), with \(k+p+q=0\), and
+Assume a supplied canonical pair with \(\operatorname{tr}T=\partial\cdot W\), the original-\(D\) Ward action, and zero complete conserved-current projection of \(W\). The [neutral-algebra reduction](neutral-algebra-reduction.md) is one conditional route to such a pair. Keep the \((+---)\) and Fourier conventions of the [mixed stress calculation](mixed-stress-ward-kernel.md), with \(k+p+q=0\), and
 
 \[
 R=\frac{\langle\!\langle\mathrm T WW\rangle\!\rangle}{i},
@@ -297,7 +299,7 @@ The construction satisfies the displayed flat translation, Lorentz, and global s
 
 The subsequent [mixed stress positivity and spectral test](mixed-stress-positivity.md) rejects a definite proposed realization: interpreting the sum-log formulas as their natural Euclidean Schwinger kernel produces a pole inside the primitive Wightman tube, detected by a local polynomial spin-two stress derivative. This does not reject every completion with positive \(r\); unconstrained nonlocal stress-transverse form factors could change the separated kernel. The momentum projectors in (20) may also give a direction-dependent stress soft limit; no regularity or uniform distributional limit has been proved. The [compact-spectator theorem](neutral-mixed-ward.md#a-compact-spectator-soft-theorem) cannot be applied to this family without its physical endpoint hypotheses.
 
-These boundaries are material. A positive formal \(r\) here is not a counterexample to the conjecture. The new necessary tests are (5) and (9), with the compatible local completion (13)–(16). Once those tests pass, the next constraint must involve physical distributional realization, higher stress Ward identities, or positivity/locality on the actual common domain. The earlier conclusion that an internally invariant local coefficient is allowed is now strengthened to a concrete three-leg and longitudinal-contact completion; it is not strengthened to a physical scale-but-nonconformal theory.
+These boundaries are material. A positive formal \(r\) here is not a counterexample to the conjecture. The new necessary tests are (5) and (9), with the compatible local completion (13)–(16). Once those tests pass, the next constraint must involve physical distributional realization, higher stress Ward identities, or positivity/locality on the actual common domain. Under the supplied neutral internal Ward actions, the earlier allowed invariant local coefficient now has a concrete three-leg and longitudinal-contact completion; this does not provide a physical scale-but-nonconformal theory.
 
 ## Review
 

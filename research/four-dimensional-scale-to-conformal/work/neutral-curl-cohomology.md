@@ -2,11 +2,13 @@
 
 Status: spectral obstruction and current-cohomology diagnostic, 22 September 2026. A physical original-dimension-two antisymmetric tensor obeys both source-free Maxwell divergence equations. Consequently a nonzero canonical dimension-three current cannot be the divergence of such a physical superpotential, even when its Ward action vanishes. For a virial with nonzero transverse residual, the formal dimension-two inverse of its curl fails already as a vacuum vector: its squared norm diverges logarithmically at the nonzero light cone. Neither statement forces the optimized residual to vanish.
 
-The [fixed five hypotheses](../input/source/four-dimensional-conjecture.md), original dilation, and specified physical field algebra are retained. All differential equations below are physical Wightman field equations, with the usual Ward contact qualification. No conformal-primary bound, local-potential completion, or generalized-symmetry defect algebra is assumed.
+The [fixed field framework](../input/source/four-dimensional-conjecture.md), original dilation, and specified physical pointfield space are retained. All differential equations below are physical Wightman field equations, with the usual Ward contact qualification. No conformal-primary bound, local-potential completion, or generalized-symmetry defect algebra is assumed.
+
+Updated-input qualification (`ec7d0f6`): the spectral results need only existing fields in \(\mathcal F\). Using a neutral restriction as another admissible framework requires supplied \(\mathcal F\)-preserving current Ward actions and a compatible A5 completion; these do not follow from conservation. The [input update](input-update.md) also makes the closed-virial scalar conclusion and representative transfer conditional on an additional \(\mathcal F\)-preserving conformal \(K,q\) Ward framework.
 
 ## Residual and curl
 
-Use the canonical neutral pair supplied by the [literal-subalgebra reduction](neutral-algebra-reduction.md), or its stronger [stress-minimum representative](stress-minimum-reduction.md). Denote its physical virial by \(W_\mu\), its trace by \(\tau=\partial\cdot W\), and its original dimension by \(\Delta_W=3\). Write
+If the additional reduction premises are supplied, one may use the canonical neutral pair of the [literal-subalgebra reduction](neutral-algebra-reduction.md), or its [stress-minimum representative](stress-minimum-reduction.md). The calculations below themselves apply to any existing Hermitian \(W\in\mathcal F_3^{\mathrm{vec}}\) with complete current projection \(P_CW=0\). Write \(\tau=\partial\cdot W\); when \(W\) is a virial this is its stress trace. Use
 
 \[
 \widetilde W_{W_\mu W_\nu}(p)
@@ -15,7 +17,7 @@ Use the canonical neutral pair supplied by the [literal-subalgebra reduction](ne
 \tag{1}
 \]
 
-Here \(r\) is the transverse residual of this representative, and \(e\) is its longitudinal coefficient. For the neutral scalar-optimized pair they are exactly the post-averaging coefficients \(\bar r_{\mathrm T},\bar e_{\min}\); after a further closed-vector or stress variation their numerical values must be taken from that new pair. The zero condition remains equivalent to the original scalar-improvement target by stress transfer. Complete current subtraction gives \(P_CW=0\).
+Here \(r\) is the transverse residual of this representative, and \(e\) is its longitudinal coefficient. For a supplied neutral scalar-optimized pair they are exactly the post-averaging coefficients \(\bar r_{\mathrm T},\bar e_{\min}\); after a further closed-vector or stress variation their numerical values must be taken from that new pair. The condition \(r=0\) establishes a closed residual. Its implication to scalar improvement, and transfer to the originally specified stress, require the extra Ward premises stated above. The projection \(P_C\) still includes all existing conserved dimension-three fields, without assuming each generates a symmetry.
 
 Define the existing physical fields
 
@@ -194,13 +196,13 @@ g^{(5)}_{\mathrm T}(j,j)=r.
 \tag{13}
 \]
 
-Hence the class of \(j\) modulo \(\Box C_3\) has squared transverse distance exactly \(r\). Producing a physical conserved dimension-three ancestor for this dimension-five current is already equivalent to saturation. Its conservation, trivial Ward action, and finite scaling space alone do not provide that ancestor.
+Hence the class of \(j\) modulo \(\Box C_3\) has squared transverse distance exactly \(r\). Producing a physical conserved dimension-three ancestor for this dimension-five current is exactly equivalent to \(r=0\). Its conservation, trivial Ward action, and finite scaling space alone do not provide that ancestor; identifying this transverse zero with scalar improvement retains the additional Ward qualification.
 
 The dual two-form \({}^\star F\) is divergence free by \(dF=0\), but it has dimension four. A dilation-neutral one-form symmetry charge in four dimensions would instead use a dimension-two current integrated over a two-surface. In addition, \(F=dW\) already has a globally defined physical local one-form potential, so closed-surface insertions of this exact form vanish in the ordinary compact smooth field-current complex. Singular charged defects or nontrivial global sectors are additional data, not consequences of the point-field Ward identities. The higher-form Ward setup and the conformal photonization theorem in [Hofman–Iqbal, arXiv:1802.09512v2, Sections I–III](https://arxiv.org/html/1802.09512v2) therefore do not apply to \({}^\star F\) as a canonical dimension-two current. No defect theorem is used to set \(F=0\).
 
 ## A neutral current without a physical superpotential
 
-Take the complete neutral Wick-polynomial observable algebra of one free complex massless scalar \(\chi\), with ordinary derivatives and its vacuum cyclic representation. The physical current
+Take the specified space of neutral Wick-polynomial pointfields of one free complex massless scalar \(\chi\), with ordinary derivatives and the vacuum cyclic representation of their smeared algebra. The physical current
 
 \[
 J_\mu=i:\chi^\dagger\overleftrightarrow\partial_\mu\chi:
@@ -216,7 +218,7 @@ is Hermitian, conserved, and has original dimension three. Its phase Ward action
 \tag{15}
 \]
 
-in the Fourier convention of the [exact free-family calculation](free-virial-stress-limit.md#physical-algebra-and-normalization). The conformal stress and \(V=0\) satisfy all five original hypothesis groups on this physical observable algebra. Its complete dimension-three vector space is spanned by \(J_\mu\) and \(\partial_\mu:\chi^\dagger\chi:\); the latter is not conserved. Thus every canonical conserved-current Ward action is trivial on the entire physical algebra.
+in the Fourier convention of the [exact free-family calculation](free-virial-stress-limit.md#physical-algebra-and-normalization). The conformal stress and \(V=0\) satisfy A1–A4 in this specified observable framework; admissibility under A5 requires a specified completion rule and is not asserted here. Its dimension-three vector space is spanned by \(J_\mu\) and \(\partial_\mu:\chi^\dagger\chi:\); the latter is not conserved. The explicitly realized phase Ward action, and hence every canonical conserved-current action in this example, is trivial on the smeared observable algebra.
 
 There is no physical dimension-two antisymmetric tensor in this Wick algebra: the only neutral dimension-two scalar monomial is \(:\chi^\dagger\chi:\), and it supplies no antisymmetric Lorentz indices. More generally (9) already excludes a nonzero physical superpotential divergence under the hypotheses, without a Wick classification. This is a concrete counterexample to the unrestricted inference
 
@@ -233,7 +235,7 @@ It is not a counterexample to enhancement or to residual saturation: complete cu
 
 Neutrality removes canonical current actions; it does not supply physical antisymmetric primitives. In fact positivity forbids a nonzero dimension-three current from having the proposed dimension-two superpotential, and the inverse-curl logarithm explains that obstruction directly in the vacuum norm. The all-stress minimum also supplies no new direction from such tensors: their divergences vanish by (8).
 
-A successful argument must therefore use additional physical stress/virial information to force the positive coefficient \(r\) itself to vanish, or construct a different admissible trace-reducing stress variation. The degree-five descendant quotient (13) is an exact alternative target, but solving it requires the same missing physical conserved-current membership. Replacing it by a formal inverse, a zero charge, or a higher-form label does not establish that membership.
+A successful argument must therefore use additional physical stress/virial information to force the positive coefficient \(r\) itself to vanish, or construct a different admissible trace-reducing stress variation. The degree-five descendant quotient (13) is an exact reformulation of \(r=0\), with scalar improvement still subject to the qualification above. Solving that quotient requires the same missing physical conserved-current membership. Replacing it by a formal inverse, a zero charge, or a higher-form label does not establish that membership.
 
 ## Review
 

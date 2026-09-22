@@ -2,6 +2,8 @@
 
 Status: reviewed partial result, 2026-09-22. The inverse-trace vacuum vector has a symmetric affiliated realization in each wedge, with the physical net assumptions below. Passing from all such wedge realizations to one bounded-region operator requires an additional condition on exterior products. An ordinary free-field example proves that the wedge conditions alone do not imply that condition. None of these statements settles the [fixed scale-to-conformal conjecture](../input/source/four-dimensional-conjecture.md).
 
+Scope after the 22 September input revision: the analytic statements below retain their explicit net and domain assumptions. Revised A5 does not supply a field-completion theorem, and a physical traceless stress does not by itself supply the special-conformal Ward framework now needed by the separate scalar-reconstruction route. See the [input-update audit](../work/input-update.md).
+
 ## Wedge theorem
 
 Let \(C=P_\mu P^\mu\ge0\), \(\tau=T^\mu{}_{\mu}\), and use the [convergent spectral inverse](../work/vacuum-inverse.md)
@@ -114,6 +116,6 @@ The trace inverse now has a controlled wedge realization. A proof of its bounded
 
 The [direct Ward test](../work/wedge-reconstruction-gap.md) makes the remaining constraint sharper. For \(h_B(f)=2\operatorname{Im}\langle\ell(f),B\Omega\rangle\), physical locality gives \(h_B(\Box f)=0\) inside \(O\). Dilation covariance couples \(h_B\) to the variation of \(B\), so it does not make this homogeneous-wave remainder vanish. The virial identity moves the inverse mass filter onto \(B\Omega\); its localization for exterior products is precisely the information still missing from that shortcut.
 
-A subsequent [restricted virial theorem](virial-reconstruction.md) first proved the exterior-product condition when a physical conserved-current subtraction makes the virial curl vanish. Its stronger physical Ward argument now constructs the scalar directly in the stipulated field algebra in that case: derivatives of the closed virial give a physical traceless stress tensor, whose conformal Ward action supplies the scalar. This bypasses the generic inverse-field limitations of the present result. The remaining general problem is forcing the transverse obstruction to vanish.
+The [restricted virial analysis](virial-reconstruction.md) gives additional exterior-product information for a closed physical residual. Its derivative construction still supplies a physical traceless stress with unchanged Poincaré action. The further scalar construction is now conditional on local conformal Ward operations that preserve the specified \(\mathcal F\) and satisfy the required consistency and vacuum framework. Neither the wedge result nor revised A4–A5 proves that additional premise. Thus forcing the transverse obstruction to vanish is not, under the revised assumptions alone, the only remaining step toward a physical scalar.
 
 Independent review covered the wedge mass multiplier, affiliated reconstruction theorem, exterior-product criterion, and ordinary free-field witness. The result is analytical; no numerical check is offered as evidence of physical locality.

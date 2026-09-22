@@ -4,6 +4,8 @@ Status: bounded skeptical audit, 22 September 2026. This note grants the propose
 
 There is a canonical closed symmetric operator for each wedge. Neither equality of those operators nor bounded-region localization follows from the common vacuum vector alone. The remaining bounded-region vector test can be written explicitly as a reality condition against products of exterior observables. A two-by-two matrix example fails precisely that test. A separate [ordinary free-field witness](wedge-intersection-witness.md) establishes the failure in an actual local vacuum theory for the inverse of a scalar that is not the stress trace.
 
+Updated-input qualification (`ec7d0f6`): the [input update](input-update.md) makes the unspecified A5 completion rule explicit. The net, standardness, affiliation and duality premises used below remain granted analytic data; they do not identify a reconstructed operator family with a pointfield in the specified \(\mathcal F\). The closed-virial exterior-product result remains a vector-localization statement, independently of any additional conformal Ward route to scalar membership.
+
 ## Granted statement and notation
 
 Work first with a bosonic net \(\mathcal A\); twisted duality must replace ordinary commutants for a graded field net. Let

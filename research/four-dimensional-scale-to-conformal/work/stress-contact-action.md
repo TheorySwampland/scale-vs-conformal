@@ -4,9 +4,11 @@ Status: independently reviewed conditional contact theorem, 2026-09-22. A physic
 
 This is a conditional operator-contact result within the [fixed five-hypothesis problem](../input/source/four-dimensional-conjecture.md). The additional contact premise is stated first. A separate source-coordinate diagnostic preserves a supplied full response hierarchy and its Ward/Jacobi relations while changing a nonconserved first trace. It does not authorize changing one coefficient in a fixed chronological prescription. Neither calculation proves that the minimum trace vanishes.
 
+Updated-input qualification (`ec7d0f6`): A5 does not itself specify which local limits are admitted into \(\mathcal F\). The physical coefficient membership and compatible product prescription below remain additional premises, as explained in the [input update](input-update.md). The tensor identities use only the stipulated Poincaré Ward action and existing coefficient fields; they infer neither a new internal symmetry from conservation nor a conformal Ward action from a traceless stress.
+
 ## Physical coefficient premise
 
-Keep the original canonical \(T,V,D\), the physical algebra, and \(\eta=(+---)\). Suppose a compatible bosonic bilocal chronological product has a divergence contact expansion with a common finite list of existing physical local scaling fields. Normalize its contact by dividing the usual chronological product by \(i\), and write
+Keep the original canonical \(T,V,D\), the specified physical pointfield space \(\mathcal F\), and \(\eta=(+---)\). Suppose a compatible bosonic bilocal chronological product has a divergence contact expansion with a common finite list of existing physical local scaling fields. Normalize its contact by dividing the usual chronological product by \(i\), and write
 
 \[
 \begin{aligned}
@@ -305,7 +307,7 @@ If \(\mathscr L_\xi\) is any supplied Ward differential operator, the transforme
 
 Thus the entire supplied Ward hierarchy, its commutator/Jacobi relations, and its anomaly or null-identity equations are carried through the same source-coordinate change. This is more than a freely chosen quadratic vertex. It is also explicitly conditional on a supplied response realization; it does not construct one from hypotheses 1–5.
 
-The flat fields, their Wightman functions, and their original global charge actions are unchanged. Nevertheless the first-pair trace of (19) has
+The flat fields, their Wightman functions, their stipulated Poincaré and dilation symmetry actions, and any supplied local Ward actions are unchanged. Nevertheless the first-pair trace of (19) has
 
 \[
 \Delta U_{\mu\nu}=\lambda d\,\eta_{\mu\nu}\tau,

@@ -2,7 +2,7 @@
 
 Status: exact mixed Wightman inequalities and a conditional exclusion of one formal Euclidean kernel, 22 September 2026. A finite physical stress norm bounds the endpoint antisymmetric \(TWW\) kernel by a connected four-point commutator defect; a finite-Gram refinement also subtracts its connected \(WWW\) component. Separately, the sum-of-invariants logarithm in the [formal three-leg family](neutral-local-contact-test.md) fails primitive-tube analyticity when interpreted as its natural Schwinger kernel. Neither result establishes that the optimized transverse coefficient \(r\) vanishes in every physical theory.
 
-The physical inequalities use the canonical neutral pair \(T,W\) of the [neutral-algebra reduction](neutral-algebra-reduction.md), but their proofs require only its common Wightman domain and positive Hilbert metric. They are statements about ordered operator products, independent of chronological contact prescriptions. The Euclidean test has an additional interpretation premise stated below.
+The physical inequalities apply to any supplied physical \(T,W\) with the stated common Wightman domain and positive Hilbert metric. A canonical neutral pair is one conditional application of the [neutral-algebra reduction](neutral-algebra-reduction.md). Under the updated input (`ec7d0f6`), that reduction requires separately supplied field-preserving current actions and compatible completion, as recorded in the [input update](input-update.md). The inequalities themselves concern ordered operator products independently of chronological contacts; the Euclidean test retains its additional interpretation premise below.
 
 ## A quantitative null-polynomial constraint
 

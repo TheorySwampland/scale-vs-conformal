@@ -1,6 +1,8 @@
 # A transverse virial probe
 
-Status: a flat-space diagnostic under the original spectral and physical-current hypotheses; not a proof that the transverse obstruction vanishes. Date: 2026-09-22. The [conserved-current criterion](../output/virial-reconstruction.md) identifies the remaining target as \(r_{\mathrm T}=0\). This note determines which source and mixed-kernel tests can see that number.
+Status: a flat-space diagnostic under the original spectral and physical-current hypotheses; not a proof that the transverse obstruction vanishes. Date: 2026-09-22. The [conserved-current criterion](../output/virial-reconstruction.md) identifies \(r_{\mathrm T}=0\) with a closed virial after physical conserved-current subtraction. This note determines which source and mixed-kernel tests can see that number.
+
+Updated-input qualification (`ec7d0f6`): these spectral and compact-source diagnostics require no Ward action for the subtracted conserved currents. A scalar improvement still implies \(r_{\mathrm T}=0\), but the reverse scalar-membership conclusion requires the additional \(\mathcal F\)-preserving conformal \(K,q\) Ward framework described in the [input update](input-update.md). Detecting or forcing this transverse zero is therefore not, by itself, the full scalar-improvement conclusion under the revised input.
 
 The positive response to an optimized compact transverse source detects \(r_{\mathrm T}\) exactly. A gradient source and the value of a transverse response on the null shell do not. There is also an independent Bose-symmetry obstruction to probing the transverse vector sector with two identical null scalar dilatons. The flat scale variation of the transverse two-point logarithm detects the coefficient, but turns its nonlocal cut into a local contact distribution. These statements require no nonlinear curved-source construction.
 

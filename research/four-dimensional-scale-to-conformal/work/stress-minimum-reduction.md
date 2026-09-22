@@ -1,8 +1,8 @@
 # Minimum over physical stress representatives
 
-Status: independently reviewed finite physical reduction, 2026-09-22. Minimization over all canonical stress representatives gives a stronger orthogonality condition than scalar improvement alone. Every physical closed dimension-three vector supplies an allowed spin-zero variation, even without an established physical scalar primitive. A separate local Ward argument proves that a tensor with only spin-zero spectral weight has zero Poincaré charge action. These results do not force the remaining minimum trace to vanish.
+Status: finite physical minimization with conditional scalar-transfer criterion, scope revised 2026-09-22. The finite minima, orthogonality identities, closed-vector variations, and spin-zero charge lemma remain valid. A zero minimum gives an admissible physical traceless stress; its transfer to a scalar improvement of the specified stress now requires the additional conformal Ward and field-space closure premise. See the [input-update audit](input-update.md).
 
-The original dilation, physical field algebra, and common-domain current/Ward convention are retained. The zero criterion for the original improvement uses the reviewed [stress-transfer theorem](../output/stress-representative-transfer.md) and [closed-virial criterion](../output/virial-reconstruction.md). No conformal-primary bound, ambient conformal theory, or physical primitive for an arbitrary closed field is assumed.
+Keep the original dilation and specified complete pointfield framework. The [stress-transfer theorem](../output/stress-representative-transfer.md) and [closed-virial criterion](../output/virial-reconstruction.md) are conditional under the revised input: their local special-conformal operations must exist, preserve \(\mathcal F\), and obey the required consistency and vacuum Ward framework. Where neutrality is asserted below, the canonical internal-current actions must also be admitted field-preserving derivations. These qualifications do not alter the finite optimization identities.
 
 ## Vector decomposition
 
@@ -70,11 +70,12 @@ If \(\mathcal R=0\), both quantities vanish identically. This quantitative compa
 
 \[
 e_{\mathrm{cl}}\le e_{\min},\qquad
-e_{\mathrm{cl}}=0\iff r_{\mathrm T}=0\iff e_{\min}=0.
+e_{\mathrm{cl}}=0\iff r_{\mathrm T}=0,\qquad
+e_{\min}=0\Longrightarrow r_{\mathrm T}=0.
 \tag{6}
 \]
 
-The inequality follows from \(\partial\mathcal S_2\subseteq\mathcal H\). The first zero equivalence already follows from (3)–(4); its identification with physical scalar improvement uses the closed-virial theorem. Current actions preserve \(\mathcal C,\mathcal H,\mathcal R\) and commute with both projections, by their derivative commutation and vacuum Gram invariance. Thus this additional projection is compatible with the neutral representative.
+The inequality follows from \(\partial\mathcal S_2\subseteq\mathcal H\), and the displayed zero equivalence follows from (3)–(4). The reverse implication to \(e_{\min}=0\) additionally uses conditional closed-virial reconstruction. For admitted field-preserving current actions, derivative commutation and vacuum Gram invariance preserve these spaces and projections, so the finite construction is compatible with neutral averaging.
 
 ## Admissible stress variation
 
@@ -271,7 +272,7 @@ e_{\min}(T_\lambda)=e_{\mathrm{cl}}(V_\lambda)
 \tag{22}
 \]
 
-Companion ambiguity is conserved and does not affect these statements or \(r_{\mathrm T}\). The minimizer stress is invariant under every physical canonical current action: the finite compact group from the stress-transfer theorem preserves the affine class and \(h_\lambda\), so uniqueness fixes \(T_\lambda\). Averaging any companion over that group gives an invariant companion. Stress minimization alone does not select a unique \(V_\lambda\).
+Companion ambiguity is conserved and does not affect these statements or \(r_{\mathrm T}\). Under the stated premise that the canonical current actions preserve the physical field spaces and Ward data, their finite compact group preserves the affine class and \(h_\lambda\), so uniqueness fixes \(T_\lambda\). Averaging a companion gives an invariant companion. This neutrality assertion does not use the conditional scalar-transfer conclusion. Stress minimization alone does not select a unique companion.
 
 Differentiating the normal equations, with \(z_a=h_0(Z_a,T_\lambda)\), gives
 
@@ -318,7 +319,7 @@ h_2(T_\infty,Z)=0
 \tag{26}
 \]
 
-It is neutral by the same uniqueness argument, and a neutral companion can be chosen. Since closed-vector variations are allowed,
+Under the same admitted-current-action premise it is neutral by uniqueness, and a neutral companion can be chosen. Independently of that neutrality, closed-vector variations give
 
 \[
 \boxed{
@@ -358,30 +359,31 @@ It is attained by \(\phi=\tau_\perp\) when the latter is nonzero; a zero-dimensi
 
 ## Zero criterion and remaining direction
 
-There is an exact equivalence
+Under the revised assumptions there is the exact implication chain
 
 \[
 \boxed{
 \begin{aligned}
-\varepsilon_{\mathrm{all}}=0
-&\iff\mathcal A_T\text{ contains a physical traceless stress}\\
-&\iff \tau=\Box L\text{ for a physical }L\in\mathcal S_2\\
-&\iff \operatorname{tr}T_\lambda=0
-\text{ for one, hence every, }\lambda>0.
+\tau=\Box L\quad(L\in\mathcal S_2)
+&\Longrightarrow\varepsilon_{\mathrm{all}}=0\\
+&\Longleftrightarrow
+\mathcal A_T\text{ contains a physical traceless stress}.
 \end{aligned}}
 \tag{30}
 \]
 
-The second implication uses the stress-transfer theorem, with original dimension four and the original Poincaré Ward action. It is not a consequence of finite Gram positivity. Conversely a physical scalar improvement belongs to \(\mathcal K\). For the last equivalence, if any admissible traceless stress exists, transfer applied to \((T_\lambda,V_\lambda)\) makes its trace a physical scalar box. A nonzero trace would then be removed by a scalar improvement without changing \(h_2\), contradicting the minimum. This does not classify every zero-charge tensor as an improvement before such a traceless stress exists.
+The minimum is attained, so its zero is equivalent to an admissible traceless stress. A physical scalar improvement gives an allowed paired variation and therefore implies this zero. The reverse implication to an improvement of the specified \(T\) is the conditional stress-transfer theorem, requiring the additional conformal Ward and field-space closure premise; finite Gram positivity does not prove it.
+
+If one weighted minimizer \(T_\lambda\) is traceless, it also minimizes \(h_2\) on the affine class and is the minimizer for every positive weight, so all weighted minimizers are traceless and \(\varepsilon_{\mathrm{all}}=0\). The converse from \(\varepsilon_{\mathrm{all}}=0\) to tracelessness of every weighted minimizer uses conditional transfer applied to \((T_\lambda,V_\lambda)\): only then is a nonzero trace known to be removable by a physical scalar variation without changing \(h_2\). Thus the former four-way equivalence is valid with that additional transfer premise, not under A1–A5 alone.
 
 At the trace-first minimum, the virial after current subtraction lies in \(\mathcal R\), and (5) gives
 \(m\,r_{\mathrm T}(V_\infty)\le\varepsilon_{\mathrm{all}}\le M\,r_{\mathrm T}(V_\infty)\).
-Thus a possible counterexample has a neutral representative whose trace is orthogonal to every admissible trace variation, whose spin-two norm is positive, and whose remaining vector has both spectral forms strictly positive.
+A branch with \(\varepsilon_{\mathrm{all}}>0\) therefore has, under the admitted current actions, a neutral representative with these stronger orthogonality and positive spectral properties. It is not proved that every scalar-improvement counterexample lies in this branch: \(e_{\min}(T)>0\) with \(\varepsilon_{\mathrm{all}}=0\) is excluded only after imposing the conditional transfer premise.
 
 These conditions alone permit a positive residual at the level of finite data. For example, take a normalized stress direction \(t\) and an allowed spin-zero variation \(z\), with \(h_2(t,t)=1\), \(h_2(z,z)=0\), \(h_0(t,t)=c>0\), \(h_0(z,z)=1\), and all cross terms zero. Give only \(t\) the fixed nonzero Poincaré Ward normalization. Then every weighted minimum is \(t\), with \(\varepsilon_{\mathrm{all}}=3c\), consistently with (19) and all displayed quadratic inequalities. A closed-vector companion for \(z\) and positive longitudinal/transverse coefficients for the virial fit the finite vector decomposition. This is a Gram and linear-charge diagnostic, not a physical QFT or a solution of its multipoint Ward identities.
 
-A proof by contradiction could assume \(\varepsilon_{\mathrm{all}}>0\) and derive a physical admissible direction with nonzero overlap against \(\tau_\perp\), contradicting (25). Equivalently, a Ward-derived sublinear bound \(F(\lambda)=o(\lambda)\) would force the dual certificate (29) to vanish by (28). The available charge normalization instead gives a positive spin-two lower bound; it does not supply this upper bound or a trace-reducing direction. The formal spin-zero momentum projector is not such a direction until its physical local-field realization and required Ward normalization are established.
+A proof could rule out the stronger branch \(\varepsilon_{\mathrm{all}}>0\) by deriving an admissible direction with nonzero overlap against \(\tau_\perp\). Equivalently, \(F(\lambda)=o(\lambda)\) would force the dual certificate to vanish. Turning this zero into the original scalar-improvement target still requires transfer or another physical scalar construction. The available charge normalization gives a positive spin-two lower bound, not the needed upper bound or trace-reducing direction. A formal momentum projector is not an admissible physical field variation.
 
 ## Review
 
-An independent calculation checked the closed-vector shift, both spectral coefficients, finite projections, weighted and trace minima, and the compact-commutator proof of zero Poincaré charge for a spin-zero tensor. A further full-draft review passed all equations, the companion ambiguity, positive spin-two infimum, lexicographic limit, dual certificate, transfer criterion, and finite-data example. Both reviews verified the compact distribution Poincaré premise against the primary source. The earlier spectral route established only the two-point inequality and had not proved this zero-Poincaré-charge lemma. No fixed input was changed and no commit was made by this subtask.
+The earlier reviews verified the finite identities, closed-vector variation, spin-zero charge lemma, minima, and dual certificate. The [input-update audit](input-update.md) supersedes the unconditional scalar-transfer interpretation of the former zero criterion. Those finite identities and their primary compact-distribution justification are retained; neutrality and scalar transfer carry the explicit Ward premises stated above.

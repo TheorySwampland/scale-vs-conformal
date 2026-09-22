@@ -1,8 +1,8 @@
 # Transfer of a physical traceless stress tensor
 
-Status: independently reviewed local Ward derivation, 22 September 2026. If any physical canonical traceless stress tensor implements the original Poincaré Ward action, the originally specified stress tensor has a physical original-dimension-two scalar improvement. The proof uses two special-conformal Ward operations and finite internal-current inverses. It does not require vacuum invariance under special conformal transformations, conformal-primary decomposition, a radial state–operator correspondence, or an ambient conformal extension.
+Status: conditional local Ward transfer, scope revised 22 September 2026. The present transfer proof from a physical canonical traceless stress to a scalar improvement uses the additional conformal Ward and pointfield-closure premise stated below. The two Ward identities and finite inverse remain valid within that framework. Revised A4 does not supply it, and revised A5 does not specify a completion rule that would do so; see the [input-update audit](input-update.md).
 
-This transfer makes finite averaging over internal-current actions a legitimate reduction for the improvement problem. An obstruction, if one exists, also has a canonical representative invariant under every physical conserved original-dimension-three current.
+Finite averaging remains valid when the internal-current derivations preserve the specified field spaces and Ward data. Its contractions survive, but its reverse zero implications and its use as a universal proof/counterexample reduction require the conditional transfer theorem.
 
 ## Statement
 
@@ -16,7 +16,7 @@ Retain the five hypotheses, original dilation \(D\), physical algebra, and ordin
 \tag{1}
 \]
 
-and its translation and Lorentz Ward actions equal those of \(T\). No physical potential for \(\Theta-T\) is assumed. Then a Hermitian physical \(L\in\mathcal S_2\), with dimension two under the original \(D\), satisfies \(\Box L=\tau\).
+and its translation and Lorentz Ward actions equal those of \(T\). In addition, assume a regular local conformal Ward framework for \(\Theta\): the \(\mathsf D_\Theta,\mathsf K\) actions and their iterates exist on the common domain, preserve the fixed \(\mathcal F\), and obey the displayed algebra, original-scale covariance, consistency, and appropriate vacuum Ward identities. In particular their coefficient fields and \(q=\mathsf D_\Theta-\mathsf D\) stay in the finite physical scaling spaces. No global special-conformal charge is required. No physical potential for \(\Theta-T\) is assumed. Under these additional premises a Hermitian physical \(L\in\mathcal S_2\) satisfies \(\Box L=\tau\).
 
 Write \(\mathsf K_\mu\) for the local special-conformal Ward operation supplied by \(\Theta\), and \(q=\mathsf D_\Theta-\mathsf D\). Define the translated origin coefficients
 
@@ -27,7 +27,7 @@ R=\mathsf K^\mu\mathsf K^\nu T_{\mu\nu}.
 \tag{2}
 \]
 
-These are physical original-dimension-two scalar fields, not point evaluations of operator distributions. The explicit improvement is
+By the additional field-space closure premise, these are physical original-dimension-two scalar fields, not point evaluations of operator distributions. The conditional explicit improvement is
 
 \[
 \boxed{
@@ -59,7 +59,7 @@ D_\lambda O(x)D_\lambda^{-1}=\lambda^{\Delta_D}O(\lambda x),
 
 one has \(D_\lambda j^q(x)D_\lambda^{-1}=\lambda^3j^q(\lambda x)\), including its explicit coordinate. Cutoff independence then gives \([\mathsf D,q]=0\). In particular, \(q\) preserves every original scaling space and Hermiticity.
 
-The physical traceless \(\Theta\) supplies the local conformal-current algebra in the same sense as the fixed formulation's improvement proposition. Use the conventions
+The revised formulation guarantees conservation of the coordinate conformal currents; the local conformal-current algebra used here is an additional premise. Use the conventions
 
 \[
 [\mathsf K_\rho,\mathsf P_\mu]
@@ -80,7 +80,7 @@ Canonical original dimension four of \(\Theta\) makes its quadratic-coordinate c
 \tag{6}
 \]
 
-Only local Ward operations are used here; no global conformal charge representation has been introduced. In particular, using \([\mathsf D_\Theta,\mathsf K]=-\mathsf K\) invokes the full local conformal Ward criterion for the physical traceless stress tensor. That relation is not being inferred from conservation of the special-conformal current alone.
+Only the assumed local Ward operations are used here; no global conformal charge representation is introduced. In particular, \([\mathsf D_\Theta,\mathsf K]=-\mathsf K\) invokes a consistency relation absent from revised A4. Neither that relation nor closure of the actions on \(\mathcal F\) is inferred from conservation alone.
 
 ## Physical field action and vacuum invariance
 
@@ -92,7 +92,7 @@ qO(y)=i\int d^4z\,\alpha(z^0)\chi(\mathbf z)
 \tag{7}
 \]
 
-Centering replaces (4) by a current differing by \(-y^\nu H_{\mu\nu}\), whose Ward charge is zero. Thus (7) implements the same \(q\). After Schwartz smearing in \(y\), its kernel in \((y,y+z)\) is jointly Schwartz. It is an ordinary smearing of existing Wightman products, not their restriction to coincident points. Conservation and shell locality give cutoff independence and permit arbitrarily small admissible profiles, establishing locality. The centered quadratic \(\Theta\) current similarly defines the translated origin \(\mathsf K\) operation, as in [the closed-virial proof](closed-virial-improvement.md#conformal-ward-operation-and-the-original-dilation). Repeating that operation gives the physical fields in (2). All statements use the ordinary Wightman polynomial-domain interpretation, not an assertion about arbitrary closed-operator extensions.
+Centering changes (4) only by a zero-charge current. After smearing in \(y\), (7) has a joint Schwartz kernel and defines candidate numerical Ward distributions from existing products. This does not independently prove their common-domain realization or membership in the fixed \(\mathcal F\). The same qualification applies to the centered quadratic \(\Theta\) expression and its iterates in [the closed-virial construction](closed-virial-improvement.md#conformal-ward-operation-and-the-original-dilation). Admitting these expressions as cutoff-independent local pointfield operations, including (2), is part of the additional Ward/completion framework, not a consequence of A5's unspecified rule.
 
 Vacuum invariance of \(q\) follows from the same weak-limit argument used for a canonical conserved current, now applied to (4). Choose \(\chi=1\) for \(|\mathbf x|<a\) and \(\operatorname{supp}\alpha\subset(-b,b)\), with \(b<a\). Set
 
@@ -130,7 +130,7 @@ q_\Delta^{\mathsf T}G_\Delta+G_\Delta q_\Delta=0,
 \tag{11}
 \]
 
-The argument establishes vacuum invariance of \(q\), not of \(\mathsf K\). No special-conformal vacuum Ward identity will be used.
+The weak-limit argument establishes vacuum invariance of the defined \(q\) commutators. It does not establish field-space closure or construct a conformal Ward framework. The subsequent algebra does not separately use special-conformal vacuum annihilation; its interpretation as a physical conformal action still carries the appropriate consistency and vacuum requirements in the additional premise.
 
 ## Two local Ward identities
 
@@ -231,16 +231,16 @@ As a normalization check, when \(q=0\) and \(T=\Theta-IL_0/3\) for a conformal d
 
 ## Neutral representative by finite averaging
 
-Now return to the original problem without assuming (1). Let \(q_X\) range over the Ward derivations of all physical conserved original-dimension-three vector currents. Their vacuum invariance and physical field action are established in the [closed-virial proof](closed-virial-improvement.md). The [current-action reduction](current-action-residual.md) proves that each preserves and commutes with the complete conserved-current projection \(P_C\), the scalar projection \(P_B\) onto \(\Box\mathcal S_2\), and its divergence pullback \(P_\nabla\).
+Now return to the original problem without assuming (1). For this all-current averaging construction, assume that for every physical conserved original-dimension-three current \(X\), its Ward derivation \(q_X\) exists on and preserves the specified \(\mathcal F\), including its Ward Jacobi action on the normalized current data. Conservation alone does not establish that closure under revised A5. The weak-vacuum lemma proves vacuum invariance of these defined actions. Under this premise, the [current-action reduction](current-action-residual.md) gives equivariance of the conserved-current and scalar projections.
 
 Use the finite real space
 
 \[
-\mathcal F=E_3\oplus\mathcal S_2\oplus\mathcal S_4\oplus\mathcal T_4,
+\mathcal F_{\mathrm{fin}}=E_3\oplus\mathcal S_2\oplus\mathcal S_4\oplus\mathcal T_4,
 \tag{20}
 \]
 
-where \(E_3\) is the complete physical vector space of original dimension three and \(\mathcal T_4\) is the space of physical symmetric conserved rank-two tensors of original dimension four. Quotient null fields. These spaces are invariant under every \(q_X\). A fixed finite collection of separating vacuum smearings on each summand gives a common positive real Gram form preserved by all \(q_X\). Thus the closure \(\mathcal G\) of the matrix group generated by \(\exp(tq_X|_{\mathcal F})\) is compact. No global compact group representation on the Minkowski Hilbert space is required.
+where \(E_3\) and \(\mathcal T_4\) are the indicated complete finite spaces inside the specified \(\mathcal F\). Quotient null fields. By the averaging premise they are invariant under every \(q_X\). A finite separating vacuum Gram form is preserved by these actions, so the closure \(\mathcal G\) of the group generated by \(\exp(tq_X|_{\mathcal F_{\mathrm{fin}}})\) is compact. No global compact group representation is required.
 
 Let \(\Pi\) denote Haar averaging in this finite matrix group and define
 
@@ -282,7 +282,7 @@ The same matrix group preserves the specified longitudinal, transverse, and scal
 \tag{24}
 \]
 
-Their zero condition is preserved in both directions. If \(\tau=\Box L\), then \(\operatorname{tr}\bar T=\Box\Pi L\), since derivatives intertwine the finite actions. Conversely, if \(\bar T\) has a physical scalar improvement, its resulting traceless tensor satisfies (1), including canonical original dimension and the original Poincaré Ward action. The transfer theorem (3)–(19) then improves the original \(T\). Thus
+The contractions imply the forward zero implications without transfer. If \(\tau=\Box L\), then \(\operatorname{tr}\bar T=\Box\Pi L\). A scalar improvement of \(\bar T\) gives a tensor satisfying (1). So does \(\bar r_{\mathrm T}=0\), using only the unconditional curl and derivative-stress construction. In either reverse direction, transfer to \(T\) requires the additional conformal Ward premise of (3)–(19) for that tensor. Under this premise one obtains
 
 \[
 \boxed{
@@ -293,10 +293,10 @@ Their zero condition is preserved in both directions. If \(\tau=\Box L\), then \
 \tag{25}
 \]
 
-The second equivalence also uses the already proved [closed-virial current criterion](../output/virial-reconstruction.md). No equality of the numerical obstruction coefficients is implied by (25).
+Equation (25) is conditional in both reverse directions. Its transverse case needs the [unconditional derivative-stress construction](../output/virial-reconstruction.md) followed by transfer, not a separate scalar-reconstruction premise. Without transfer, only \(e_{\min}=0\Rightarrow\bar e_{\min}=0\) and \(r_{\mathrm T}=0\Rightarrow\bar r_{\mathrm T}=0\) follow here. Numerical equality is not asserted.
 
-In particular, the search may be restricted to canonical stress/virial representatives invariant under every physical canonical internal-current action. If a counterexample exists, averaging gives one of this invariant form with nonzero residual. This does not show that the residual vanishes. For a single selected \(q_*\), the same conclusion follows from finite Cesàro averaging \(\lim_{A\to\infty}A^{-1}\int_0^A e^{tq_*}\,dt\); full current averaging establishes the stronger simultaneous version.
+Thus reduction of a universal improvement proof or counterexample to the invariant representatives is conditional on the stated current-action and transfer premises. Averaging alone can lower a positive obstruction to zero and does not exclude that possibility. Finite Cesàro averaging for one admitted current and simultaneous compact averaging remain valid finite constructions.
 
 ## Review scope
 
-Before writing, independent calculations agreed on the two intermediate identities (14)–(15), the elimination coefficient in (17), and the extension of the weak-vacuum lemma to the homogeneous coordinate current (4). Full-artifact review independently rederived (13)–(17), checked both finite inverses, the centered current and vacuum argument, and the exact primary tensor-positivity statement. Separate reviews passed the complete all-current averaging corollary, including its closed affine Ward normalization and both zero equivalences. The [reproducible Wolfram check](verify-stress-transfer.wl) passed all nine checks, including the tensor commutators and contractions, the polynomial in (17), and the scalar-improvement normalization. It does not verify physical field membership, the current/Ward framework, or the weak-vacuum argument. The remaining general conjecture is the vanishing of the obstruction for the invariant representative; the proof above transfers an available physical traceless tensor and does not create one in an arbitrary theory. No fixed input was changed.
+The original reviews verified the Ward contractions, polynomial coefficient, finite inverses, weak-vacuum calculation, and averaging identities against the former formulation. The [input-update audit](input-update.md) supersedes their unconditional scope for transfer and reverse zero equivalence. The [Wolfram check](verify-stress-transfer.wl) retains all nine algebraic checks; it does not establish the additional Ward realization, field-space closure, or A5 completion premises. The general scalar-improvement target remains unresolved.
