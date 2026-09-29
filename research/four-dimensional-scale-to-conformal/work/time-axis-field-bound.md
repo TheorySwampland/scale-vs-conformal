@@ -250,7 +250,7 @@ E^{d-n}\widehat f(E)\,a_h .
 
 The empty product is one. A branch vanishes at the step after its current dimension reaches \(h\). Consequently every surviving term has \(h\leq d-n\); each nonzero map is a Hilbert-valued tempered distribution with affine dimension \(d-n\). The same compact-source argument justifies the next generator application.
 
-The maps retain interval vacuum reality. Choose \(J\) with \(\operatorname{supp}f\subset J\Subset I\). For sufficiently small Möbius parameters, covariance gives \(U(e^{bK})\mathsf K(J)\subset\mathsf K(I)\). Differentiating \(U(e^{bK})\xi^{(n)}(f)\) therefore puts \(iK\xi^{(n)}(f)\) in the closed real space \(\mathsf K(I)\). The second term of (20) belongs there as well. Alternatively, (21) and the moment-space realization express each surviving branch as a compactly supported derivative of its \(h\)-source with the required real phase.
+The maps retain interval vacuum reality. Choose \(J\) with \(\operatorname{supp}f\subset J\Subset I\). For sufficiently small Möbius parameters, covariance gives \(e^{ibK}\mathsf K(J)\subset\mathsf K(I)\). Differentiating \(e^{ibK}\xi^{(n)}(f)\) therefore puts \(iK\xi^{(n)}(f)\) in the closed real space \(\mathsf K(I)\). The second term of (20) belongs there as well. Alternatively, (21) and the moment-space realization express each surviving branch as a compactly supported derivative of its \(h\)-source with the required real phase.
 
 Thus
 

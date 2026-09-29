@@ -1,6 +1,8 @@
 # Research state
 
-Updated: 2026-09-23, after Owner's renewed reference check at 05:39:20 +08:00. The remote remains at `ec7d0f6`, with source and archive bytes unchanged. Input and controls now align with committed research checkpoint `7601f24`: finite time-axis vacuum lowering, an off-axis modular criterion, finite Huygens Gaussian compatibility and admissible dilation-current rigidity. The physical scalar-improvement goal remains unresolved; actual-field identification, the trace identity and the off-axis localization premise are still research obligations.
+Updated: 2026-09-29. Batch 3.0 is complete as a research run; the physical scalar-improvement goal remains unresolved. The final [free-trace calibration](free-trace-axis-calibration.md) and [conditional modular–Poincaré matching theorem](modular-poincare-matching.md) are retained as drafts awaiting complete-artifact review. Actual-field identification, the trace identity and the off-axis localization premise remain research obligations.
+
+The last input check on 2026-09-23 found `ec7d0f6`, with source and archive bytes unchanged. That input snapshot is retained here. Research checkpoint `7601f24` established finite time-axis vacuum lowering, an off-axis modular criterion, finite Huygens Gaussian compatibility and admissible dilation-current rigidity, subject to their stated premises.
 
 ## Current scope
 
@@ -510,4 +512,4 @@ The update's 37 changed paths are confined to this unit. All 25 changed nonvendo
 | Alternatively, exhibit a counterexample satisfying every hypothesis | Available examples fail a hypothesis or depend on incomplete-field interpretation | Incomplete |
 | Commit reviewable batches while accounting for concurrent work | Research checkpoint `7601f24` is committed; the renewed input/control check uses six explicit unit paths and preserves source/archive and proof bytes | Separate control batch |
 
-The current reference-update request confirms the same source version and aligns input and controls with committed `7601f24`. The next physical calibration, mixed Ward identification and geometric localization tests retain their unproved steps. The general scalar-improvement goal remains active and incomplete, with no external blocker established.
+Batch 3.0 ends with the general scalar-improvement goal unresolved. The free-model calibration and conditional matching drafts do not discharge mixed Ward identification, physical scalar membership or geometric localization. Batch 3.1 will revisit the problem, input and launch material before continuing.
