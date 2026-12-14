@@ -15,4 +15,4 @@ Start the exploration task for research unit `research/four-dimensional-scale-to
 
 ## Source
 
-仓库架构采用 [yuriever-incubator-template](https://github.com/ACACIA0047/yuriever-incubator-template/tree/d43e7facbb55a6ddb0289db469b36553c67e571c)，使用独立 Git 历史。
+仓库架构采用 [research-template](https://github.com/ACACIA0047/research-template/tree/d43e7facbb55a6ddb0289db469b36553c67e571c)，使用独立 Git 历史。
