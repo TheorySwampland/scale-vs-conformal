@@ -30,6 +30,6 @@ Owner 最新指定 [chimingchang/scale-vs-conformal](https://github.com/chimingc
 
 ## 历史版本
 
-启动时的权威地址是 `ACACIA0047/scale-vs-conformal--manuscript--chimingchang`，固定于 [2f94e42e3a0b1f5eef35d2efdaacef232f774691](https://github.com/chimingchang/scale-vs-conformal/tree/2f94e42e3a0b1f5eef35d2efdaacef232f774691)。更新后的 reference 历史包含同一提交，其后依次为开放性审计 `0f825a3` 和适定性修订 `ec7d0f6`。
+启动时的权威地址是 `CAMELLYA8000/scale-vs-conformal--manuscript--chimingchang`，固定于 [2f94e42e3a0b1f5eef35d2efdaacef232f774691](https://github.com/chimingchang/scale-vs-conformal/tree/2f94e42e3a0b1f5eef35d2efdaacef232f774691)。更新后的 reference 历史包含同一提交，其后依次为开放性审计 `0f825a3` 和适定性修订 `ec7d0f6`。
 
 旧输入五个文件已逐字节保存在 [version/2f94e42/four-dimensional-conjecture.md](version/2f94e42/four-dimensional-conjecture.md) 所在目录，包括当时已经做过两处相对链接调整的研究笔记。它是旧证明的历史基线，不再作为当前题面。每次经授权更新 `source/` 时，先保留上一版本，再记录差异及适用性；不得静默覆盖历史假设。

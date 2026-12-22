@@ -56,7 +56,7 @@ Owner 再次要求更新后，Lacia 于 2026-09-22 23:25:49 +08:00 完成新一�
 
 ## 来源与版本
 
-* 旧基线：[2f94e42e3a0b1f5eef35d2efdaacef232f774691](https://github.com/chimingchang/scale-vs-conformal/tree/2f94e42e3a0b1f5eef35d2efdaacef232f774691)，原地址记为 `ACACIA0047/scale-vs-conformal--manuscript--chimingchang`。
+* 旧基线：[2f94e42e3a0b1f5eef35d2efdaacef232f774691](https://github.com/chimingchang/scale-vs-conformal/tree/2f94e42e3a0b1f5eef35d2efdaacef232f774691)，原地址记为 `CAMELLYA8000/scale-vs-conformal--manuscript--chimingchang`。
 * 中间更新：[0f825a359d8a9cba91c9b0f072b2919fb1b3334d](https://github.com/chimingchang/scale-vs-conformal/commit/0f825a359d8a9cba91c9b0f072b2919fb1b3334d)，开放性审计及局域场完备化说明。
 * 当前基线：[ec7d0f600248703eba74f436b09c57ddc20aeaa8](https://github.com/chimingchang/scale-vs-conformal/commit/ec7d0f600248703eba74f436b09c57ddc20aeaa8)，适定性审计与场空间表述修订。
 
