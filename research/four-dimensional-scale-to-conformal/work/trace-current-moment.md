@@ -216,7 +216,7 @@ Together with a dyadic energy estimate, (16) gives \(\langle R D_R\xi,\psi_B\ran
 
 for both broken currents. Conservation is not used in (17); it would be needed to identify these cutoff commutators with one stabilized local Ward action.
 
-The primary source is Araki, Hepp and Ruelle, [*Helvetica Physica Acta* 35 (1962), 164–174](https://doi.org/10.5169/seals-113273), especially equations (2.5)–(2.18), printed pages 168–170, and §3. The [unchanged PDF](../input/literature/infrared/ahr-1962.pdf) and [provenance](../input/literature/infrared/README.md) are local. Its stated mass-zero clustering theorem is a big-O estimate. Equation (16) is the strict-timelike refinement derived from its mass-preserving reconstruction in the linked research proof, not a quotation of a little-o theorem in the source.
+The primary source is Araki, Hepp and Ruelle, [*Helvetica Physica Acta* 35 (1962), 164–174](https://doi.org/10.5169/seals-113273), especially equations (2.5)–(2.18), printed pages 168–170, and §3. The [unchanged PDF](../input/literature/infrared/README.md) and [provenance](../input/literature/infrared/README.md) are local. Its stated mass-zero clustering theorem is a big-O estimate. Equation (16) is the strict-timelike refinement derived from its mass-preserving reconstruction in the linked research proof, not a quotation of a little-o theorem in the source.
 
 There is an exact positive diagnostic that survives (17). For a nonzero real \(\eta\in C_c^\infty(\mathbb R^4)\), set \(\eta_R(x)=\eta(x/R)\). Integration by parts in (14) gives, on the original domain,
 

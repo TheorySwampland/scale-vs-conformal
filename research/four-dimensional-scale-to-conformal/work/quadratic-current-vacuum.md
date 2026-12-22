@@ -41,7 +41,7 @@ It suffices initially to take \(B\) even under the spin-statistics grading. The 
 
 ## The mass-preserving AHR reconstruction
 
-The primary source is H. Araki, K. Hepp and D. Ruelle, [“On the Asymptotic Behaviour of Wightman Functions in Space-Like Directions,” published version, *Helvetica Physica Acta* 35 (1962), 164–174](https://doi.org/10.5169/seals-113273). The [unchanged source PDF](../input/literature/infrared/ahr-1962.pdf) and [provenance](../input/literature/infrared/README.md) are preserved locally. Their compact polynomial clusters are defined in §1, equation (1.10), printed page 166. The mass-zero argument is §3, printed pages 170–171. Their stated spacelike estimate alone is an \(O(R^{-2})\) bound. We use the reconstruction inside its proof, not a supposed little-o conclusion of that stated theorem.
+The primary source is H. Araki, K. Hepp and D. Ruelle, [“On the Asymptotic Behaviour of Wightman Functions in Space-Like Directions,” published version, *Helvetica Physica Acta* 35 (1962), 164–174](https://doi.org/10.5169/seals-113273). The [unchanged source PDF](../input/literature/infrared/README.md) and [provenance](../input/literature/infrared/README.md) are preserved locally. Their compact polynomial clusters are defined in §1, equation (1.10), printed page 166. The mass-zero argument is §3, printed pages 170–171. Their stated spacelike estimate alone is an \(O(R^{-2})\) bound. We use the reconstruction inside its proof, not a supposed little-o conclusion of that stated theorem.
 
 Here are the normalization and support details needed for the refinement. Define
 

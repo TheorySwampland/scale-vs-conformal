@@ -10,9 +10,9 @@ The following primary sources were checked on arXiv on 2026-09-22. Exact version
 
 | Source | Version and inspected location | Local archive |
 | --- | --- | --- |
-| [Sachs, *Conformal Invariance for a Class of Scale Invariant Theories in Four Dimensions*](https://arxiv.org/abs/1505.02127v1) | v1, 8 May 2015; entire paper, especially (12)–(20); decisive paragraph checked against downloaded TeX | [Source](../input/literature/weyl/sachs-1505.02127v1-source.tex.gz) |
-| [Bzowski–Skenderis, *Comments on scale and conformal invariance in four dimensions*](https://arxiv.org/abs/1402.3208v4) | v4, 23 July 2014; (2.7)–(2.12), (3.5), (3.8)–(3.13), §4.1, §6.1 | [Source](../input/literature/weyl/bzowski-skenderis-1402.3208v4-source.tex.gz) |
-| [Bastianelli–Broccoli, *Weyl fermions in a non-abelian gauge background and trace anomalies*](https://arxiv.org/abs/1908.03750v1) | v1, 10 August 2019; (1), (4)–(5), (35)–(36); vector Dirac specialization checked against `Bardeen.tex` | [Source](../input/literature/weyl/bastianelli-broccoli-1908.03750v1-source.tar.gz) |
+| [Sachs, *Conformal Invariance for a Class of Scale Invariant Theories in Four Dimensions*](https://arxiv.org/abs/1505.02127v1) | v1, 8 May 2015; entire paper, especially (12)–(20); decisive paragraph checked against downloaded TeX | [Source](../input/literature/weyl/README.md) |
+| [Bzowski–Skenderis, *Comments on scale and conformal invariance in four dimensions*](https://arxiv.org/abs/1402.3208v4) | v4, 23 July 2014; (2.7)–(2.12), (3.5), (3.8)–(3.13), §4.1, §6.1 | [Source](../input/literature/weyl/README.md) |
+| [Bastianelli–Broccoli, *Weyl fermions in a non-abelian gauge background and trace anomalies*](https://arxiv.org/abs/1908.03750v1) | v1, 10 August 2019; (1), (4)–(5), (35)–(36); vector Dirac specialization checked against `Bardeen.tex` | [Source](../input/literature/weyl/README.md) |
 
 Download endpoints are `https://arxiv.org/src/<identifier><version>`. SHA-256:
 

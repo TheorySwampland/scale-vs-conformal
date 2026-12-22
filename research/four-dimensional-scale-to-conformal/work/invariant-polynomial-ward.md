@@ -74,7 +74,7 @@ The converse is immediate. For each particular \(B\), the proof only needs order
 
 ## Sequential clustering and the graded case
 
-The needed source is Araki–Hepp–Ruelle, [“On the Asymptotic Behaviour of Wightman Functions in Space-Like Directions,” *Helvetica Physica Acta* 35 (1962), 164–174](https://doi.org/10.5169/seals-113273). Their equation (1.10), printed page 166, defines compactly and jointly smeared finite field products. Theorem 3, printed page 167, gives the mass-zero two-cluster estimate; its proof is §3, printed pages 170–171. The [unchanged PDF](../input/literature/infrared/ahr-1962.pdf) and [provenance](../input/literature/infrared/README.md) are retained locally.
+The needed source is Araki–Hepp–Ruelle, [“On the Asymptotic Behaviour of Wightman Functions in Space-Like Directions,” *Helvetica Physica Acta* 35 (1962), 164–174](https://doi.org/10.5169/seals-113273). Their equation (1.10), printed page 166, defines compactly and jointly smeared finite field products. Theorem 3, printed page 167, gives the mass-zero two-cluster estimate; its proof is §3, printed pages 170–171. The [unchanged PDF](../input/literature/infrared/README.md) and [provenance](../input/literature/infrared/README.md) are retained locally.
 
 In particular, fixed compact even polynomial clusters obey
 
